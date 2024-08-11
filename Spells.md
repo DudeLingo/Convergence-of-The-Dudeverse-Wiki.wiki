@@ -1,0 +1,11 @@
+Spells are a special type of [Skill](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Skills) and appear as pages of books and tomes. They are very important for any player considering a Magic [Class](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Classes), and it’s one of the main reasons to use them in the first place. To be able to use a spell you need a [Scepter / Spelltome](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Scepters-and-Spell-Tomes), along with enough MP to cast a spell. MP is required to cast Spells or [Shamanic Rituals](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Shamanic-Ritual-Effects-List) and are boosted by the Mystic Proficiency base stat.
+
+Spirit and Magic are required stats for spells because they are composed of elements, [Scepters / Spelltomes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Scepters-and-Spell-Tomes) will scale off of your stats increasing the power of your spells. It is very important to match the elements of spells to the element of a stave/tome.
+
+They can be obtained in a few ways. Either as drops from mobs or bosses, as rewards from chests (dungeon-based or otherwise), or crafted with certain NPCs. Those that can be crafted have unique crafting recipes.
+
+Most recipes will use, types of souls. These are found either from typical mobs or bosses and minibosses. For example, a simple water jet spell can be made by combining an aqua gem with the soul of a water creature. (This is just an example; not final)
+
+However, souls can also be used to create upgrades to spells you already have. This is done in much the same way as before, by combing souls with other types of materials including the original spell (has to be unequipped to be usable as a crafting material).
+
+(For different types of magic, see other pages)

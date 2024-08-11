@@ -1,0 +1,25 @@
+Classes are used to guide a player into a particular role in the grand scheme of this game, because you might have to be a team player! There are many different classes to choose from which have their own particular role involved such as swinging round a sword, to be sneaky and make your foes living pincushions, to be a powerful arcane wizard that is an alchemist of elements, to command an army of subservient magical creatures to do your bidding, and more!
+
+Upon creating a character, you have 4 different starter classes to choose from, Fighter, Mage, Ranger, and Conjurer. Each of these Classes have their own damage type (Melee, Ranged, Magic, and Summoning), and are boosted by their associated stats, equipped [Armor](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Armor), [Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Accessories), and [Buffs](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Buffs). It is noteworthy that any equipped Class Rune defines what [Skills](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Skills) and [Weapons]() a player can use.
+
+Classes are equipable in your various menus and you can switch between them freely, but your base stats will remain the same so you’ll need to respec to utilize Classes to their highest potential.
+
+**Level Up Bonus:** Each class has two bonuses that are applied to the player either whenever they [Level Up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Leveling-Up) a base stat, or switch classes, the strength of the bonus applied is dependent on how much it has been leveled.
+
+**Class Runes:** When obtaining a class, the player automatically gets a Class Rune, these Class Runes are how you equip classes in the first place. A maximum of 2 Class Runes can be equipped at a time, after consuming the Slimy Heart dropped by [Big Fatty](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Big-Fatty).
+
+| UI Sprite | Class | Starting Equipment (Starter Class Only) | Level-Up Bonus |
+| --- | --- | --- | --- |
+|  | Knight: A melee jack of all trades, the Fighter has high defense, damage, and overall survival.  Usable Skills/Spells: Swords, Flails, Lances, Shields |  Sword: Shield: Armor: Skills: Aerial Swing I, Shield Bash I | Strength: |
+|  | Ranger: Proficient in the ability to shoot arrows, the Ranger is quite versatile in the ways of ranged combat. Usable Skills/Spells: Bows, Arrows  | Bow: Arrows: Wooden Arrows x100 Armor: Skills: Skypiercer I | Dexterity:  Max Stamina: |
+|  | Mage: A versatile individual who learns the magic arts, the Mage can do pretty basic spells however they do have their uses in combat such as damage, and support. Usable Skills/Spells: Scepters and Spelltomes | Staff: Wooden Catalyst, Mage's Beginner Tome Armor: Skills(Spells): (Staff): Fireball I(Tome): Rock Gauntlet I | Magic: Increases Casting Speed by % per level Mystic Proficiency: Spell effects last % longer per level |
+|  | Conjurer: A particular user of the arcane arts that deals in having other entities fight for them, with special staves that let them summon creatures to gang up on their opponents. Usable Skills/Spells: Summoner Staves, Sentry Summons, Rituals | Summoning Stave: Plecopog Staff Armor: Mystic Hide Skills/Spells: | Spirit: Raises the duration of summons. Mystic Proficiency:  +1 Summons every 5 levels |
+
+**Advanced Classes:** These are specialized classes that are unlocked for purchase after the first defeat of Big Fatty, along with the Slimy Heart that he drops, these classes can be combined with Starter Classes to make your own combined playstyle!
+
+| UI Sprite | Class | Level-Up Bonus |
+| --- | --- | --- |
+|  | Warrior: The Warrior excels in combat when straight up charging at the opponent and attacking head on, along with an arsenal of large weapons due to their high physical strength. Usable Skills/Spells:  Warhammers, Strikers | Max Health: Grants a % boost to poise per level Strength: Increases knockback by ____ % per level |
+|  | Sorcerer: Someone who is very keen in the arcane arts, went to Magic School and got themselves a PhD.  A generally entitled magic user by nature, but when push comes to shove they’re a good teammate due to high magic damage output. Usable Skills/Spells: High Level offensive spells, Scepters and Spelltomes | Magic:  Decreases Mana cost by % per level Mystic Proficiency:  Increases Mana Regeneration by % per level |
+|  | Gunslinger: Usable Skills/Spells: Rifles, Shotguns, Backup Guns, Machine Guns, Gatling Guns, Flamethrowers, Rocket Launchers | Dexterity: Max Stamina: |
+|  | Shaman: A spiritual Conjurer that has learned the ways of nature. The Shaman is second to none in the ability to buff up fellow players and summons in battle! Usable Skills/Spells: Summoner Staves, Shamanic Rituals | Spirit: Mystic Proficiency: Raises buff caps for your summons |
