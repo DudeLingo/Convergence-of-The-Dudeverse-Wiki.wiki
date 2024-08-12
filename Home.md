@@ -8,9 +8,9 @@ A multiverse-wide event only known in name as *The Convergence* is making realit
 
 **Explore** a large, vibrant, randomly generated map with different biomes scattered about with their own special gimmicks, bumpin’ themed soundtracks, unique wildlife, items, materials, etc. Vertical layers that go into sprawling cave systems all the way down to the very depths of The Heck Realm.
 
-**Fight** Slimes, Dragons, Dinosaurs, Cactus People, Giant Crabs, Armies of Monkeys, and many more! Slay beasties that will reasonably test your skills to the very limit with your crafted weapons, armor, and ingenuity. Use abilities like an invincible dodge roll to precisely not get hit, Parrying to perfectly block and counterattack foes, and [Skills](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Skills) that accentuate on a weapon's abilities giving more options in combat.
+**Fight** Slimes, Dragons, Dinosaurs, Cactus People, Giant Crabs, Armies of Monkeys, and many more! Slay beasties that will reasonably test your skills to the very limit with your crafted weapons, armor, and ingenuity. Use abilities like an invincible dodge roll to precisely not get hit, Parrying to perfectly block and counterattack foes, and [Skills]() that accentuate on a weapon's abilities giving more options in combat.
 
-**[Classes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Classes)** that consist of 4 different playstyles that influence the stats you level up, and what weapons are usable. You can mix and match two playstyles, or go all in on:
+**[Classes]()** that consist of 4 different playstyles that influence the stats you level up, and what weapons are usable. You can mix and match two playstyles, or go all in on:
 
 Melee: Getting up close to bonk your foes with a stick.
 
@@ -20,23 +20,23 @@ Magic: Weaving and combining the elements to destroy all opposition.
 
 Summoning: Commanding an army of subservient creatures to put a good wallop on your adversaries.
 
-**Equipment** to build your ideal character under the influences of your chosen playstyle. Ranging from [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Weapons) to deal damage, [Armor](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Armor) to reduce incoming damage and multiple pieces of armor give set bonuses, and [Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Accessories) to give unique and game-changing effects.
+**Equipment** to build your ideal character under the influences of your chosen playstyle. Ranging from [Weapons]() to deal damage, [Armor]() to reduce incoming damage and multiple pieces of armor give set bonuses, and [Accessories]() to give unique and game-changing effects.
 
 ---
 
 ## Items
 
-[Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Weapons)
+[Weapons]()
 
-[Armor](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Armor)
+[Armor]()
 
-[Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Accessories)
+[Accessories]()
 
-[Potions](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Potions)
+[Potions]()
 
-[Ammo](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Ammo)
+[Ammo]()
 
-[Cosmetics](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Cosmetics)
+[Cosmetics]()
 
 [Tools]()
 
@@ -44,65 +44,65 @@ Summoning: Commanding an army of subservient creatures to put a good wallop on y
 
 ## Mechanics and Systems
 
-[Classes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Classes)
+[Classes]()
 
-[Combat Mechanics](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Combat-Mechanics)
+[Combat Mechanics]()
 
-[Skills](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Skills)
+[Skills]()
 
-[Spells](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Spells)
+[Spells]()
 
-[Crafting](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Crafting)
+[Crafting]()
 
-[Leveling up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Leveling-Up)
+[Leveling up]()
 
-[Stats](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Stats)
+[Stats]()
 
-[Buffs](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Buffs)
+[Buffs]()
 
-[Debuffs](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Debuffs)
+[Debuffs]()
 
-[Towns](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Towns)
+[Towns]()
 
-[World](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/The-World)
+[World]()
 
 ## Biomes
 
-[Royal Frontier](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Royal-Frontier)
+[Royal Frontier]()
 
-[Forest](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Forest)
+[Forest]()
 
-[Caverns](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Caverns)
+[Caverns]()
 
-[Desert](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Desert)
+[Desert]()
 
-[Underground Desert](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Underground-Desert)
+[Underground Desert]()
 
-[The Jungle](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/The-Jungle)
+[The Jungle]()
 
-[Underground Jungle](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Underground-Jungle)
+[Underground Jungle]()
 
-[The Tundra](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/The-Tundra)
+[The Tundra]()
 
-[Frostbite Grotto](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Frostbite-Grotto)
+[Frostbite Grotto]()
 
-[Ocean Shores](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Ocean-Shores)
+[Ocean Shores]()
 
-[The Abyss](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/The-Abyss)
+[The Abyss]()
 
-[Dungeons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Dungeons)
+[Dungeons]()
 
-[Crystalline Caverns](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Crystalline-Caverns)
+[Crystalline Caverns]()
 
-[Primordial Mire](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Primordial-Mire)
+[Primordial Mire]()
 
-[The Heck Realm](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/The-Heck-Realm)
+[The Heck Realm]()
 
-[Dragonfire Airie](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Dragonfire-Aerie)
+[Dragonfire Airie]()
 
-[The Rupture](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/The-Rupture)
+[The Rupture]()
 
-[Crashed Ship](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Crashed-Ship)
+[Crashed Ship]()
 
 ## Bestiary
 
@@ -112,6 +112,6 @@ Summoning: Commanding an army of subservient creatures to put a good wallop on y
 
 [Minor Bosses]()
 
-[The Kraken](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/The-Kraken)
+[The Kraken]()
 
-[Big Fatty](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Big-Fatty)
+[Big Fatty]()
