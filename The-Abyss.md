@@ -1,4 +1,4 @@
-An extremely hard place to survive below even the [Ocean Depths](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Ocean-Depths), it has a ton of pressure that can instantly kill an unprepared player, they say that there are starved creatures down there and legendary deep sea Leviathans! There are 4 levels of this biome that can only be traversed with special equipment, and to even go in there in the first place (stealth is a huge part of this area until you get super strong).
+An extremely hard place to survive below even the [Ocean Depths](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Ocean-Depths), it has a ton of pressure that can instantly kill an unprepared player, they say that there are starved creatures down there and legendary deep sea Leviathans! There are 4 levels of this biome that can only be traversed with special equipment, and to even go in there in the first place (stealth is a huge part of this area until you get super strong).
 
 (This biome is going to be very inspired by Subnautica when it comes to the concept of Terror, and biologically accurate made up creatures)
 
