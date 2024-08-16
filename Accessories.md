@@ -16,8 +16,8 @@ Some creatures are not obtained this way, like the titan beetle and the magic ra
 
 [Movement and Utility](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Movement-and-Utility-Accessories)
 
-[Unique Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Unique-Accessories)
+[Unique Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Unique-Accessories)
 
-[Expert Mode Exclusive](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Expert-Mode-Exclusive-Accessories)
+[Expert Mode Exclusive](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Expert-Mode-Exclusive-Accessories)
 
-[Cosmetic Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Cosmetic-Accessories)
+[Cosmetic Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Cosmetic-Accessories)
