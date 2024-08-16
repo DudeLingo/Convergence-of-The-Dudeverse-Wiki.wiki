@@ -1,5 +1,5 @@
-[Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Arrows)
+[Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Arrows)
 
-[Bullets](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Bullets)
+[Bullets](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Bullets)
 
-[Embers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Embers)
+[Embers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Embers)
