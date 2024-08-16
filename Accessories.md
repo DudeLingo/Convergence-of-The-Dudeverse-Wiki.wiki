@@ -8,13 +8,13 @@ Some of these are specified to be living creatures. These are a special, and rar
 
 Some creatures are not obtained this way, like the titan beetle and the magic rabbit (which is dead).
 
-[Combat Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Combat-Accessories)
+[Combat Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Combat-Accessories)
 
-[Defensive Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Defensive-Accessories)
+[Defensive Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Defensive-Accessories)
 
-[Support and Longevity](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Support-and-Longevity-Accessories)
+[Support and Longevity](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Support-and-Longevity-Accessories)
 
-[Movement and Utility](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Movement-and-Utility-Accessories)
+[Movement and Utility](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Movement-and-Utility-Accessories)
 
 [Unique Accessories](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Unique-Accessories)
 
