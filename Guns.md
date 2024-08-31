@@ -1,0 +1,1 @@
+Guns are a versatile ranged weapon that's usable by the Gunslinger [Class]{}. [Bullets]{} are consumed on use and can have special effects. Enemy weak-spots have guaranteed critical hits. There are guns that have different purposes such as close ranged Shotguns that shoot a spread of bullets, or long ranged Sniper Rifles that deal higher critical damage than any other weapon
