@@ -9,7 +9,7 @@ Melee Skills:
 | Swords, Fighter | Whirlwind Slash I: | Whirlwind Slash II: | Whirlwind Slash III: |
 | Swords, Fighter | Aerial Swing I: The user swings their weapon directly overhead, used to hit aerial enemies | Aerial Swing II: | Aerial Swing III: |
 | Swords, Mage | Storm Blade I: Sends out a projectile made entirely made of air, disrupts flying creatures. |  |  |
-| Backhop Slash I: Swings the sword while hopping backwards with I-Frames, can quickly follow up with other moves. Heavy attack comes out instantly with fully charged motion value. |  |  |
+| Swords, Fighter | Backhop Slash I: Swings the sword while hopping backwards with I-Frames, can quickly follow up with other moves. Heavy attack comes out instantly with fully charged motion value. |  |
 | Swords, Mage | Burning Blade:  |  |  |
 | Swords, Mage | Aqueous Blade:  |  |  |
 | Swords, Mage | Freezing Blade:  |  |  |
