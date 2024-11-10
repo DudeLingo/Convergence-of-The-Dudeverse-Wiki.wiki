@@ -1,4 +1,4 @@
-Your basic run of the mill sword, a jack of all trades in both speed and power, their light attack usually has good reach and speed, and the heavy attack is usually a thrust.
+The perfect jack of all trades weapon for an up and coming knight. Swords offer a nice balance of speed and damage, sweeping strikes for crowd control, multi-hitting heavy attacks for good elemental dps, along with skills that offer innate evasion for defensive purposes.
 
 Any weapon designated as a Dagger is a short sword
 
