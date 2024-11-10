@@ -39,7 +39,7 @@ Bosses:
 | --- | --- |
 |  | Wendigo: |
 |  | Chimera:  A magical creature with the front half of a Lion, the back half of a Goat, and a Snake for a tail.  Each separate part of this beast have their own roles, the Lion has physical attacks, the Goat casts spells, and the snake poisons and grabs you.  Every part of the creature can be killed separately. |
-|  | Forest Hydra: A giant, multi-headed snake-like creature. It uses the leaves on it's many necks as a disguise to look like a plant, luring herbivores in the area to then poison with it's saliva. A motivated Forest Hydra can swallow prey many times larger than its individual heads; however, it has most likely lost at least a few heads trying to eat big meals. |
+|  | Forest Hydra: A giant, multi-headed snake-like creature. It uses the leaves on its many necks as a disguise to look like a plant, luring herbivores in the area to then poison with its patented blood toxin. A motivated Forest Hydra can swallow prey many times larger than its individual heads; however, it has most likely lost at least a few heads trying to eat big meals. |
 
 Major Bosses:
 
