@@ -13,7 +13,7 @@ Handguns: Versatile but low damage guns that are good sidearms, have fast reload
 
 -
 
-The classic Run and Gun weapon with automatic fire, average reload, and serviceable damage capabilities.
+The classic Run and Gun weapon with automatic fire, average reload, and serviceable damage capabilities. (maybe be able to zoom in and focus fire with a scope)
 
 | Model | Description | Source |
 | --- | --- | --- |
