@@ -3,6 +3,7 @@ Guns are ranged weapons that come in many forms and usable by the Gunslinger [Cl
 -
 
 Handguns: Versatile but low damage guns that are good sidearms, have fast reload speed and can be shot as fast as you can click.
+
 | Model | Description | Source |
 |---|---|---|
 | | Pistol: A normal low caliber gun, bullets are needed to fire | 
@@ -12,7 +13,17 @@ Handguns: Versatile but low damage guns that are good sidearms, have fast reload
 
 -
 
+The classic Run and Gun weapon with automatic fire, average reload, and serviceable damage capabilities.
+
+| Model | Description | Source |
+| --- | --- | --- |
+|  | The Freakin' Ray Gun: The disembodied arm of a Robo Warrior, the perfect prize for such a difficult adversary. (This weapon deals Magic and Ranged damage, consumes both MP and bullets. Tapping the attack button sends out energy blasts, holding will shoot a multi-hitting beam. All projectiles from this weapon are affected by ammo type.) | Dropped by Robo Warrior |
+|  | Assault Machine Gun:  A very large and heavy machine gun with heavily damaging shots, comes with a scope that lets you move your cursor outside the normal screen borders |  |
+
+-
+
 Shotguns: Shoot a spread of bullets in a cone formation, better to be at close range for maximum efficacy.
+
 | Model | Description | Source |
 | --- | --- | --- |
 |  | Sawed off Shotgun:  A Shotgun that has a very short barrel for MAXIMUM spread, good for crowd control and close range combat |  |
@@ -23,3 +34,6 @@ Shotguns: Shoot a spread of bullets in a cone formation, better to be at close r
 |  | Quad-Barrel Shotgun: |  |
 |  | Heavy Shotgun: |  |
 |  | The Scoop: Shoots slow moving freezing ice projectiles that explode dealing aoe damage and leave puddles of ice cream on the floor that rapidly tick ice damage. |  |
+
+-
+
