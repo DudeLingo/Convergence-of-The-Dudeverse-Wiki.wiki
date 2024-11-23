@@ -42,7 +42,7 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 | Model | Name |
 | --- | --- |
 
-## Guns
+## [Guns](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Guns)
 *Description*
 | Model | Name | Gun Type |
 | --- | --- | --- |
