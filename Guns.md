@@ -33,7 +33,7 @@ Shotguns: Shoot a spread of bullets in a cone formation with low magazine sizes 
 |  | Dual Shotguns: |  |
 |  | Quad-Barrel Shotgun: |  |
 |  | Heavy Shotgun: |  |
-|  | The Scoop: Shoots slow moving freezing ice projectiles that explode dealing aoe damage and leave puddles of ice cream on the floor that rapidly tick ice damage. |  |
+|  | Bing Chilling: Shoots slow moving freezing ice projectiles that explode dealing aoe damage and leave puddles of ice cream on the floor that rapidly tick ice damage. |  |
 
 -
 
