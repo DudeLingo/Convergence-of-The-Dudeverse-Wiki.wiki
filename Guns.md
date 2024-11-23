@@ -2,7 +2,7 @@ Guns are ranged weapons that come in many forms and usable by the Gunslinger [Cl
 
 -
 
-Handguns: Versatile but low damage guns that are good sidearms, have fast reload speed and can be shot as fast as you can click.
+Handguns: Versatile but low damage guns that are good sidearms, have fast reload speed, medium magazine sizes and can be shot as fast as you can click.
 
 | Model | Description | Source |
 |---|---|---|
@@ -13,7 +13,7 @@ Handguns: Versatile but low damage guns that are good sidearms, have fast reload
 
 -
 
-The classic Run and Gun weapon with automatic fire, average reload, and serviceable damage capabilities. (maybe be able to zoom in and focus fire with a scope)
+The classic Run and Gun weapon with automatic fire, medium reload, high magazine size, and serviceable damage capabilities. (maybe be able to zoom in and focus fire with a scope)
 
 | Model | Description | Source |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ The classic Run and Gun weapon with automatic fire, average reload, and servicea
 
 -
 
-Shotguns: Shoot a spread of bullets in a cone formation, better to be at close range for maximum efficacy.
+Shotguns: Shoot a spread of bullets in a cone formation with low magazine sizes and a below average reload speed, better to be at close range for maximum efficacy.
 
 | Model | Description | Source |
 | --- | --- | --- |
@@ -37,3 +37,11 @@ Shotguns: Shoot a spread of bullets in a cone formation, better to be at close r
 
 -
 
+Sniper Rifles: One shot, one kill. Perfect for a stealthy assassin type of build with high damage per single shot, but has poor reload speed and below average magazine size.
+
+| Model | Description | Source |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
