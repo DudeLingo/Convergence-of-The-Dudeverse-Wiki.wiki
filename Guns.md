@@ -1,5 +1,7 @@
 Guns are ranged weapons that come in many forms and usable by the Gunslinger [Class]{}. [Bullets]{} are consumed on use and can have special effects and enemy weak-spots have guaranteed critical hits. Guns have the ability to reload, you reload automatically whenever you run out of ammo in a magazine. A bar appears above your character's head for an Active Reload and if timed right can increase both gun damage and fire rate, the values depend on the gun being used. Reloading can be done while running, but half of your ammo gets recovered instead of the full mag.
 
+-
+
 Handguns: Versatile but low damage guns that are good sidearms, have fast reload speed and can be shot as fast as you can click.
 | Model | Description | Source |
 |---|---|---|
@@ -7,6 +9,8 @@ Handguns: Versatile but low damage guns that are good sidearms, have fast reload
 | | Legume Blaster: A mysterious plant that continues to survive despite a lack of any soil or water. Fires high-velocity peas that grow rapidly upon hitting an enemy, dealing extra damage over 4 seconds. |
 | | Desert Eagle: It's Made out of Eagle |
 | | Apache Revolver:  |  |
+
+-
 
 Shotguns: Shoot a spread of bullets in a cone formation, better to be at close range for maximum efficacy.
 | Model | Description | Source |
