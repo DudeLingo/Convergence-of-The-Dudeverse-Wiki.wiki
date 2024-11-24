@@ -1,4 +1,4 @@
-Bullets are used by Guns, they also travel in a linear pattern but at a lot higher velocity than arrows (the damage from bullets multiplied by how close you are to an enemy in the case of most guns) and have their own base damages and effects, they also travel a much further distance than arrows and cannot be picked up after they land.
+Bullets are used by [Guns](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Guns), they also travel in a linear pattern but at a lot higher velocity than arrows (the damage from bullets multiplied by how close you are to an enemy in the case of most guns) and have their own base damages and effects, they also travel a much further distance than arrows and cannot be picked up after they land.
 
 | Model? | Description | Source |
 | --- | --- | --- |
