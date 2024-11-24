@@ -19,7 +19,7 @@ In cases of bows that convert ammo into unique projectiles, the base damage of a
 | |  |
 | | Slingshot: A slingshot that can shoot both arrows somehow and bullets | Lvl 0: Rapid / Lvl 1:  Power / Lvl 2:  Spread / Lvl 3:  Spread |
 | | Wooden Bow: A basic wooden bow, a flexible stick and some string... |
-| ![](file:///C:/Users/Dude_Language/Pictures/Screenshot%202024-11-24%20144550.png) | Viperstring: A bow made of ancient serpentine bones. Basic wooden arrows fired are transformed into snakes that latch onto the enemy and do small amounts of continuous damage (for 2.5 sec), as well as poison the foe. |
+|  | Viperstring: A bow made of ancient serpentine bones. Basic wooden arrows fired are transformed into snakes that latch onto the enemy and do small amounts of continuous damage (for 2.5 sec), as well as poison the foe. |
 | | Zahqhag Tail: Standard wooden arrows fired are transformed into keratinous spines which can pierce up to three foes and have a chance to cause the prey condition for enemies upon hit. Whenever you hit prey with ranged damage, they create a large spurt of blood that deals damage to other enemies hit by the splash. |
 | | The L Bow: |
 | | Leech Launcher: A small, dark and oily bow. Basic wooden arrows fired are transformed into leech arrows, which are wooden arrows with leeches tied to the tip that have a moderate chance to inflict bleeding, as well as a very small chance to inflict weakness. Additionally, they have lifesteal |
