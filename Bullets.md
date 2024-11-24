@@ -6,3 +6,4 @@ Bullets are used by Guns, they also travel in a linear pattern but at a lot high
 |  | Musket Ball: |  |
 |  | Silver Bullet:  A relatively regular bullet, very effective against lycanthropes |  |
 |  | Bore Bullet: Pierces enemies and becomes +100% stronger for each enemy pierced. Can go through blocks but damage gets reduced. |  |
+|  | Frost Bullet: Deals Ice damage, upon impact the bullets leave behind freezing clouds that deal damage over time and can freeze |  |
