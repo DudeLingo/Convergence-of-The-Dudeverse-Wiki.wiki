@@ -1,15 +1,5 @@
 | Model on Character | Description | Source |
 | --- | --- | --- |
-|  | Fighter Insignia: Melee Damage up 15%, all other forms of class damage -15% | 
-|  | Ranger Insignia: Ranged Damage up 15%, all other forms of class damage -15% | 
-|  |Mage Insignia: Magic Damage up 15%, all other forms of class damage -15%" |
-|  | Conjurer Insignia: Summoning Damage up 15%, all other forms of class damage -15% |
-|  | Assassin Insignia: Melee Damage up 10%, Ranged Damage 10% |
-|  | Magic Knight Insignia: Melee Damage up 10%, Magic Damage 10% |
-|  | Commander Insignia: Melee Damage up 10%, Summoning Damage 10% |
-|  | Magic Archer Insignia: Ranged Damage up 10%, Magic Damage 10% |
-|  | Beastmaster Insignia: Ranged Damage up 10%, Summoning Damage 10% |
-|  | Warlock Insignia: Magic Damage up 10%, Summoning Damage 10% |
 |  | Fireblood amulet: Increases melee damage by 12%. When you are hit, it also has a small chance to randomly send out fiery dragon apparitions that cause burning and damage mobs. | 
 |  | Leviathan’s Ring: Increases your max hp by 25% and increases the power of water spells by 15%. |
 |  | Dracula’s Signet: Increases magic damage by 10%, and gives a secondary effect where you heal for 12% of damage inflicted on mobs. Dracula will give up this ring, if you’re brave enough to take it. You monster. |
@@ -43,10 +33,10 @@
 |  | Flame Tear: A swirling fiery stone shaped like a teardrop. Your attacks ignore resistance and immunity to the burning condition.
 |  | Dwarf Unicorn Skull: The skull of a small unicorn species. Provides +10% magic damage resistance, and increases vessel damage by +12% for each free summon slot you have.The damage of non-vessel summons is reduced by 15%.
 |  | Ulfhethnar Pelt: A ferocious wolf hide, worn by mighty warriors of the frozen tundra. You get -50% defense, rounded down. Additionally, you get +50 maximum health, and your melee attacks get +35% damage and +40% knockback. When you are at 50% or less of your maximum health, you get +20% damage resistance, +30% resistance to all conditions, and immunity to condition damage. Finally, your melee damage can't be reduced by any effects or conditions. (Condition damage is damage sustained only from debuffs. Basically you can still be effected by debuffs, but you don't take damage with something like burning with this effect)
-|  | Divine Mirror: Guard Points can reflect projectiles | Crafting: 1 Mirror Shield, *other stuff* |
-|  | Warden's Amulet: The impact from a Guard Point has a chance to stun attackers
-|  | Signet of the Defender: Guard up 10, Guard Point impacts count for getting knockdowns from exposed attacks"
-|  | Counter Socks: Guard up 15, the next attack after a Guard Point gets +20% melee damage. This effect stacks up to 3 times, granting the next 3 attacks to gain +20% melee damage
+|  | Divine Mirror: Perfect Guards can reflect projectiles | Crafting: 1 Mirror Shield, *other stuff* |
+|  | Warden's Amulet: The impact from a Perfect Guard has a chance to stun attackers
+|  | Signet of the Defender: Guard up 10, Perfect Guards count for getting knockdowns from exposed attacks"
+|  | Counter Socks: Guard up 15, the next attack after a Perfect Guard gets +20% melee damage. This effect stacks up to 3 times, granting the next 3 attacks to gain +20% melee damage
 |  | Triffid Sap Gland: Whenever you hit a foe with melee or ranged damage, there is a small chance to attach a small glob of sap to that foe. A number of seconds later, the sap will explode, dealing a bunch of damage to that foe as well as others that are closely nearby.
 |  | Tropical Birdcape: A cape made from the feathers of many beautiful, multicolored tropical birds. Increases arrow velocity by 15%. Whenever you hit an enemy with an arrow, there is a 26% chance to summon 1 to 3 colorful feathers. These feathers float weightlessly around you, and you get +1.5% ranged critical hit chance for each feather currently floating around you. You can have a maximum of 9 feathers floating around you at a time. Whenever you perform a critical hit against an enemy with an arrow, or you are hit by an enemy, one of these feathers are flung at that enemy, dealing summon damage.
 |  | Nimbus Rock: A small rock with a marbled white color. If held to the ear, faint rumbling can be heard, like the menacing rumble of thunder far in the distance. Enemies are knocked back when they become inflicted with shocked or electrified, and the damage foes take from both conditions is increased.
