@@ -112,6 +112,8 @@ Summoning: Commanding an army of subservient creatures to put a good wallop on y
 
 [Minor Bosses]()
 
-[The Kraken](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/The-Kraken)
-
 [Big Fatty](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Big-Fatty)
+
+[Bonelord Tony](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Bonelord-Tony)
+
+[The Kraken](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/The-Kraken)
