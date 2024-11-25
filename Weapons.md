@@ -10,34 +10,34 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 | Model | Name |
 | --- | --- |
 
-## [Lances]()
+## [Lances](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Lances)
 *Description*
 | Model | Name |
 | --- | --- |
 
-## [Flails]()
+## [Flails](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Flails)
 *Description*
 | Model | Name |
 | --- | --- |
 
-## [Warhammers]()
+## [Warhammers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Warhammers)
 *Description*
 | Model | Name |
 | --- | --- |
 
-## [Strikers]()
+## [Strikers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Strikers)
 *Description*
 | Model | Name |
 | --- | --- |
 
-## [Shields]()
+## [Shields](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields)
 *Description*
 | Model | Name |
 | --- | --- |
 
 # Ranged Weapons
 
-## [Bows]()
+## [Bows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Bows)
 *Description*
 | Model | Name |
 | --- | --- |
@@ -50,7 +50,7 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 
 # Magic Weapons
 
-## [Scepters]()
+## [Scepters](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Scepters-and-Spell-Tomes)
 *Description*
 | Model | Name |
 | --- | --- |
@@ -62,12 +62,17 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 
 # Summoning Weapons (These should probably be renamed)
 
-## Summoner Staves
+## [Summoner Staves](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Summoner-Staves)
 *Description*
 | Model | Name |
 | --- | --- |
 
-## Sentry Summons
+## [Sentry Summons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Sentry-Summons)
+*Description*
+| Model | Name |
+| --- | --- |
+
+## [Shamanic Instruments](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shamanic-Instruments)
 *Description*
 | Model | Name |
 | --- | --- |
