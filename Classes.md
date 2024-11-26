@@ -10,7 +10,7 @@ Classes are equipable in your various menus and you can switch between them free
 
 | UI Sprite | Class | Starting Equipment (Starter Class Only) | Level-Up Bonus |
 | --- | --- | --- | --- |
-|  | Knight: A melee jack of all trades, the Fighter has high defense, damage, and overall survival.  Usable Skills/Spells: Swords, Flails, Lances, Shields |  Sword: Shield: Armor: Skills: Aerial Swing I, Shield Bash I | Strength: |
+|  | #Knight: A melee jack of all trades, the Fighter has high defense, damage, and overall survival.  Usable Skills/Spells: Swords, Flails, Lances, Shields |  Sword: Shield: Armor: Skills: Aerial Swing I, Shield Bash I | Strength: |
 |  | Ranger: Proficient in the ability to shoot arrows, the Ranger is quite versatile in the ways of ranged combat. Usable Skills/Spells: Bows, Arrows  | Bow: Arrows: Wooden Arrows x100 Armor: Skills: Skypiercer I | Dexterity:  Max Stamina: |
 |  | Mage: A versatile individual who learns the magic arts, the Mage can do pretty basic spells however they do have their uses in combat such as damage, and support. Usable Skills/Spells: Scepters and Spelltomes | Staff: Wooden Catalyst, Mage's Beginner Tome Armor: Skills(Spells): (Staff): Fireball I(Tome): Rock Gauntlet I | `Magic: Increases Casting Speed by % per level` `Mystic Proficiency: Spell effects last % longer per level` |
 |  | Conjurer: A particular user of the arcane arts that deals in having other entities fight for them, with special staves that let them summon creatures to gang up on their opponents. Usable Skills/Spells: Summoner Staves, Sentry Summons, Rituals | Summoning Stave: Plecopog Staff Armor: Mystic Hide Skills/Spells: | Spirit: Raises the duration of summons. Mystic Proficiency:  +1 Summons every 5 levels |
