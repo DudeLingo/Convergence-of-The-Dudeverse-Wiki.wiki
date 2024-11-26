@@ -2,7 +2,7 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 
 | Sprite | Description | Source |
 | --- | --- | --- |
-|  | Sword of Chivalry: The trusty sidearm of early knighthood, could do better though... whoever knew chivalry was still alive|
+|  | Sword of Chivalry: The trusty sidearm of early knighthood, could do better though... whoever knew chivalry was still alive | Starting equipment of the Knight Class |
 |  | Katana: |
 |  | The Dragonblade: |
 |  | Tiny Sword: Oh you thought it was a dagger huh? Nope! Its a tiny sword! (It has a greatly extended invisible hitbox) |
