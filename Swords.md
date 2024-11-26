@@ -1,7 +1,5 @@
 The perfect jack of all trades weapon for an up and coming knight. Swords offer a nice balance of speed and damage, sweeping strikes for crowd control, multi-hitting heavy attacks for good elemental dps, along with skills that offer innate evasion for defensive purposes.
 
-Any weapon designated as a Dagger is a short sword
-
 | Sprite | Description | Source |
 | --- | --- | --- |
 |  | Wooden Sword: |
