@@ -6,6 +6,7 @@ mobs:
 | --- | --- |
 |  | Troglodyte: |
 |  | Troll - A very tanky and powerful enemy that can only be killed with fire |
+|  | Lava Serpent: (found in lava) |
 
 Minibosses:
 
