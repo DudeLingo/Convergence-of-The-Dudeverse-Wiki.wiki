@@ -1,6 +1,6 @@
 Throwers do pretty much exactly what you expect them to do, throw. The best example of this weapon type would be a basic flamethrower, great for crowd control with area of effect attack, spreading elemental damage and applying debuffs.
 
-They consume unusual items as ammunition. Typically they will utilize materials gathered from the environment such as insects, minerals, or plants, crafting those with some extra volatile material to create [Embers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Embers). Embers change/add to the properties of whatever's "thrown" you could say.
+They consume unusual items as ammunition. Typically they will utilize materials gathered from the environment such as insects, minerals, or plants, crafting those with some extra volatile material to create [Embers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Embers). Embers change/add to the properties of whatever's "thrown" you could say.
 
 Active reloads give flamethrowers and additional 5% damage boost and can stack twice, due to their extraordinary ammo magazine.
 
