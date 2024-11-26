@@ -10,7 +10,7 @@ Classes are equipable in your various menus and you can switch between them free
 
 | UI Sprite | Class | Starting Equipment (Starter Class Only) | Level-Up Bonus |
 | --- | --- | --- | --- |
-|  | Knight: A melee jack of all trades, the Fighter has high defense, damage, and overall survival.  Usable Skills/Spells: Swords, Flails, Lances, Shields |  Sword: Sword of Chivalry, Shield: Armor: Skills: Aerial Swing I, Shield Bash I | Strength: |
+|  | Knight: A melee jack of all trades, the Fighter has high defense, damage, and overall survival.  Usable Skills/Spells: Swords, Flails, Lances, Shields |  Sword: Sword of Chivalry, Shield: Armor: Skills: Aerial Swing I, Shield Bash I | Strength: Weight Capacity: +1% poise per level |
 |  | Ranger: Proficient in the ability to shoot arrows, the Ranger is quite versatile in the ways of ranged combat. Usable Skills/Spells: Bows, Arrows  | Bow: Arrows: Wooden Arrows x100 Armor: Skills: Skypiercer I | Dexterity:  Max Stamina: |
 |  | Mage: A versatile individual who learns the magic arts, the Mage can do pretty basic spells however they do have their uses in combat such as damage, and support. Usable Skills/Spells: Scepters and Spelltomes | Staff: Wooden Catalyst, Mage's Beginner Tome Armor: Skills(Spells): (Staff): Fireball I(Tome): Rock Gauntlet I | `Magic: Increases Casting Speed by % per level` `Mystic Proficiency: Spell effects last % longer per level` |
 |  | Conjurer: A particular user of the arcane arts that deals in having other entities fight for them, with special staves that let them summon creatures to gang up on their opponents. Usable Skills/Spells: Summoner Staves, Sentry Summons, Rituals | Summoning Stave: Plecopog Staff Armor: Mystic Hide Skills/Spells: | Spirit: Raises the duration of summons. Mystic Proficiency:  +1 Summons every 5 levels |
@@ -19,7 +19,7 @@ Classes are equipable in your various menus and you can switch between them free
 
 | UI Sprite | Class | Level-Up Bonus |
 | --- | --- | --- |
-|  | Warrior: The Warrior excels in combat when straight up charging at the opponent and attacking head on, along with an arsenal of large weapons due to their high physical strength. Usable Skills/Spells:  Warhammers, Strikers | Max Health: Grants a % boost to poise per level Strength: Increases knockback by ____ % per level |
+|  | Warrior: The Warrior excels in combat when straight up charging at the opponent and attacking head on, along with an arsenal of large weapons due to their high physical strength. Usable Skills/Spells:  Warhammers, Strikers | Strength: Increases knockback by 1% per level |
 |  | Sorcerer: Someone who is very keen in the arcane arts, went to Magic School and got themselves a PhD.  A generally entitled magic user by nature, but when push comes to shove they’re a good teammate due to high magic damage output. Usable Skills/Spells: High Level offensive spells, Scepters and Spelltomes | Magic:  Decreases Mana cost by % per level Mystic Proficiency:  Increases Mana Regeneration by % per level |
 |  | Gunslinger: Usable Skills/Spells: Rifles, Shotguns, Backup Guns, Machine Guns, Gatling Guns, Flamethrowers, Rocket Launchers | Dexterity: Max Stamina: |
 |  | Shaman: A spiritual Conjurer that has learned the ways of nature. The Shaman is second to none in the ability to buff up fellow players and summons in battle! Usable Skills/Spells: Summoner Staves, Shamanic Rituals | `Spirit: Raises Buff Durations for Summons and Players` `Mystic Proficiency: Raises buff caps for your summons` |
