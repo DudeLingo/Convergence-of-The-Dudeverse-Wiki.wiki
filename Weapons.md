@@ -43,7 +43,7 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 | --- | --- |
 
 ## [Guns](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Guns)
-*Description*
+Guns are ranged weapons that come in many forms and usable by the Gunslinger Class. [Bullets](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Bullets) are consumed on use and can have special effects and enemy weak-spots have guaranteed critical hits. Guns have the ability to reload, you reload automatically whenever you run out of ammo in a magazine. 
 | Model | Name | Gun Type |
 | --- | --- | --- |
 
@@ -51,8 +51,8 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 Throwers do pretty much exactly what you expect them to do, throw. The best example of this weapon type would be a basic flamethrower, great for crowd control with area of effect attack, spreading elemental damage and applying debuffs.
 
 They consume unusual items as ammunition. Typically they will utilize materials gathered from the environment such as insects, minerals, or plants, crafting those with some extra volatile material to create [Embers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Embers). Embers change/add to the properties of whatever's "thrown" you could say.
-| Model | Name | Gun Type |
-| --- | --- | --- |
+| Model | Name |
+| --- | --- 
 
 
 
