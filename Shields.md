@@ -2,8 +2,8 @@ Shields are the ultimate defensive tool for any aspiring melee player! Press and
 
 | Model | Description | Source |
 | --- | --- | --- |
+|  | Shield of Chivalry: | Starting equipment of the Knight Class |
 |  | Obsidian Cranium: A purple-tinted shield with a skull carved in the front. This shield provides high fire resistance for its low weight. (100% Non-Elemental Resistance, and 80% Fire Resistance) |
-|  | Knight's Shield: |
 |  | Fortress Shield: A huge and heavy metal shield bearing a strange crest, perfect for knights who don't care about rolling! +10 Defense, +10% Damage Reduction, slightly increased Guard Point window (5 frames)|
 |  | Radiator Shield: A large Shield that is warm to the touch, can protect against the cold and provides immunity to freezing.|
 |  | Ciervo Cráneo de Fierro: |
