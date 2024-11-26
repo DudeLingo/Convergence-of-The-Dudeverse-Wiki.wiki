@@ -6,3 +6,4 @@ Staves and tomes can be dual-casted with one another, which will be casting/usin
 | --- | --- | --- |
 |  | Wooden Catalyst: a basic wooden catalyst that wizards in training use |  |
 |  | Mage's Beginner Tome: |  |
+| | VineBeam Staff: Harness the power of Crocobillion!  Shoots a giant piercing beam that inflicts vineblight upon your mobs. Heavy attack shoots a large spread of hyper toxic crocodile teeth. | [No Hit](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/No%E2%80%90Hit-Equipment) Crocobillion: The Bio Warden|
