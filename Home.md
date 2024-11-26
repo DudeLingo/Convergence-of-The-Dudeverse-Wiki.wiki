@@ -92,11 +92,9 @@ Summoning: Commanding an army of subservient creatures to put a good wallop on y
 
 [Dungeons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dungeons)
 
-[Crystalline Caverns](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Crystalline-Caverns)
-
 [Primordial Mire](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Primordial-Mire)
 
-[The Heck Realm](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/The-Heck-Realm)
+The Everdark
 
 [Dragonfire Airie](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dragonfire-Aerie)
 
