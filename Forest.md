@@ -30,7 +30,7 @@ Mini Bosses:
 | --- | --- |
 |  | Sasquatch: |
 |  | Easter Man: |
-|  | Reverse Centaur Known as Horsehead Harry:  A crazy dude with a horse head and a machine gun |
+|  | The Reverse Centaur Known as Horsehead Harry:  A crazy dude with a horse head and a machine gun |
 |  |  |
 
 Bosses:
