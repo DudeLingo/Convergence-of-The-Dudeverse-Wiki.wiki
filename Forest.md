@@ -13,8 +13,7 @@ Cave (Dungeon):  Could potentially lead to the caverns, or into a bear den, or 
 |  | Ambush Ninja Deer - Calls all ninja deer in the area to attack you! Can be stealth killed to silence the call. Upon releasing the call for all other Ninja Deer releases thick mist. |
 |  | Lil Mushroom Fella: |
 |  | One Punch Shroom: |
-|  |  |
-|  |  |
+|  | The Reverse Centaur Known as Horsehead Harry:  A crazy dude with a horse head and a machine gun | Rarely Spawns |
 |  | Unicorn: |
 |  | Pixie: Tiny pink, green, or blue-skinned humanoids that have delicate, fuzzy wings. If attacked, they spread tiny scales that can cause silenced or hexed upon contact. | night |
 |  | Faerie Knight: Little fae warriors that ride hornets into battle. They fly around very quickly, shooting players with arrows and using their hornet’s stingers to inflict toxic. | night |
@@ -30,7 +29,6 @@ Mini Bosses:
 | --- | --- |
 |  | Sasquatch: |
 |  | Easter Man: |
-|  | The Reverse Centaur Known as Horsehead Harry:  A crazy dude with a horse head and a machine gun |
 |  |  |
 
 Bosses:
