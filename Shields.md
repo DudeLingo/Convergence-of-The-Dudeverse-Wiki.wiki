@@ -2,7 +2,7 @@ Shields are the ultimate defensive tool for any aspiring melee player! Press and
 
 | Model | Description | Source |
 | --- | --- | --- |
-|  | Hero's Shield: The trusty bulwark of early knighthood, a good start but could do better... block with perfect timing to unleash a bash from your shield and follow up with a counterattack! | Starting equipment of the Knight Class |
+|  | Hero's Shield: The trusty bulwark of early knighthood baring the multi-headed crest of a hydra, a good start but could do better... block with perfect timing to unleash a bash from your shield and follow up with a counterattack! | Starting equipment of the Knight Class |
 |  | Obsidian Cranium: A purple-tinted shield with a skull carved in the front. This shield provides high fire resistance for its low weight. (100% Non-Elemental Resistance, and 80% Fire Resistance) |
 |  | Fortress Shield: A huge and heavy metal shield bearing a strange crest, perfect for knights who don't care about rolling! +10 Defense, +10% Damage Reduction, slightly increased Guard Point window (5 frames)|
 |  | Radiator Shield: A large Shield that is warm to the touch, can protect against the cold and provides immunity to freezing.|
