@@ -5,7 +5,7 @@ There can be different gameplay styles with a lance, for example you could turtl
 | Sprite | Description | Source |
 |---|---|---|
 |  | Swordfish: Stab people... with a FISH! |
-|  | Lance of Justice: | Underground chests |
+|  | Lance of Justice: The long lost lost lance of a Hero, but now you can use it yourself! Your next attack after a Perfect Guard is a Guaranteed critical hit. | Underground chests |
 | | Dragonlance: |
 | | Bananalance: |
 | | Drill Lance: Lance Strikes make enemy hide weaker, counterattacks ignore defense (consecutive perfectly timed blocks increase armor penetrating abilities) |
