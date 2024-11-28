@@ -10,6 +10,5 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 |  | Fatalis Sabre:  Made from the stolen fang of a prehistoric beast. The polished surface glints boldly in the sun. Each attack has a chance to cause bleeding. |
 |  | Warlord's Longsword: A mighty sword from the treacherous North. Ignores 25% of foe's defense, and has +45% critical hit damage. Attacks also have a chance to lower foes' speed. |
 |  | Thornburst Falx: A curved sword that can inflict poison upon hit. The blade has a greenish tint, and the hilt is wrapped in leaves and flowers. mobs killed by this weapon explode, with a chance to inflict venom on other nearby mobs. Mobs that are inflicted with poison or venom send small, damaging thorns flying in eight directions. |
-|  | Black scorpion stinger:  The pitch black stinger of an Emperor Scorpion, the tip oozes with toxins... | Tail cut from Emperor Scorpion |
 |  | Gracilis Blade: An amber tinted blade, imbued with the fury of an ice age. Attacks made with it can cause frozen. | Crafted using amber ivory, frosted sinew, and a rimestone |
 |  | Mortal’s Folly: A bronze dagger with a human skull carved into the hilt. Whenever you kill an enemy, there is a chance to summon a phantom spirit. The phantom will fight for you and behave like any other summon. Each spirit will persist for 2 minutes before disappearing. |
