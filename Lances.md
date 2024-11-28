@@ -9,6 +9,7 @@ There can be different gameplay styles with a lance, for example you could turtl
 | | Dragonlance: |
 | | Bananalance: |
 | | Drill Lance: Lance Strikes make enemy hide weaker, counterattacks ignore defense (consecutive perfectly timed blocks increase armor penetrating abilities) |
+|  | Black scorpion stinger:  The pitch black stinger of an Emperor Scorpion, the tip oozes with toxins... | Tail cut from Emperor Scorpion |
 | | Tyrannosaurus Spear: |
 | | Mammoth Halberd: |
 | | Tove Spear: A long spear with a twisting point, something like a corkscrew. Each third consecutive attack with the spear will send out a colourful bubble that will pop on contact, dealing damage to any nearby mobs. The weapon also has a chance to inflict __ |
