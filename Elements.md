@@ -6,7 +6,7 @@ Each enemy has its own elemental strengths and weaknesses, when an enemy is weak
 
 - 
 
-However each element has its own scaling and combinations of [Base Stats](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Levelling-Up) to scale off of, in the event that the player invests into two classes they inherently have a selection of elements they're strong in (and have to invest into others they don't get [Level-Up Bonuses](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes) from for more coverage)
+However each element has its own scaling and combinations of [Base Stats](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) to scale off of, in the event that the player invests into two classes they inherently have a selection of elements they're strong in (and have to invest into others they don't get [Level-Up Bonuses](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes) from for more coverage)
 
 | Element | Strength | Dexterity | Magic | Spirit |
 |---|---|---|---|---|
