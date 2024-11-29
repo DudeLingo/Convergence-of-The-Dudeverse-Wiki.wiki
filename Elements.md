@@ -6,20 +6,14 @@ Each enemy has its own elemental strengths and weaknesses, when an enemy is weak
 
 - 
 
-However each element has its own scaling and combinations of [Base Stats](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Levelling-Up) to scale off of, in the event that the player invests into two classes they have a selection of 
+However each element has its own scaling and combinations of [Base Stats](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Levelling-Up) to scale off of, in the event that the player invests into two classes they inherently have a selection of elements they're strong in (and have to invest into others they don't get [Level-Up Bonuses](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes) from for more coverage)
 
-| | Strength | Dexterity | Magic | Spirit |
+| Element | Strength | Dexterity | Magic | Spirit |
 |---|---|---|---|---|
-Fire: Scales from Magic and/or Spirit
-
-Water: Scales from Magic and/or Dexterity
-
-Thunder: Scales from Spirit and/or Dexterity
-
-Ice: Scales from Magic and/or Strength
-
-Earth: Scales from Strength and/or Faith
-
-Holy: Scales entirely from Faith
-
-Dark: Scales entirely from Magic
+| Fire | X | X | O | O |
+| Water | X | O | O | X |
+| Electric | X | O | X | O |
+| Ice | O | X | O | X |
+| Earth | O | X | X | O |
+| Holy | X | X | X | O |
+| Dark | X | X | O | X |
