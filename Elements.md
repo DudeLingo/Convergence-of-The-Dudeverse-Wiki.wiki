@@ -8,7 +8,7 @@ Each enemy has its own elemental strengths and weaknesses, when an enemy is weak
 
 However each element has its own scaling and combinations of [Base Stats](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) to scale off of, in the event that the player invests into two classes they inherently have a selection of elements they're strong in (and have to invest into others they don't get [Level-Up Bonuses](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes) from for more coverage). 
 
-The table below lists the elements and what base stats they scale off of, *X* means it doesn't have an effect while *O* means it scales off each of two stats (each element should be viable off of one stat and really strong off two, like if someone had a Magic Knight playstyle their strongest element would be Ice).
+The table below lists the elements and what base stats they scale off of, *X* means it doesn't have an effect while *O* means it scales off each of two stats (each element should be viable off of one stat and really strong off two, like if someone had a Magic Knight playstyle their strongest element would be Ice. Alternatively it could scale entirely off the stat with the most investment and ignore the other, an "or", rather than an "and/or", could be better for balancing.).
 
 | Element | Strength | Dexterity | Magic | Spirit |
 |---|---|---|---|---|
@@ -19,3 +19,5 @@ The table below lists the elements and what base stats they scale off of, *X* me
 | Earth | O | X | X | O |
 | Holy | X | X | X | O |
 | Dark | X | X | O | X |
+
+The combination of a Magic and Summoning class gives the player full elemental coverage and a particular strength in Fire.
