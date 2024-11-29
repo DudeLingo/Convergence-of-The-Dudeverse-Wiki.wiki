@@ -11,7 +11,9 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 | --- | --- |
 
 ## [Lances](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Lances)
-*Description*
+Lances are a very long melee weapon used for defensive and Perfect Guard oriented gameplay
+
+There can be different gameplay styles with a lance, for example you could turtle behind a [Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) for maximum defense against oncoming hordes of mobs and being at close range with a scary boss and tanking everything, or have a bit of skill with Perfect Guarding for a more “in your face” aggressive lancing technique with lots of counterattacks!
 | Model | Name |
 | --- | --- |
 
