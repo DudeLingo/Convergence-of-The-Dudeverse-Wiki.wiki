@@ -4,6 +4,8 @@ Elemental Attack is occasionally inherit to [Weapons](https://github.com/DudeLin
 
 Each enemy has its own elemental strengths and weaknesses, when an enemy is weak to an element the elemental damage is multiplied by 2, and when the enemy is strong against the element the damage is reduced by x1.5 (could be subject to change, then again elemental hitzones could be too complicated)
 
+Elements can be combined on the field to have special effects, see [Elemental Fusion](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elemental-Fusion)
+
 - 
 
 However each element has its own scaling and combinations of [Base Stats](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) to scale off of, in the event that the player invests into two classes they inherently have a selection of elements they're strong in (and have to invest into others they don't get [Level-Up Bonuses](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes) from for more coverage). 
