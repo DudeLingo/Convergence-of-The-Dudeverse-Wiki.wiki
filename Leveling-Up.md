@@ -26,11 +26,12 @@ The base stats are as follows:
 
 | UI Sprite | Description | Additional details |
 | --- | --- | --- |
-|  | Stamina: Gives a higher amount of stamina than leveling any other stat. Along with being able to carry heavier equipment without being hindered, depending on weight % you have more roll invincibility and flight time | Starting max stamina: 100Starting Weight Capacity:  50 units |
+|  | Stamina: Gives a higher amount of stamina than leveling any other stat. | Starting max stamina: 100 |
+|  | Weight Capacity: Be able to carry heavier equipment without being hindered, depending on weight % you have more roll invincibility | Starting Weight Capacity: 50 units |
 |  | Mystic Proficiency: Increases the amount of MP more than any stat | Starting MP: 100 |
-|  | Strength: increases damage of big strong weapons | Standard damage stat for Melee Classes (Fighter, Warrior) |
-|  | Dexterity: increases damage for quicker, less damaging weapons | Standard damage stat for Ranged Classes (Ranger, Gunslinger) |
-|  | Magic: increases damage of mystical equipment | Standard damage stat for Magic Classes (Mage, Sorcerer) |
-|  | Spirit: Increases the damage of friendly creatures! | Standard damage stat for summoning classes (Summoner, Shaman) |
+|  | Strength: Increases damage of big strong weapons (along with aiding Ice, and Earth damage) | Standard damage stat for Melee Classes (Fighter, Warrior) |
+|  | Dexterity: Increases damage for quicker, less damaging weapons (along with aiding Water, and Electric damage) | Standard damage stat for Ranged Classes (Ranger, Gunslinger) |
+|  | Magic: Increases damage of mystical equipment, (along with aiding Fire, Water, Ice, and Dark damage) | Standard damage stat for Magic Classes (Mage, Sorcerer) |
+|  | Spirit: Increases the damage of friendly creatures, (along with aiding Fire, Electric, Earth, and Holy damage) | Standard damage stat for summoning classes (Conjurer, Shaman) |
 
 Respecing: The action of reallocating all of your level points to try out a different build, can be done any time you'd want after reaching level __ and being in a town.
