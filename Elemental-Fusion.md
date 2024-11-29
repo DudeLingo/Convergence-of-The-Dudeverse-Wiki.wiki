@@ -1,4 +1,4 @@
-When any two elements come in contact with one another there is always a either a reaction or cancelling of elements. Elemental fusion can occur in the environment, attacking a mob that has elemental aspect on it (elemental mob, or hit with an element), dual-casting, and elemental/enchanted weaponry. Not only can elements be strengthened with fusion, but one can make whole new debuffs to inflict foes with!
+When any two [Elements](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elements) come in contact with one another there is always a either a reaction or cancelling of elements. Elemental fusion can occur in the environment, attacking a mob that has elemental aspect on it (elemental mob, or hit with an element), dual-casting, and elemental/enchanted weaponry.
 
 | + | Fire | Water | Lightning | Earth | Ice | Holy | Dark |
 | --- | --- | --- | --- | --- | --- | --- | --- |
