@@ -27,7 +27,7 @@ mobs:
 |  | Vulture: |
 |  | Rattlesnake:  Small, camouflaged, but deadly, the rattlesnake has a bite with a high crit chance (so it is a thing?) and poison. |
 |  | Den Defender:  In the den?  Perhaps, the big momma rattlesnake with an even bigger bite and venom. Has the ability to summon Rattlesnakes through eggs in combat. |
-|  | Royal Scorpion:  The royal guard to the Emperor Scorpion, very annoying and will swarm you with their Poison stingers. |
+|  | Royal Scorpion: Jet black arthropods that are the royal guard of the Emperor Scorpion, processing venomous tails and claws that can eject venom they are quite dangerous on their own merits. |
 |  | Pachycephalosaurus: |
 |  | Gorgonops: |
 |  | Giga Gila Monster: A huge lizard that can smack you with its fatty tail, dealing lots of knockback with a chance to bruise. It can also inflict toxin with its bite. |
