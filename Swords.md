@@ -4,6 +4,7 @@ The perfect jack of all trades weapon for an up and coming knight. Swords offer 
 | --- | --- | --- |
 |  | Sword of Chivalry: The trusty sidearm of early knighthood, could do better though... whoever knew chivalry was still alive. At full health, sword swings release a projectile dealing half of the sword's motion value in damage. | Starting equipment of the Knight Class |
 |  | Katana: |
+|  | Thoracic Sabre: A dreadful looking blade made for the Tony, out of the Tony! It's all come full circle and yes the implications are it's made out of human bones and yes, its also still very much un-alive, pulsating malicious necromantic energy but why not just swing it around for a while?  | Crafting: Evil Eye x1, Vertebrae x10,  |
 |  | The Dragonblade: |
 |  | Tiny Sword: Oh you thought it was a dagger huh? Nope! Its a tiny sword! (It has a greatly extended invisible hitbox) |
 |  | Cutlass |
