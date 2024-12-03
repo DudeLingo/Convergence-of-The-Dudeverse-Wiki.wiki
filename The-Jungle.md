@@ -15,7 +15,7 @@ mobs:
 |  | Sundew:  A plant covered in tentacle like appendages tipped with sticky digestive juices, whatever you do, DONT TOUCH IT |
 |  | Light Green Slime: |
 |  | Stinq Bug: |
-|  | Dromeosaur: |
+|  | Dromeosaur: can use rudimentary martial arts |
 |  | Alpha Dromeosaur: |
 |  | Therizinosaurus: |
 |  | Arapaima: |
