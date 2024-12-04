@@ -23,7 +23,6 @@ In cases of bows that convert ammo into unique projectiles, the base damage of a
 | | Pest Flinger | | 1 Leech Launcher + 1 Viperstring + ___|
 | | Bow of Apollo: A bow said to have been used by a god of light, music, and poetry. Standard wooden arrows fired are transformed into flaming bronze arrows. Each of these projectiles has a 50% chance to burn enemies upon hit. Enemies killed by these arrows release a burst of bright light that blinds any enemies within a certain radius of that foe. If you are hit by an attack while wielding this bow, there is a chance that the attacker will be blinded for 3 seconds. |
 | | Zeus' Boltsender: An elegant, powerful marble-colored bow. Converts arrows into incredibly fast lighting bolts that have a chance to paralyze foes. A charged shot will fire multiple larger lightning bolts, which each deal more damage and have a chance to shock. Larger bolts jump to another nearby enemy, with the same effects as the first large bolt. It can travel to a number of other nearby mobs equal to the level you charge it. |  Lvl 0: Power / Lvl 1:  Rapid (two bolts) / Lvl 2:  Rapid (3 bolts) / Lvl 3:  Rapid (5 bolts) |
-| | Vine Bow: |
 | | MachineBow: |
 | | Composite Bow: (but it's actually made out of Carbon Fiber) |
 | |  |
