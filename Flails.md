@@ -1,4 +1,4 @@
-Chained (Weapons)[https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons] that have incredible range. Light attacks send the flail out directly and heavy attacks sweep the flail in an arc which can be very good for crowd control, as you hold the button for a heavy attack you swing the flail above your head which can be great for crowd control. Some flails can even pull the enemy closer if need be.
+Chained [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) that have incredible range. Light attacks send the flail out directly and heavy attacks sweep the flail in an arc which can be very good for crowd control, as you hold the button for a heavy attack you swing the flail above your head which can be great for crowd control. Some flails can even pull the enemy closer if need be.
 
 | Description | Source |
 | --- | --- |
