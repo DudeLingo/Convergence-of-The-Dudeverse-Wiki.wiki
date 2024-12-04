@@ -10,7 +10,7 @@ There are a few different types of charged attacks on bows which include:
 
 The higher charge level a shot type is on a bow, the stronger it is. A level 3 spread shot is stronger than a level 2, 1, or 0 (Uncharged) because it takes longer to charge.
 
-**The player can run and dodge while charging their bow.**
+**The player can run while charging their bow.**
 
 In cases of bows that convert ammo into unique projectiles, the base damage of another arrow type and status can be applied.
 
