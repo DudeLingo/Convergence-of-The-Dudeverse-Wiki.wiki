@@ -1,4 +1,4 @@
-Bows are ranged weapons that require [Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Arrows) to be used and are mostly for mid-range combat, bows are very intensive on stamina due to the weapon being very oriented on movement and charging up attacks. They excel at inflicting debuffs, and in some cases elemental damage because of their capacity to hit multiple times. 
+Bows are ranged weapons that require [Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Arrows) to be used and are mostly for mid-range combat, bows are very intensive on stamina due to the weapon being very oriented on movement and charging up attacks. They excel at inflicting debuffs and/or elemental damage because of their capacity to hit multiple times. 
 
 There are a few different types of charged attacks on bows which include:
 
