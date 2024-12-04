@@ -24,10 +24,6 @@ Notes:
 
 Big Fatty naturally spawns in the Royal Frontier when the player reaches level __
 
-Big Fatty will also be encountered as the tutorial boss, either giving the player a rival in the main game, or a head-start in player progression
-
 Advanced classes will be available for purchase from the Innkeeper after the first defeat of Big Fatty
 
 Big Fatty will not cause collateral damage to itself, but will trigger Elemental Fusion effects against you
-
-Big Fatty will drop certain weapons depending on the element he is defeated on (the element of the final slime), and of course a no-hit drop if the player did not take damage during the fight
