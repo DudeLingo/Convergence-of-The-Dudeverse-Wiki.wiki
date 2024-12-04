@@ -7,7 +7,7 @@ What the boss is supposed to teach the player: Big Fatty should be able to teach
 | Defense | 15 |
 | Poise |  |
 | Hitzones | Body: 50 |
-| Elemental Resistance | Fire: Weak - Water: Neutral (Weak) - Thunder: Neutral (Weak) - Earth: Neutral (Weak) - Ice: Neutral (Weak) - Holy: Neutral - Dark: Neutral(): Elemental Forms |
+| Elemental Resistance | Fire: Weak - Water: Neutral (Weak) - Thunder: Neutral (Weak) - Earth: Neutral (Weak) - Ice: Neutral (Weak) - Holy: Neutral - Dark: Neutral - *(): Elemental Forms* |
 | Debuffs | Base form: None - Fire Form: Burning - Water Form: Drenched - Thunder Form: Shocked - Earth Form: Tremors - Ice Form: Frozen |
 | Immunities | Petrification |
 | Drops | Slimy Heart: Consumable. Player gains an additional Class Rune Slot - Essence of Mastery: Crafting material to be combined with a [Weapon](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) to create a very powerful accessory.
