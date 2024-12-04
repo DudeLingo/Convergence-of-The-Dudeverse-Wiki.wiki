@@ -2,7 +2,7 @@ The epitome of "BIG BONK GO BOOM!". Warhammers take advantage of their powerful 
 
 | Sprite | Description | Source |
 | --- | --- | --- |
-|  | Big Club: |  |
+|  | Femur Breaker: | |
 |  | Drumstick: A leg like appendage of some type of humongous poultry, it’s searing juices scorch your enemies! Upon getting hit in the middle of an attack, you gain a large health regeneration boost. | |
 |  | CrabBane: |
 |  | The Attitude Adjuster: |
