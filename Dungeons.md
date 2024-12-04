@@ -32,8 +32,6 @@ Floor Bosses:
 
 | Model | Description | Tier |
 | --- | --- | --- |
-|  | Evil Eye: | 2 |
-|  | The Watcher: |  |
 |  |  |  |
 
 Invaders: But that’s not all! Nono, among everything else there are special monsters that invade dungeons, these beasts are significantly powerful and can appear anywhere in your dungeon if you’re unlucky enough, or if you’re REALLY unlucky then multiple can spawn at once! With the more mobs you defeat in a dungeon the higher chance it is to attract one of them, because who doesn’t need to eat right?  You can also summon a random one by setting down some *Gross Meat*. They’re most likely stronger than the boss of your current floor so proceed with caution.  They’re also hyper aggressive and will attack any unsuspecting player or enemy, and can follow the player anywhere but boss rooms.  (A special screen effect, sound effect, with a portal to spawn the Invader, and music too)
