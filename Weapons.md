@@ -23,7 +23,7 @@ Chained weapons that have incredible range. Light attacks send the flail out dir
 | --- | --- |
 
 ## [Warhammers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Warhammers)
-*Description*
+The epitome of "BIG BONK GO BOOM!". Warhammers take advantage of their powerful overhead swings for high knockback, single hit damage, and the inherit ability to stun enemies when hit on their head primarily (can be other parts too idk).
 | Model | Name |
 | --- | --- |
 
@@ -33,14 +33,14 @@ Chained weapons that have incredible range. Light attacks send the flail out dir
 | --- | --- |
 
 ## [Shields](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields)
-*Description*
+Shields are the ultimate defensive tool for any aspiring melee player! Press and hold down the attack button for them to block incoming damage, and if done with perfect timing you can unleash a Perfect Guard to turn the tide of your defensive gameplay into a counter attack!
 | Model | Name |
 | --- | --- |
 
 # Ranged Weapons
 
 ## [Bows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Bows)
-*Description*
+Bows are ranged weapons that require [Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Arrows) to be used and are mostly for mid-range combat, bows are very intensive on stamina due to the weapon being very oriented on movement and charging up attacks. They excel at inflicting debuffs and/or elemental damage because of their capacity to hit multiple times. 
 | Model | Name |
 | --- | --- |
 
