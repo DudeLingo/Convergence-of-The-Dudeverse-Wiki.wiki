@@ -7,20 +7,10 @@ What the boss is supposed to teach the player: Big Fatty should be able to teach
 | Defense | 15 |
 | Poise |  |
 | Hitzones | Body: 50 |
-| Elemental Resistance | Fire: WeakWater: Neutral (Weak)Thunder: Neutral (Weak)Earth: Neutral (Weak)Ice: Neutral (Weak)Holy: NeutralDark: Neutral(): Elemental Forms |
-| Debuffs | Base form: NoneFire Form: BurningWater Form: DrenchedThunder Form: ShockedEarth Form: TremorsIce Form: Frozen |
+| Elemental Resistance | Fire: Weak - Water: Neutral (Weak)Thunder: Neutral (Weak)Earth: Neutral (Weak)Ice: Neutral (Weak)Holy: Neutral - Dark: Neutral(): Elemental Forms |
+| Debuffs | Base form: None - Fire Form: Burning - Water Form: Drenched - Thunder Form: Shocked - Earth Form: Tremors - Ice Form: Frozen |
 | Immunities | Petrification |
-| Drops | Slimy Heart: Consumable. Player gains an additional Class Rune Slot
-
-Fighter Insignia: Melee Damage up 15%, all other forms of damage -15%
-
-Ranger Insignia: Ranged Damage up 15%, all other forms of damage -15%
-
-Mage Insignia: Magic Damage up 15%, all other forms of damage -15%
-
-Conjurer Insignia: Summoning Damage up 15%, all other forms of damage -15%
-
-(Insignia drops corresponds to class rune(s) player has equipped upon kill) |
+| Drops | Slimy Heart: Consumable. Player gains an additional Class Rune Slot - Essence of Mastery: Crafting material to be combined with a [Weapon](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) to create a very powerful accessory.
 
 | Moveset | Moveset (Elemental Mode) |
 | --- | --- |
