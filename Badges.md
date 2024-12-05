@@ -1,4 +1,4 @@
-Badges are equipable items that you can get from dungeons or buy from NPCs, they apply extra effects after drinking a potion, you can only equip 2 so choose carefully!
+Badges are equipable items that you can get from dungeons or buy from NPCs, they apply extra effects after drinking a [Potion](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Potions), you can only equip 2 so choose carefully!
 
 | Sprite | Description |
 | --- | --- |
