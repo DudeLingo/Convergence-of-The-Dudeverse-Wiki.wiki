@@ -10,24 +10,19 @@ Melee Skills:
 | Swords, Fighter | Aerial Swing I: The user swings their weapon directly overhead, used to hit aerial enemies | Aerial Swing II: | Aerial Swing III: |
 | Swords, Mage | Storm Blade I: Sends out a projectile made entirely made of air, disrupts flying creatures. |  |  |
 | Swords, Fighter | Backhop Slash I: Swings the sword while hopping backwards with I-Frames, can quickly follow up with other moves. Heavy attack comes out instantly with fully charged motion value. |  |
-| Swords, Mage | Burning Blade:  |  |  |
-| Swords, Mage | Aqueous Blade:  |  |  |
-| Swords, Mage | Freezing Blade:  |  |  |
-| Swords, Mage | Seismic Blade:  |  |  |
-| Swords, Mage | Thundercrack Blade:  |  |  |
-| Swords, Mage | Divine Blade:  |  |  |
-| Swords, Mage | Shadow Blade:  |  |  |
-| Any Melee Weapon, Mage | Arcane Sphere I: Puts a sphere of Magic out, releasing projectiles when hit. These projectiles deal damage equal to the amount of magic damage on the weapon hitting the sphere. |  |  |
-| Spears | Long Jump I: The user leaps a long distance forward and stabs a target, damage scales with how far the target is hit | Long Jump II: Upgraded version of Long Jump I, the user leaps further | Long Jump III: Upgraded version of Long Jump II, the user leaps even further |
-| Spears | High Jump I: Leaping high into the air, the user gets to aim where they land with a plunging attack. Able to down flying enemies down | High Jump II: | High Jump III: |
-| Spears | Rapid Jab I: | Rapid Jab II: | Rapid Jab III: |
-| Spears/Lances | Shield Piercer I: | Shield Piercer II: | Shield Piercer III: |
-| Lances | Charge I: The user buckles down and runs, lance in hand. Running continuously hits foes and draining stamina, the player can finish the running by stopping or a big stab. (running speed is impacted by player movement speed, running damage scales with player speed) | Charge II: Upgraded Charge I, player goes faster if running long enough | Charge III: Upgraded Charge II, the player goes even further beyond in pure speed |
+| Melee Weapons, Mage | Burning Blade:  |  |  |
+| Melee Weapons, Mage | Aqueous Blade:  |  |  |
+| Melee Weapons, Mage | Freezing Blade:  |  |  |
+| Melee Weapons, Mage | Seismic Blade:  |  |  |
+| Melee Weapons, Mage | Thundercrack Blade:  |  |  |
+| Melee Weapons, Mage | Divine Blade:  |  |  |
+| Melee Weapons, Mage | Shadow Blade:  |  |  |
+| Lances | Shield Piercer I: | Shield Piercer II: | Shield Piercer III: |
 | Lances | Spiral Thrust I: The user builds their power and releasing a powerful multi-hitting thrust attack. You are left vulnerable when building the power, but reaping great reward for your effort. | Spiral Thrust II: | Spiral Thrust III: |
 | Lances | Piercing Dash I: | Piercing Dash II: | Piercing Dash III: |
 | Warhammers | Strike of Utter Annihilation I: The user charges power for 10 seconds for a devastating blow, movement is very slow. Strongest single hitting attack. Deals significantly less damage if swung uncharged.(deals 10x weapon's true base damage) | Strike of Utter Annihilation II: Upgrade of Strike of Utter Annihilation I, allows for slightly faster movement while charging and additional poise. The hit gains a huge vertical hitbox for hitting airborne targets dealing equal damage. | Strike of Utter Annihilation III: Strike of Utter Annihilation II, a massive shockwave is sent out from the weapon after striking, dealing equal damage. Shockwave and weapon can both hit at once. |
 | Warhammers | Savage Rush I: Roaring with anger you get a damage boost and charge your opponent, dealing multiple hits, is invincible to projectiles, and a high knockback finisher | Savage Rush II: Upgraded Savage Rush I, higher damage boost and covers more distance | Savage Rush III: Upgraded Savage Rush II, can continuously charge while holding down the button |
-| Warhammers | Flex I: The user flexes their muscles violently, able to take attacks to the face and respond accordingly. Similar to a guardpoint, but you get hit instead to trigger effects from Warhammers. |  |  |
+| Warhammers | Flex I: |  |  |
 | Flails |  |  |  |
 | Strikers | Drain Punch I: A powerful punch that grants 50% lifesteal | Drain Punch II: Upgrade of Drain punch I, more powerful and grants 75% lifesteal | Drain Punch III: Upgrade of Drain punch II, even more powerful and grants 100% lifesteal |
 | Strikers | Divekick I: A midair kick that resets the amount of air dodges and double jumps, used as a combo extender. |  |  |
@@ -42,10 +37,10 @@ Shield Skills:
 
 | Requirements | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- | --- |
-| Any Shield | Healing Powder I: Covers the shield in a healing powder that restores a small amount of health when blocking an attack. When Guardpointing, the restoration is stronger. | Healing Powder II: Upgraded version of Healing Powder I, blocking attacks heals a bit more, and regenerates health over time. | Healing Powder III: Upgraded version of Healing Powder II, effects are stronger and affect nearby players and summons |
+| Any Shield | Healing Powder I: Covers the shield in a healing powder that restores a small amount of health when blocking an attack. When Perfect Blocking, the restoration is stronger. | Healing Powder II: Upgraded version of Healing Powder I, blocking attacks heals a bit more, and regenerates health over time. | Healing Powder III: Upgraded version of Healing Powder II, effects are stronger and affect nearby players and summons |
 | Any Shield | Shield Bash I: | Shield Bash II: | Shield Bash III: |
 | Any Shield | Taunt I: | Taunt II: | Taunt III: |
-| Any Shield, Mage | Fire Counter I: Imbues your Shield with a flaming aura, upon landing a Guard Point the shield casts Combustion I | Fire Counter II: Has the same effect as Fire Counter I, except the shield casts | Fire Counter III: Has the same effect as Fire Counter II, except the shield casts |
+| Any Shield, Mage | Fire Counter I: | Fire Counter II: | Fire Counter III: |
 | Any Shield, Mage | Water Counter I: |  |  |
 | Any Shield, Mage | Thunder Counter I: |  |  |
 | Any Shield, Mage | Ice Counter I: |  |  |
