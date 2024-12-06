@@ -1,0 +1,3 @@
+Enchantments are a type of [Skill]() that players using a combination of Magic and Melee [Classes]() can use, *add more in a little bit*. Act like spells because they take time to charge up, and use mana in addition to stamina
+
+Lasts 2 minutes, adds another hit to melee attacks for a total of 2 hits per attack. Adds to a weapon's innate element if there is one, does not replace it. It adds ___ damage equal to half of the weapon's base damage, and your shield's magic base damage (includes shield enchantments) before bonuses. Both light and heavy attacks have unique effects, probably leaving elemental effects on the ground for fusion to occur. The heavy attack effect happens when Perfect Blocking as well. 
