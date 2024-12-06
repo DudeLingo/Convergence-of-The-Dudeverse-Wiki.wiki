@@ -10,13 +10,6 @@ Melee Skills:
 | Swords, Fighter | Aerial Swing I: The user swings their weapon directly overhead, used to hit aerial enemies | Aerial Swing II: | Aerial Swing III: |
 | Swords, Mage | Storm Blade I: Sends out a projectile made entirely made of air, disrupts flying creatures. |  |  |
 | Swords, Fighter | Backhop Slash I: Swings the sword while hopping backwards with I-Frames, can quickly follow up with other moves. Heavy attack comes out instantly with fully charged motion value. |  |
-| Melee Weapons, Mage | Burning Blade: |  |  |
-| Melee Weapons, Mage | Aqueous Blade:  |  |  |
-| Melee Weapons, Mage | Freezing Blade:  |  |  |
-| Melee Weapons, Mage | Seismic Blade:  |  |  |
-| Melee Weapons, Mage | Thundercrack Blade:  |  |  |
-| Melee Weapons, Mage | Divine Blade:  |  |  |
-| Melee Weapons, Mage | Shadow Blade:  |  |  |
 | Lances | Shield Piercer I: | Shield Piercer II: | Shield Piercer III: |
 | Lances | Spiral Thrust I: The user builds their power and releasing a powerful multi-hitting thrust attack. You are left vulnerable when building the power, but reaping great reward for your effort. | Spiral Thrust II: | Spiral Thrust III: |
 | Lances | Piercing Dash I: | Piercing Dash II: | Piercing Dash III: |
