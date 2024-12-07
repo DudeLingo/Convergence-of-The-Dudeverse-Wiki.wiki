@@ -2,10 +2,10 @@ Shields are the ultimate defensive tool for any aspiring melee player! Press and
 
 | Model | Description | Source |
 | --- | --- | --- |
-|  | Hero's Shield: The trusty bulwark of early knighthood baring the multi-headed crest of a hydra, a good start but could do better... block with perfect timing to unleash a bash from your shield and follow up with a counterattack! | Starting equipment of the Knight Class |
+| ![snap2024-12-06-16-44-14](https://github.com/user-attachments/assets/5282fc9f-cffc-48e9-a211-63a140e5f862) | Hero's Shield: The trusty bulwark of early knighthood baring the multi-headed crest of a hydra, a good start but could do better... block with perfect timing to unleash a bash from your shield and follow up with a counterattack! | Starting equipment of the Knight Class |
 |  | Obsidian Cranium: A purple-tinted shield with a skull carved in the front. This shield provides high fire resistance for its low weight. (100% Non-Elemental Resistance, and 80% Fire Resistance) |
-|  | Fortress Shield: A huge and heavy metal shield bearing a strange crest, perfect for knights who don't care about rolling! +10 Defense, +10% Damage Reduction, slightly increased Guard Point window (5 frames)|
-|  | Radiator Shield: A large Shield that is warm to the touch, can protect against the cold and provides immunity to freezing.|
+| ![snap2024-12-06-16-43-08](https://github.com/user-attachments/assets/d1e341a3-9698-4a15-9f81-64bd8fb603da) | Fortress Shield: A huge and heavy metal shield bearing a strange crest, perfect for knights who don't care about rolling! +10 Defense, +10% Damage Reduction, slightly increased Guard Point window (5 frames)|
+| ![snap2024-12-06-16-43-13](https://github.com/user-attachments/assets/2b544bbd-7d54-4643-b3f1-c8a793592e14) | Radiator Shield: A large Shield that is warm to the touch, can protect against the cold and provides immunity to freezing.|
 |  | Ciervo Cráneo de Fierro: |
 |  | Bloodletting Shield: Grants 10% lifesteal when on hand, but you are inflicted with Bleeding. Guard Pointing attacks have a chance to inflict hemmorage on enemies. |
 |  | Leaf Shield: A normal looking heater shield with leaf patterns strewn about it, but the shield itself has an aura on it that increases stamina regeneration. |
