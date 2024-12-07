@@ -2,7 +2,7 @@
 
 | Weapon Model | Summon Model | Description | Source |
 |---|---|---|---|
-|  |  | Plecopog: A small, amphibious fish-like creature with shiny teal-blue scales and very short legs. They attack by spitting small bubbles and biting with toothless jaws.This is the first summon available to the conjurer class. |
+|  |  | Plecopog: A small, amphibious fish-like creature with shiny teal-blue scales and very short legs. They attack by spitting small bubbles and biting with toothless jaws. | This is the first summon available to the conjurer class. |
 |  |  | Water Droplet Stave: Summon water droplets to fight for you! |
 |  |  | Rabbit Stave: Summons angry rabbits to bite your opponents heads! |
 |  |  | Cactoid Commander's Battle Standard: Cycles between 3 different cactoids in this order: Punching Cactoid, Spiky Cactoid, and Spine Shooter Cactoid. All cactoids deal 50% thorns damage to the attacker when hit with a non projectile attack. (Potentially can lure Dynastros' aggro) |
