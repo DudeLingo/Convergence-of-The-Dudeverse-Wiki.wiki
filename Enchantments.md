@@ -4,10 +4,10 @@ Enchantments are a type of [Skill](https://github.com/DudeLingo/Convergence-of-T
 
 | Weapon Type/Class Requirement | Level 1 | Level 2 | Level 3 | Source |
 | --- | --- | --- | --- | --- |
-| Melee Weapons, Mage | Smoldering Blade: Effect time is 100 seconds |  |  |
-| Melee Weapons, Mage | Tidal Blade: Adds another hit to melee attacks for a total of 2 hits per attack. It adds water damage equal to your shield's magic base damage, and half of the weapon's melee base damage (includes shield enchantments) before bonuses. Light attacks release a trail of homing bubbles that deal 15 motion value and make puddles when they pop, heavy attacks and perfect blocks send out a whirlpool that sucks mobs into a vacuum that deals rapid water damage. Effect time lasts 100 seconds. |  |  |
-| Melee Weapons, Mage | Glacial Blade:  |  |  |
-| Melee Weapons, Mage | Tectonic Blade:  |  |  |
-| Melee Weapons, Mage | Thundercrack Blade:  |  |  |
-| Melee Weapons, Mage | Celestial Blade:  |  |  |
-| Melee Weapons, Mage | Void Blade:  |  |  |
+| Swords/Lances, Mage | Smoldering Blade I: Effect time is 100 seconds |  |  |
+| Swords/Lances, Mage | Tidal Blade I: Adds another hit to melee attacks for a total of 2 hits per attack. It adds water damage equal to your shield's magic base damage, and half of the weapon's melee base damage (includes shield enchantments) before bonuses. Light attacks release a trail of homing bubbles that deal 15 motion value and make puddles when they pop. Effect time lasts 100 seconds. | Tidal Blade II: Total of 3 hits per attack. Now adds water damage equal to your shield's magic base damage, and the weapon's melee base damage (includes shield enchantments) before bonuses. Heavy attacks and perfect blocks send out a whirlpool that sucks mobs into a vacuum that deals rapid water damage. Effect time is now 150 seconds. |  |
+| Swords/Lances, Mage | Glacial Blade I:  |  |  |
+| Swords/Lances, Mage | Tectonic Blade I:  |  |  |
+| Swords/Lances, Mage | Thundercrack Blade I:  |  |  |
+| Swords/Lances, Mage | Celestial Blade I:  |  |  |
+| Swords/Lances, Mage | Void Blade I:  |  |  |
