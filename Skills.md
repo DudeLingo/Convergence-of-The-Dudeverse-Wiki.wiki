@@ -49,6 +49,5 @@ Ranged Skills
 | Bows | Volley I: Shoots a volley of arrows into the air that rain down on the cursor position | Volley II: | Volley III: |
 | Bows | Magic Bolt I: Fires 4 magically imbued arrows that create a helix pattern and slightly home in on enemies | 8 | 12 |
 | Bows | Ricochet Shot I: |  |  |
-| Guns | Slide I: |  |  |
-| Guns | Coin Throw I: Throws a coin into the air, any single projectile that hits the coin gets reflected towards the enemy's weakest hitzone |  | any projectile |
-|  |  |  |  |
+| Guns/Throwers | Slide I: |  |  |
+| Throwers | Burst Emission I: Charge up your thrower to deliver a powerful aoe blast of whatever combination of elements you have and render the battlefield desolate. | Burst Emission II: Has a higher charge level and can repeat it multiple times and aim it |  |
