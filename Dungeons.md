@@ -20,8 +20,8 @@ Dungeon Exclusive Mobs/Minibosses:
 
 | Model | Description | Tier |
 | --- | --- | --- |
-|  | Mimic: These mischievous creatures disguise themselves as treasure chests or other objects for their diet of moronic adventurers to be satiated. Just be careful and hit anything you can! (Mimics drop chest loot depending where they spawn) |  |
-|  | Brain Peeler: There's a reason Octopus of different dimensions have such short lifespans, its because they're too dangerous to be left alive. An Octopus rapidly evolves beyond its normal death date, growing a human-like bipedal structure. It is speculated that the most ancient of Octopus created Arcania, and founded the Magic School as a result, only for the institution to become inevitably corrupt | Library of Arcania |
+| ![snap2024-12-06-17-10-13](https://github.com/user-attachments/assets/d93da4c7-3159-48a8-beaa-683de0991f70) | Mimic: These mischievous creatures disguise themselves as treasure chests or other objects for their diet of moronic adventurers to be satiated. Just be careful and hit anything you can! (Mimics drop chest loot depending where they spawn) |  |
+| ![Brain_Peeler](https://github.com/user-attachments/assets/1885bcb8-3ad8-4c3c-94a6-e52a8e284dbe) | Brain Peeler: There's a reason Octopus of different dimensions have such short lifespans, its because they're too dangerous to be left alive. An Octopus rapidly evolves beyond its normal death date, growing a human-like bipedal structure. It is speculated that the most ancient of Octopus created Arcania, and founded the Magic School as a result, only for the institution to become inevitably corrupt | Library of Arcania |
 |  | Peeper: |  |
 |  | Creeper: |  |
 |  | Annihilataur: |  |
