@@ -2,7 +2,7 @@ A particularly important combat system within Convergence of The Dudeverse, whic
 
 Equipping skills on a weapon require certain NPCs to do so, and are able to be equipped if the weapon is of the required type. Weapons can also have multiple weapon typings.
 
-For Magic based skills: see [Spells](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Spells)
+For Magic based skills: see [Spells](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Spells), and Melee + Magic Skills see [Enchantments}(https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Enchantments)
 
 Melee Skills:
 
