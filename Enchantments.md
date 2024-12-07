@@ -11,3 +11,10 @@ Enchantments are a type of [Skill](https://github.com/DudeLingo/Convergence-of-T
 | Swords/Lances, Mage | Thundercrack Blade I:  |  |  |
 | Swords/Lances, Mage | Celestial Blade I:  |  |  |
 | Swords/Lances, Mage | Void Blade I:  |  |  |
+| Shield, Mage | Smoldering Counter I: | Fire Counter II: | Fire Counter III:
+| Shield, Mage | Tidal Counter I: |   |  
+| Shield, Mage | Glacial Counter I: |   |  
+| Shield, Mage | Tectonic Counter I: |   |  
+| Shield, Mage | Thundercrack Counter I: |   |  
+| Shield, Mage | Celestial Counter I:
+| Shield, Mage | Void Counter I: | Dark Counter II: | Dark Counter III:
