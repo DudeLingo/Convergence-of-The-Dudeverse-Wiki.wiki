@@ -52,19 +52,3 @@ Ranged Skills
 | Guns | Slide I: |  |  |
 | Guns | Coin Throw I: Throws a coin into the air, any single projectile that hits the coin gets reflected towards the enemy's weakest hitzone |  | any projectile |
 |  |  |  |  |
-
-Rituals/Shamanic Rituals: Skills for summoning staves, uses open summon slots and mana/casting time to use. Very temporary summon that can buff your summons and potentially other players. Debuffs are applied to enemies at later levels.
-
-| Requirements | Level 1 | Level 2 | Level 3 |
-| --- | --- | --- | --- |
-| Any Summoning Stave | Fruitbird Frenzy I: Using 1-3 open summon slots you summon 1-3 Fruitbirds, the birds fly in a straight line and home in on enemies at a short distance, healing yourself and summons for 10% of life totals(sets the standards for rituals, debuffs are applied at later levels) |  |  |
-| Any Summoning Stave | Old man |  |  |
-| Any Summoning Stave | Bat Vortex:  Summons bats that form into a circle until your summons get to maximum, each individual bat homes into mobs. |  |  |
-| Any Summoning Stave | Ape Punch |  |  |
-| Any Summoning Stave | Huge Toad: Spawns a very large and hungry toad. The toad sits stationary until an enemy comes in range, when it launches its tongue. mobs caught by it will be held inside the toad’s belly for 4 seconds, temporarily unable to move. They’re also poisoned, drenched, and slowed. The debuffed foe will be spat out after the duration, along with saliva that will poison and drench other nearby mobs it touches. The toad will disappear at this point. |  |  |
-| Any Summoning Stave | Strike of the Crocodilia: Conjure a massive crocodile that leaps out of the ground, taking a huge bite out of whatever poor creature is caught in its jaws. |  |  |
-| Any Summoning Stave | Incandescent Charge: Send forth a fiery bull that will gore and burn foes in a straight path, as well as potentially stun and bruise them. The bull disappears after charging for a considerable distance, and it will pierce up to four mobs, bursting into flames once it hits the fifth. |  |  |
-| Any Summoning Stave | Interdimensional Tentacle:  Opens up an inter dimensional portal for a giant tentacle to smack an enemy, with a high chance to blind and stun |  |  |
-| Any Summoning Stave | Phantasm Dragon:  Sends out a long and multi segmented dragon of low opacity towards an enemy,  how many segments are generated depends on how long you hold the button and how many vacant summons are at your disposal. |  |  |
-|  |  |  |  |
-|  |  |  |  |
