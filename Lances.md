@@ -5,7 +5,7 @@ There can be different gameplay styles with a lance, for example you could turtl
 | Sprite | Description | Source |
 |---|---|---|
 |  | Swordfish: Stab people... with a FISH! |
-|  | Lance of Justice: The long lost lost lance of a Hero, but now you can use it yourself! Your next attack after a Perfect Guard is a Guaranteed critical hit. | Underground chests |
+| ![snap2024-12-06-16-44-33](https://github.com/user-attachments/assets/5543a171-963d-4547-a82a-0e62146a366e) | Lance of Justice: The long lost lost lance of a Hero, but now you can use it yourself! Your next attack after a Perfect Guard is a Guaranteed critical hit. | Underground chests |
 | | Dragonlance: |
 | | Bananalance: |
 | | Drill Lance: Lance Strikes make enemy hide weaker, counterattacks ignore defense (consecutive perfectly timed blocks increase armor penetrating abilities) |
@@ -17,5 +17,4 @@ There can be different gameplay styles with a lance, for example you could turtl
 | | Turtle Partizan: |
 | | Ancient Spear: |
 | | Nobushi's Glaive: An elegant glaive with a curved blade. Light attack is a thrust that has a high critical strike chance, while heavy attack is a sideways swipe with higher knockback. Inflicts bleeding upon hit. |
-| | Sea God’s Spear: Light attacks cause sharknados to appear on critical hit to deal massive water damage, heavy attacks send out a whirlpool that sucks mobs into a vacuum that deals rapid water damage. |
-| | Pitchfork del Diablo: A fiery black pitchfork that also inflicts Heckfire |
+| ![snap2024-12-06-16-44-49](https://github.com/user-attachments/assets/08a510b3-96d6-4edb-86a9-9efc5b748fc2) | Sea God’s Spear: Attacks cause sharknados to appear on critical hit to deal massive water damage |
