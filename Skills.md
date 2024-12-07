@@ -2,7 +2,7 @@ A particularly important combat system within Convergence of The Dudeverse, whic
 
 Equipping skills on a weapon require certain NPCs to do so, and are able to be equipped if the weapon is of the required type. Weapons can also have multiple weapon typings.
 
-For Magic based skills: see [Spells](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Spells), and Melee + Magic Skills see [Enchantments}(https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Enchantments)
+For Magic based skills: see [Spells](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Spells), and Melee + Magic Skills see [Enchantments](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Enchantments)
 
 Melee Skills:
 
@@ -35,15 +35,6 @@ Shield Skills:
 | Any Shield | Healing Powder I: Covers the shield in a healing powder that restores a small amount of health when blocking an attack. When Perfect Blocking, the restoration is stronger. | Healing Powder II: Upgraded version of Healing Powder I, blocking attacks heals a bit more, and regenerates health over time. | Healing Powder III: Upgraded version of Healing Powder II, effects are stronger and affect nearby players and summons |
 | Any Shield | Shield Bash I: | Shield Bash II: | Shield Bash III: |
 | Any Shield | Taunt I: | Taunt II: | Taunt III: |
-| Any Shield, Mage | Fire Counter I: | Fire Counter II: | Fire Counter III: |
-| Any Shield, Mage | Water Counter I: |  |  |
-| Any Shield, Mage | Thunder Counter I: |  |  |
-| Any Shield, Mage | Ice Counter I: |  |  |
-| Any Shield, Mage | Seismic Counter I: |  |  |
-| Any Shield, Mage | Dark Counter I: | Dark Counter II: | Dark Counter III: |
-| Any Shield, Mage | Holy Counter I: |  |  |
-| Any Shield, Mage | Holy Pauldron I: Imbues your shield with a holy tint, tier 1 projectiles are reflected back at the enemy for 50% damage upon sucessful Guard Point |  |  |
-| Any Shield, Mage | Elemental Edge: Converts all the magic energy stored within you into a giant blade composed of elemental energy. MP used affects the length of the blade and it's overall power, elements on shield affect the element of the blade. Mana Regeneration is prevented, then reduced for an amount of time | Elemental Edge II: Length and power of the blade is higher and more affected by MP used, elements of the blade take into account of both the element(s) on the shield and currently equipped weapon. | Elemental Edge III: |
 
 Ranged Skills
 
