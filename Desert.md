@@ -26,8 +26,7 @@ mobs:
 |  | Manwitch of the sands: |
 |  | Vulture: |
 |  | Rattlesnake:  Small, camouflaged, but deadly, the rattlesnake has a bite with a high crit chance (so it is a thing?) and poison. |
-|  | Den Defender:  In the den?  Perhaps, the big momma rattlesnake with an even bigger bite and venom. Has the ability to summon Rattlesnakes through eg
-gs in combat. |
+|  | Den Defender:  In the den?  Perhaps, the big momma rattlesnake with an even bigger bite and venom. Has the ability to summon Rattlesnakes through eggs in combat. |
 | ![snap2024-12-06-17-02-49](https://github.com/user-attachments/assets/5359c081-7087-4bf6-a9e6-f3876a863144) | Royal Scorpion: Jet black arthropods that are the royal guard of the Emperor Scorpion, processing venomous tails and claws that can eject venom they are quite dangerous on their own merits. |
 |  | Pachycephalosaurus: |
 |  | Gorgonops: |
@@ -53,7 +52,7 @@ Bosses:
 | --- | --- |
 |  | Emperor Scorpion:  A humongous black scorpion, emperor of the desert with it’s own royal guard. Can pinch, crush, and stab its foes, along with the ability to quickly dig offensively.  Spawns Royal Scorpions as its minions. Its pinching and crushing attacks have insanely high knockback with bleeding and stun respectively , it’s digging move sends high into the air too, along with its stinger inflicting Venom. Just run when you see it ok?  |
 |  | Acrocanthasaurus:  A giant meat eating theropod dinosaur that hunts like a tiger:  stealthily approaching it’s victim from behind, the speeds up and lunges at it’s victim, slashing it to death with teeth and claws alike.  Also known to tackle larger victims. |
-|  | Dynastros: Often revered by the Sarabaeoidia as an image of their deity, Dynastros is a simple extractor of desert cactus juice. This, along with a vile, territorial temperament does not bode well for local Cactoids, and could very well implicate their nomadic behavior. |
+| ![IMG_4741](https://github.com/user-attachments/assets/38b7ccd9-79d6-402c-abb9-fbee83cbc5ac) | Dynastros: Often revered by the Sarabaeoidia as an image of their deity, Dynastros is a simple extractor of desert cactus juice. This, along with a vile, territorial temperament does not bode well for local Cactoids, and could very well implicate their nomadic behavior. |
 
 Major Bosses:
 
