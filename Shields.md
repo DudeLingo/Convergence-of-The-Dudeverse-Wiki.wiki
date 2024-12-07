@@ -1,4 +1,4 @@
-Shields are the ultimate defensive tool for any aspiring melee player! Press and hold down the attack button for them to block incoming damage, and if done with perfect timing you can unleash a Perfect Guard to turn the tide of your defensive gameplay into a counter attack!
+[Shields](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons#shields) are the ultimate defensive tool for any aspiring melee player! Press and hold down the attack button for them to block incoming damage, and if done with perfect timing you can unleash a Perfect Guard to turn the tide of your defensive gameplay into a counter attack!
 
 | Model | Description | Source |
 | --- | --- | --- |
