@@ -15,8 +15,8 @@ mobs:
 | Model | Description |
 | --- | --- |
 |  | Punching Cactoid - A guy made of cactus that tries to punch you, when killed they will call other Cactoids towards you.* |
-|  | Spiky Cactoid - Rushes towards you with contact damage, when killed they will shoot spikes in a circle around them.* |
-|  | Spine Shooter Cactoid - Will keep distance and shoot you with poisonous spines, calls other Cactoids when seeing the player. * |
+| ![snap2024-12-06-17-02-22](https://github.com/user-attachments/assets/10335122-5a8d-42f7-991a-011559c899f1) | Spiky Cactoid - Rushes towards you with contact damage, when killed they will shoot spikes in a circle around them.* |
+| ![snap2024-12-06-17-02-32](https://github.com/user-attachments/assets/e25e1f29-469e-47fc-94a5-44557a5d8149) | Spine Shooter Cactoid - Will keep distance and shoot you with poisonous spines, calls other Cactoids when seeing the player. * |
 | HeadBodyTail | Baby sand worm - A rather large enemy that has multiple segments, charges at you, and can spit sand at you. |
 | HeadBodyTail | Adult Sand Worm - |
 | HeadBodyTail | Greater Sand Worm - |
@@ -26,8 +26,9 @@ mobs:
 |  | Manwitch of the sands: |
 |  | Vulture: |
 |  | Rattlesnake:  Small, camouflaged, but deadly, the rattlesnake has a bite with a high crit chance (so it is a thing?) and poison. |
-|  | Den Defender:  In the den?  Perhaps, the big momma rattlesnake with an even bigger bite and venom. Has the ability to summon Rattlesnakes through eggs in combat. |
-|  | Royal Scorpion: Jet black arthropods that are the royal guard of the Emperor Scorpion, processing venomous tails and claws that can eject venom they are quite dangerous on their own merits. |
+|  | Den Defender:  In the den?  Perhaps, the big momma rattlesnake with an even bigger bite and venom. Has the ability to summon Rattlesnakes through eg
+gs in combat. |
+| ![snap2024-12-06-17-02-49](https://github.com/user-attachments/assets/5359c081-7087-4bf6-a9e6-f3876a863144) | Royal Scorpion: Jet black arthropods that are the royal guard of the Emperor Scorpion, processing venomous tails and claws that can eject venom they are quite dangerous on their own merits. |
 |  | Pachycephalosaurus: |
 |  | Gorgonops: |
 |  | Giga Gila Monster: A huge lizard that can smack you with its fatty tail, dealing lots of knockback with a chance to bruise. It can also inflict toxin with its bite. |
