@@ -2,26 +2,25 @@ Armor is the #1 best way to not die in this game. Armor gives you elemental resi
 
 ## Armor sets:
 
-| Models | Full Set | Description | Class Roles | Source | Set Bonuses |
-| --- | --- | --- | --- | --- | --- |
-|  | ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class |  |
-|  |  | Mystic Hide Set: This is the first conjurer-focused armor that can be found in the game. It's made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | 2 Piece Bonus: +1 summons 3 Piece Bonus: +3% summon movement speed and damage for each summon you control |
-|  |  | Cactus set - Pieces of armor that are derived from cactus, it feels wet on the inside... 1 defense for helmet and arms, 2 for waist, and 3 for chest and legs. | Any/Melee | Crafting with cactus | 3 Piece Bonus: When taking damage, the attacker takes half damage back (50% thorns) Each piece deals damage and knockback when making contact/rolling into mobs, effects are increased with each piece put on |
-|  |  | Pigeon set:  Armor made from countless pigeons (makes you very unpopular with townsfolk) | Any |  | 2 Piece Bonus: Increases the amount of items dropped 4 Piece Bonus:  Increases drop rates for rare items |
-|  |  | Tiki Set: |  |  |  |
-|  |  | Jungle Thorn Set: | Melee | Crafting with Cactus Armor, and bee/hornet/wasp materials | 2 Piece Bonus: 75% Thorns 4 Piece Bonus:  When taking damage, stingers burst out in all directions dealing damage and poisoning attackers Each piece deals damage and knockback when making contact/rolling into mobs, effects are increased with each piece put on (additionally this deals poison too) |
-|  |  | Jaguar Set: |  |  |  |
-|  |  | Duneraider Set: |  |  |  |
-|  |  | Obsidian Set: |  |  |  |
-|  |  | Turtle Set: |  |  |  |
-|  |  | Dark Knight Set: | Melee/Magic |  | 2 Piece Bonus: 15% Lifesteal 4 Piece Bonus: Light Attacks take 5% max health and Heavy attacks take 10% max health each but are 15% stronger, Skills and Spells use life instead of mana but are 15% stronger, healing is increased by 35% |
-|  |  | Plague Doctor Set: (Armor pieces provide different debuffs inflicted with attacks, along with small statistical bonuses. Poison, Burning, Paralysis, Slowness comes to mind. Summoning/Magic Set?) |  |  | 2 Piece Bonus: Debuffs are increased in length and efficacy (ex: Poison becomes Venom) |
-|  |  | Guardian Set: (Each armor piece gives +1% hp regen for a total of 5) | Melee |  | 3 Piece Bonus: Guard level +20, Guard Points are easier to execute (5 frames) |
-|  |  | Dragonscale Set: |  |  |  |
-|  |  | Serpentine Set: | Summon/Ranged | Crafting w/ Hydra, and Basilisk materials | 1: Attacks inflict Poison
-3: Summon Damage has a chance to inflict poison, Arrows can inflict petrification |
-|  |  | Sinister Set: | Melee/Ranged | crafting w/ Garm materials | 3 Piece Bonus: +__% critical strike chance on weak parts2 Piece Bonus: |
-|  |  | Nightmare Set: Armor crafted from scales of the Nightmares, horrific denizens of The Void. Legends say that upon death, a Nightmare can fully regenerate from a single scale, continuing their never-ending assault and affliction on the creatures around them. | Melee | crafting w/ Nightmare!!! materials Nightmare Scale, Eye of Calamity, etc. | 1 Piece Bonus: Melee damage increased by 20% when at 50% or lower hp, health regeneration is nullified and damage taken is doubled 2 Piece Bonus: Melee damage increases by another 50% when 20% or lower hp 3 Piece Bonus: Melee damage is further increased by 100% when at exactly 1 hp (All damage boosts from set bonuses stack, totaling in a 170% damage increase from the set bonuses alone) |
+| Full Set | Description | Class Roles | Source | Set Bonuses |
+| --- | --- | --- | --- | --- |
+| ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class |  |
+|  | Mystic Hide Set: This is the first conjurer-focused armor that can be found in the game. It's made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | 2 Piece Bonus: +1 summons 3 Piece Bonus: +3% summon movement speed and damage for each summon you control |
+|  | Cactus set - Pieces of armor that are derived from cactus, it feels wet on the inside... 1 defense for helmet and arms, 2 for waist, and 3 for chest and legs. | Any/Melee | Crafting with cactus | 3 Piece Bonus: When taking damage, the attacker takes half damage back (50% thorns) Each piece deals damage and knockback when making contact/rolling into mobs, effects are increased with each piece put on |
+|  | Pigeon set:  Armor made from countless pigeons (makes you very unpopular with townsfolk) | Any |  | 2 Piece Bonus: Increases the amount of items dropped 4 Piece Bonus:  Increases drop rates for rare items |
+|  | Tiki Set: |  |  |  |
+|  | Jungle Thorn Set: | Melee | Crafting with Cactus Armor, and bee/hornet/wasp materials | 2 Piece Bonus: 75% Thorns 4 Piece Bonus:  When taking damage, stingers burst out in all directions dealing damage and poisoning attackers Each piece deals damage and knockback when making contact/rolling into mobs, effects are increased with each piece put on (additionally this deals poison too) |
+|  | Jaguar Set: |  |  |  |
+|  | Duneraider Set: |  |  |  |
+|  | Obsidian Set: |  |  |  |
+|  | Turtle Set: |  |  |  |
+|  | Dark Knight Set: | Melee/Magic |  | 2 Piece Bonus: 15% Lifesteal 4 Piece Bonus: Light Attacks take 5% max health and Heavy attacks take 10% max health each but are 15% stronger, Skills and Spells use life instead of mana but are 15% stronger, healing is increased by 35% |
+|  | Plague Doctor Set: (Armor pieces provide different debuffs inflicted with attacks, along with small statistical bonuses. Poison, Burning, Paralysis, Slowness comes to mind. Summoning/Magic Set?) |  |  | 2 Piece Bonus: Debuffs are increased in length and efficacy (ex: Poison becomes Venom) |
+|  | Guardian Set: (Each armor piece gives +1% hp regen for a total of 5) | Melee |  | 3 Piece Bonus: Guard level +20, Guard Points are easier to execute (5 frames) |
+|  | Dragonscale Set: |  |  |  |
+|  | Serpentine Set: | Summon/Ranged | Crafting w/ Hydra, and Basilisk materials | 1: Attacks inflict Poison 3: Summon Damage has a chance to inflict poison, Arrows can inflict petrification |
+|  | Sinister Set: | Melee/Ranged | crafting w/ Garm materials | 3 Piece Bonus: +__% critical strike chance on weak parts2 Piece Bonus: |
+|  | Nightmare Set: Armor crafted from scales of the Nightmares, horrific denizens of The Void. Legends say that upon death, a Nightmare can fully regenerate from a single scale, continuing their never-ending assault and affliction on the creatures around them. | Melee | crafting w/ Nightmare!!! materials Nightmare Scale, Eye of Calamity, etc. | 1 Piece Bonus: Melee damage increased by 20% when at 50% or lower hp, health regeneration is nullified and damage taken is doubled 2 Piece Bonus: Melee damage increases by another 50% when 20% or lower hp 3 Piece Bonus: Melee damage is further increased by 100% when at exactly 1 hp (All damage boosts from set bonuses stack, totaling in a 170% damage increase from the set bonuses alone) |
 
 ---
 
