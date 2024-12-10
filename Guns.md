@@ -33,7 +33,7 @@ Shotguns: Shoot a spread of bullets in a cone formation with low magazine sizes 
 |  | Dual Shotguns: |  |
 |  | Quad-Barrel Shotgun: |  |
 |  | Heavy Shotgun: |  |
-|  | Bing Chilling: Shoots slow moving freezing ice projectiles that explode dealing aoe damage and leave puddles of ice cream on the floor that rapidly tick ice damage. |  |
+| ![snap2024-12-09-20-24-06](https://github.com/user-attachments/assets/453f6bd3-b381-4551-bbb2-41f3b74c00c6) | Bing Chilling: Shoots slow moving ice projectiles that explode dealing aoe damage and leave puddles of ice cream on the floor that rapidly tick ice damage. Everything has a chance to freeze, so this gun has high buildup. |  |
 
 -
 
