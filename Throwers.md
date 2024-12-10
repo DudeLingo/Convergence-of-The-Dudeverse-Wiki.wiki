@@ -7,10 +7,7 @@ Active reloads give flamethrowers and additional 5% damage boost and can stack t
 | Model | Description | Source |
 | --- | --- | --- |
 |  | FlameThrower: |  |
-|  | FlameSprayer: |  |
-|  | Pet Dragon: |  |
-|  | Frost Dragon: |  |
-|  | Incinerator: |  |
+|  | Lao Gun Ma: The Chili Sauce! |
 |  | Nuclear Sprayer: |  |
 |  | Tsunami: |  |
 |  | Heatwave: |  |
@@ -19,4 +16,3 @@ Active reloads give flamethrowers and additional 5% damage boost and can stack t
 |  | Plasma Spreader: |  |
 |  | Blizzard Blaster: |  |
 |  |  |  |
-|  | The BACONATOR: A flamethrower that is a pig and shoots pigs, a true technological masterpiece |  |
