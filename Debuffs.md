@@ -5,10 +5,9 @@
 |  |  | Stun: Makes the enemy unable to move for a short period of time. |  |
 |  |  | Paralysis: Makes the enemy unable to move for a short time but with electricity! |  |
 |  |  | Burning: Drains recoverable health and eventually normally drains health, but is negated by rolling twice |  |
-|  |  | Frostflame: Drains health at a quick rate, saps stamina at the same time, roll 3 times to put out |  |
-|  |  | Drenched:  regain stamina more slowly, douses fire-based light sources, makes susceptible to Thunder (read elemental fusions). Increases hitzone values of enemies by 5 points. |  |
+|  |  | Drenched: Regain stamina more slower, douses fire-based light sources, makes susceptible to Thunder (read elemental fusions), chance to freeze increases to 100%. Increases hitzone values of enemies by 5 points. |  |
 |  |  | Crush Depth: Breathing time is rapidly drained, running out of breath instantly kills you | You're getting crushed by the very seas themselves |
-|  |  | Frozen: Rapidly drains stamina, once stamina is 0 the player is frozen solid, mobs take 25% more damage for the duration of being frozen. Drenched foes stay frozen and immobile for twice as long. Players need 1 hit for the surrounding Ice to be destroyed, and enemies need to be staggered in the duration. If a target is frozen while airborne it takes double fall damage.|  |
+|  |  | Frozen: Rapidly drains stamina, once stamina is 0 the player is frozen solid, mobs take 25% more damage for the duration of being frozen, Fire damage critically hits 100% of the time. Players need 1 hit for the surrounding Ice to be destroyed, and enemies need to be staggered in the duration. If a target is frozen while airborne it takes double fall damage.|  |
 |  |  | Cursed: Temporarily halves health in the duration of the debuff |  |
 |  |  | Blinded: Makes it very hard to see around you and obscures your health bar. Afflicted mobs can’t target you, but they can attack blindly |  |
 |  |  | Slowed: Temporarily slows movement |  |
