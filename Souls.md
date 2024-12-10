@@ -4,8 +4,9 @@ Those dropped by foes are used in the crafting of many types of equipment, while
 
 There are also rumors that ancient beings have hidden their souls all throughout the realms. These are said to be some of the rarest and most powerful materials in existence. You can create some incredible gear if you are able to harness them.
 
-| Sprite | Description | Location |
+| Sprite | Description | Source |
 | --- | --- | --- |
+| | Essence of Mastery I: A soul of great power earned from trials and tribulations. Only Dropped by bosses the first time you defeat them. | Big Fatty, Fire Dragon, Forest Hydra, Emperor Scorpion, Basilisk |
 |  | Soul of Flight | Flying creatures or space |
 |  | Friendly Soul |  |
 |  | Soul of Vigor | Dropped by mobs with lots of health |
