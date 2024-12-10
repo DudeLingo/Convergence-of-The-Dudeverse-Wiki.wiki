@@ -1,8 +1,8 @@
-Souls are a type of crafting material. They are dropped by Peaceful critters, mobs, minibosses, and bosses.
+Souls are a type of crafting material. They are dropped by Peaceful critters, mobs, and bosses.
 
 Those dropped by foes are used in the crafting of many types of equipment, while ones from Peaceful critters have a specific use.
 
-There are also rumors that ancient beings have hidden their souls all throughout the realms. These are said to be some of the rarest and most powerful materials in existence. You can create some incredible gear if you are able to harness them. If they even exist.
+There are also rumors that ancient beings have hidden their souls all throughout the realms. These are said to be some of the rarest and most powerful materials in existence. You can create some incredible gear if you are able to harness them.
 
 | Sprite | Description | Location |
 | --- | --- | --- |
