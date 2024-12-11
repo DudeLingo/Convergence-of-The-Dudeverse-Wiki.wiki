@@ -11,7 +11,7 @@ Special [Skills](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/
 | Any Summoning Stave | Incandescent Charge: Send forth a fiery bull that will gore and burn foes in a straight path, as well as potentially stun and bruise them. The bull disappears after charging for a considerable distance, and it will pierce up to four mobs, bursting into flames once it hits the fifth. |  |  |
 | Any Summoning Stave | Interdimensional Tentacle:  Opens up an inter dimensional portal for a giant tentacle to smack an enemy, with a high chance to blind and stun |  |  |
 | Any Summoning Stave | Phantasm Dragon:  Sends out a long and multi segmented dragon of low opacity towards an enemy,  how many segments are generated depends on how long you hold the button and how many vacant summons are at your disposal. |  |  |
-|  |  |  |  |
+| Shamanic Instruments | Parasitic Blast: Spawns 3 friendly parasitic worms that burrow into mobs and multiply once the enemy is defeated. Summons and players can inflict Hemorrhage. |
 |  |  |  |  |
 
 Potential effects list
