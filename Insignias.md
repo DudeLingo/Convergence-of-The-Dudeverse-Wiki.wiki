@@ -2,12 +2,12 @@ Badges are equipable items that you can buy/craft from NPCs, get from mobs or [D
 
 
 
-| Sprite | Description |
+| Model | Description |
 | --- | --- |
 |  | Regenerator's Insignia: Doubles Health Regen % for 15 seconds |
 |  | Mana Charger's Insignia: Doubles Mana Regen % for 15 seconds |
 |  | Chronos Insignia: Increases spell casting speed by 20% |
-|  | Aegis Insignia: Increases damage reduction by 20% for 30 seconds |
+| ![snap2024-12-10-20-22-12](https://github.com/user-attachments/assets/4853a9ea-48f8-40bc-aa6b-be2c8d0b7e9b) | Aegis Insignia: Increases damage reduction by 20% for 30 seconds |
 |  | Titan Badge: Increases Poise |
 |  | Precision Insignia: Increases Crit chance by 20% for 5 seconds |
 |  | Drainer Insignia: Each hit gives 15% Vampirism |
