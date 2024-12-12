@@ -5,7 +5,7 @@ Upon death, the amount of potions you have at your disposal reset
 | Model | Description | Base amount |
 | --- | --- | --- |
 | ![snap2024-12-10-20-21-05](https://github.com/user-attachments/assets/4f9773dd-b1a2-477d-ba2b-4a7044013f47) | Standard potion: Heals by 40% | 4 |
-|  | Jug Potion: Heals by 100% | 2 |
+| ![snap2024-12-11-20-21-38](https://github.com/user-attachments/assets/b3888164-0155-4c9e-906e-eff1d96a3067) | Jug Potion: Heals by 100% | 2 |
 |  | Contribution Potion: Heals by 30%, Gives Badge buffs to all other players in the vicinity | 5 |
 |  | Bandolier Potion: Heals by 10% and has a faster usage time | 9 |
 |  | Bloodthirsty Potion: Heals by 40%, restores usages by defeating mobs | 3 |
