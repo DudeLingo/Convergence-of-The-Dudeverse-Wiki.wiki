@@ -6,14 +6,14 @@ Enchantments are a type of [Skill](https://github.com/DudeLingo/Convergence-of-T
 | --- | --- | --- | --- | --- |
 | Swords/Lances, Mage | Smoldering Blade I: Effect time is 100 seconds |  |  |
 | Swords/Lances, Mage | Tidal Blade I: Adds another hit to melee attacks for a total of 2 hits per attack. It adds water damage equal to your shield's magic base damage, and half of the weapon's melee base damage (includes shield enchantments) before bonuses. Light attacks release a trail of homing bubbles that deal 15 motion value and make puddles when they pop. Effect time lasts 100 seconds. | Tidal Blade II: Total of 3 hits per attack. Now adds water damage equal to your shield's magic base damage, and the weapon's melee base damage (includes shield enchantments) before bonuses. Heavy attacks and perfect blocks send out a whirlpool that sucks mobs into a vacuum that deals rapid water damage. Effect time is now 150 seconds. |  |
-| Swords/Lances, Mage | Glacial Blade I:  |  |  |
+| Swords/Lances, Mage | Glacial Blade I: Light attacks send out a spread of 3 piercing Ice Shards, heavy attacks and perfect blocks create a small blizzard that rapidly freezes enemies. |  |  |
 | Swords/Lances, Mage | Tectonic Blade I:  |  |  |
 | Swords/Lances, Mage | Thundercrack Blade I:  |  |  |
 | Swords/Lances, Mage | Celestial Blade I:  |  |  |
 | Swords/Lances, Mage | Void Blade I:  |  |  |
 | Shield, Mage | Smoldering Counter I: | Fire Counter II: | Fire Counter III:
 | Shield, Mage | Tidal Counter I: |   |  
-| Shield, Mage | Glacial Counter I: |   |  
+| Shield, Mage | Glacial Counter I: Sends out a wave of frost in a circle around you, dispersing chunks of ice at the edges that can be interacted with additional elements. |   |  
 | Shield, Mage | Tectonic Counter I: |   |  
 | Shield, Mage | Thundercrack Counter I: |   |  
 | Shield, Mage | Celestial Counter I:
