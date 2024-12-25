@@ -4,7 +4,7 @@ Elemental Attack is occasionally inherit to [Weapons](https://github.com/DudeLin
 
 Each enemy has its own elemental strengths and weaknesses, when an enemy is weak to an element the elemental damage is multiplied by 2, and when the enemy is strong against the element the damage is reduced to x0.5
 
-Elements can be combined on the field to have special effects: see [Elemental Fusion](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elemental-Fusion)
+Elements can be combined on the field to have special effects: see [Elemental Fusion](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elemental-Interactions)
 
 -
 
