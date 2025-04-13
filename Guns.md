@@ -37,11 +37,11 @@ Shotguns: Shoot a spread of bullets in a cone formation with low magazine sizes 
 
 -
 
-Sniper Rifles: One shot, one kill. Perfect for a stealthy assassin type of build with high damage per single shot, but has poor reload speed and below average magazine size.
+Sniper Rifles: One shot, one kill. Perfect for a stealthy assassin type of build with high damage per single shot, but has poor reload speed and below average magazine size. The damage on sniper rifles increase depending on how far you are away from the enemy.
 
 | Model | Description | Source |
 |---|---|---|
-|  |  |  |
+|  | Plasma Railgun: Two prongs on the front of the gun come together and concentrate a blast of pure plasma like a tesla coil, the projectile pierces all targets dealing massive electric and fire damage and causes a massive explosion upon hitting a wall. |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
