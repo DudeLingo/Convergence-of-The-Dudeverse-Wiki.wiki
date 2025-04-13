@@ -4,10 +4,9 @@ Strikers also possess a high jump that damages enemies on contact and has i-fram
 
 | Model | Description | Source |
 | --- | --- | --- |
-|  | Wooden Smackers: A simple pair of wooden fist weapons, uncomfortable to the hands |  |
 |  | Cacti Pounders: Simply punch mobs with a multicolored cactus, when dodging an attack the cactus shoots spines that damage your foe |  |
 |  | Knuckledusters: |  |
-|  | Apache Revolver: a weapon for gangsters that consist of a gun, knife, and brass knuckles. Just be careful not to shoot yourself! (Shoots bullets too) |  |
+|  | Bear Hands:  |
 |  | Moose Knuckles: |  |
 |  | Squid-Fu: A pair of tentacles that extend to punch your mobs! |  |
 |  | The Fists of Furious George: Hands that are directly from the infamous monkey known as Furious George |  |
