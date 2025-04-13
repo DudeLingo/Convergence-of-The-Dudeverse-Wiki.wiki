@@ -4,7 +4,7 @@ There can be different gameplay styles with a lance, for example you could turtl
 
 | Sprite | Description | Source |
 |---|---|---|
-|  | Swordfish: Stab people... with a FISH! |
+|  | Halibut Spear: A large flat fish with a strange protrusion coming out of it, maybe its gluttony had gone too far... Deals water damage with a chance to cause crush depth. |
 | ![snap2024-12-06-16-44-33](https://github.com/user-attachments/assets/5543a171-963d-4547-a82a-0e62146a366e) | Lance of Justice: The long lost lost lance of a Hero, but now you can use it yourself! Your next attack after a Perfect Guard is a Guaranteed critical hit. | Underground chests |
 | | Dragonlance: |
 | | Bananalance: |
