@@ -1,0 +1,1 @@
+These are different categories of [Spells]
