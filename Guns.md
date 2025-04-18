@@ -41,7 +41,6 @@ Sniper Rifles: One shot, one kill. Perfect for a stealthy assassin type of build
 
 | Model | Description | Source |
 |---|---|---|
+|  |  |  |
 |  | Plasma Railgun: Two prongs on the front of the gun come together and concentrate a blast of pure plasma like a tesla coil, the projectile pierces all targets dealing massive electric and fire damage and causes a massive explosion upon hitting a wall. |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | The Red Pimp:  |  |
