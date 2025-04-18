@@ -51,8 +51,8 @@ Bosses:
 | Model | Description |
 | --- | --- |
 |  | Emperor Scorpion:  A humongous black scorpion, emperor of the desert with it’s own royal guard. Can pinch, crush, and stab its foes, along with the ability to quickly dig offensively.  Spawns Royal Scorpions as its minions. Its pinching and crushing attacks have insanely high knockback with bleeding and stun respectively , it’s digging move sends high into the air too, along with its stinger inflicting Venom. Just run when you see it ok?  |
-|  | Acrocanthasaurus:  A giant meat eating theropod dinosaur that hunts like a tiger:  stealthily approaching it’s victim from behind, the speeds up and lunges at it’s victim, slashing it to death with teeth and claws alike.  Also known to tackle larger victims. |
 | ![IMG_4741](https://github.com/user-attachments/assets/38b7ccd9-79d6-402c-abb9-fbee83cbc5ac) | Dynastros: Often revered by the Sarabaeoidia as an image of their deity, Dynastros is a simple extractor of desert cactus juice. This, along with a vile, territorial temperament does not bode well for local Cactoids, and could very well implicate their nomadic behavior. |
+|  | Desert Dragon Turtle: Spends a lot of time in the ground sleeping, very rarely seen by travelers. It's shell functions as an artillery barrage of sand and a formidable defensive wall. The desert Cactoids developed a symbiotic relationship with this behemoth by creating small settlements on top of their shells. The Cactoids hunt, gather, and attract food for the turtle whilst being protected by their walking sand fortress.|  |
 
 Major Bosses:
 
