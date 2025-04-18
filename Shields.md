@@ -12,3 +12,4 @@
 |  | Tricerascutum: The skull of a large ceratopsian, decorated with prehistoric patterns. Shield Bashing deals more knockback than usual, with a chance of bleeding. |
 |  | Undead Discrimination: A magic shield that is imbued with holy powers, especially effective towards zombies and other undead creatures | Rare drop from Zombies |
 |  | Mirror Shield: A thick shield that is and functions the same as a giant mirror, reflecting projectiles for 50% of their damage upon blocking |
+|  | The Holy Cheese Shield:  |  |
