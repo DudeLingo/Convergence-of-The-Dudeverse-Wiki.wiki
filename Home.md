@@ -94,7 +94,7 @@ Summoning: Commanding an army of subservient creatures to put a good wallop on y
 
 [Primordial Mire](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Primordial-Mire)
 
-The Everdark
+[The Everdark](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/The-Everdark)
 
 [Dragonfire Airie](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dragonfire-Aerie)
 
