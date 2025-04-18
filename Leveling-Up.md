@@ -28,7 +28,7 @@ The base stats are as follows:
 | --- | --- | --- |
 |  | Stamina: Gives a higher amount of stamina than leveling any other stat. | Starting max stamina: 100 |
 |  | Weight Capacity: Be able to carry heavier equipment without being hindered, depending on weight % you have more roll invincibility | Starting Weight Capacity: 50 units |
-|  | Mystic Proficiency: Increases the amount of MP more than any stat | Starting MP: 100 |
+|  | Mastery: Increases the amount of MP more than any stat | Starting MP: 100 |
 |  | Strength: Increases damage of big strong weapons (along with aiding Ice, and Earth damage) | Standard damage stat for Melee Classes (Fighter, Warrior) |
 |  | Dexterity: Increases damage for quicker, less damaging weapons (along with aiding Water, and Electric damage) | Standard damage stat for Ranged Classes (Ranger, Gunslinger) |
 |  | Magic: Increases damage of mystical equipment, (along with aiding Fire, Water, Ice, and Dark damage) | Standard damage stat for Magic Classes (Mage, Sorcerer) |
