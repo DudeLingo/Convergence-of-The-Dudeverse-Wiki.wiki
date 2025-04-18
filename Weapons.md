@@ -40,7 +40,7 @@ Shields are the ultimate defensive tool for any aspiring melee player! Press and
 # Ranged Weapons
 
 ## [Bows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Bows)
-Bows are ranged weapons that require [Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Arrows) to be used and are mostly for mid-range combat, bows are very intensive on stamina due to the weapon being very oriented on movement and charging up attacks. They excel at inflicting debuffs and/or elemental damage because of their capacity to hit multiple times. 
+Bows are ranged weapons that require [Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Arrows) to be used and are mostly for mid-range combat, bows are very intensive on stamina due to the weapon being very oriented on movement and charging up attacks. They excel at inflicting debuffs and/or elemental damage because of their capacity to hit multiple times. 
 | Model | Name |
 | --- | --- |
 
