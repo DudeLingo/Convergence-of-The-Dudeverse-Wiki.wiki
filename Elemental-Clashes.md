@@ -1,4 +1,4 @@
-When any two [Elements](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elements) come in contact with one another there is always a either a reaction or cancelling of elements. Elemental interactions can occur in the environment, attacking a mob that has elemental aspect on it, dual-casting, and elemental/enchanted weaponry. Interactions can differ depending on how much of each is present, resulting in a clash of sorts.
+When any two [Elements](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elements) come in contact with one another there is always a either a reaction or cancelling of elements. Elemental Clashes can occur in the environment, attacking a mob that has elemental aspect on it, dual-casting, and elemental/enchanted weaponry. Clashes can differ depending on how much of each is present, the bigger damage number wins.
 
 | + | Fire | Water | Lightning | Earth | Ice | Holy | Dark |
 | --- | --- | --- | --- | --- | --- | --- | --- |
