@@ -4,7 +4,7 @@ Upon creating a character, you have 4 different starter classes to choose from, 
 
 Classes are equipable in your various menus and you can switch between them freely, but your base stats will remain the same so you’ll need to respec to utilize Classes to their highest potential.
 
-**Level Up Bonus:** Each class has two bonuses that are applied to the player either whenever they [Level Up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse/wiki/Leveling-Up) a base stat, or switch classes, the strength of the bonus applied is dependent on how much it has been leveled.
+**Level Up Bonus:** Each class has two bonuses that are applied to the player either whenever they [Level Up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) a base stat, or switch classes, the strength of the bonus applied is dependent on how much it has been leveled.
 
 **Class Runes:** When obtaining a class, the player automatically gets a Class Rune, these Class Runes are how you equip classes in the first place. A maximum of 2 Class Runes can be equipped at a time, after consuming the Slimy Heart dropped by [Big Fatty](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Big-Fatty).
 
