@@ -1,5 +1,7 @@
 *Description*
 
+Summons can be *Legendary*, meaning that only one can be out at a time, but it gets stronger with each additional use of the Stave
+
 | Weapon Model | Summon Model | Description | Source |
 |---|---|---|---|
 |  |  | Plecopog: A small, amphibious fish-like creature with shiny teal-blue scales and very short legs. They attack by spitting small bubbles and biting with toothless jaws. | This is the first summon available to the conjurer class. |
@@ -19,8 +21,6 @@
 |  |  | Locust Stave: Summon locusts to swarm your enemies. Each locust counts as half a summon slot. They attack by flying at and ramming foes, and they have a small chance to inflict confusion. Enemies killed by this weapon have a chance to spawn 1 to 3 additional locusts that deal 60% of the weapon’s damage, and disappear after 10 seconds. Any locusts you have get a damage and critical hit bonus when attacking the same foe as other locusts you control. They deal low damage, but it’s very quick. |
 |  |  | Spider Queen Stave: Summon a spider queen to fight on your behalf! The spider queen inflicts hypertoxic on mobs. Additionally, whenever she attacks an enemy without the hypertoxic debuff, she lays an egg that instantly spawns 3 mini spider babies. The spider babies do damage in addition to inflicting toxic on mobs. These babies die after 30 seconds. This one is great for crowds, but not quite as great for single tough mobs. |
 |  |  | Stitchfiend Stave: Summons a monster formed from the body parts of various animals all mushed together. Sort of like what would happen if a cross between Frankenstein’s monster, a cyclops, ditto from Pokémon, grells from D&D, and a creature from MtG called the sewer nemesis absorbed two or three wildlife preserves’ worth of fauna. Perhaps unsurprisingly, this horrible abomination is a bit unique. |
-|  |  | Prismatic Beam staff:  summons a rectangular pyramid, focuses light from the base and amplified it exponentially to form a powerful beam (prisms orbit around the player) |
-|  |  | Stave of the Golem:  Summons a golem head with rocket powered fists, throws hands viciously, pummeling the opponent into dust (each consecutive summon adds another hand) |
 |  |  | Royal Jelly: Summons a large queen bee that flies quickly around the battlefield. It can pierce with it's stinger, which deals damage and can cause poison, paralysis, or weakness. Additionally, there is an 8% chance, for each queen bee you have summoned, that a few tiny bees will be released whenever you are dealt damage. They deal a bunch of quick damage before disappearing.|
 |  |  | Impish Stave: Summon imps to fight on your behalf. Each summon is actually three individual imps |
 |  |  | Skeletal Collossus: |
