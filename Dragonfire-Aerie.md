@@ -8,7 +8,8 @@ mobs:
 |  | Draconian Archer:  Draconians that have learned the art of archery, it really makes you wonder how humanoid dragons came to be in the first place |
 |  | Draconian Sorcerer:  Draconians are the product of the failed and blasphemous ascendance to Dragon-hood, however they have human intelligence and draconic powers. So take that with what you will. |
 |  | Draconian Summoner: |
-|  | Nightmare Hatchling:  A baby version of a terrible wyvern, that was one thought was exclusive to The Void. It appears that Nightmares are some sort of brood parasite, they hatch early to eat their nest mates so that the mother Dragon will only take care of them. Once the Nightmare gets old enough they then satiate their appetite and eat its temporary parent and migrate back to The Void. |
+|  | Dragonlett: Adolescent dragons, these ambitious lizards aren't as dangerous as their adult counterparts but you should still be careful as they have something to prove! |
+|  | Nightmare Hatchling: It appears that Nightmares are some sort of brood parasite... they hatch early and nearly fully formed to eat their nest mates and go off into the world, wreaking carnage and havoc in their wake. |
 |  |  |
 
 Bosses:
