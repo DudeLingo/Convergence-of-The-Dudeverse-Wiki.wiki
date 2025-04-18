@@ -1,6 +1,6 @@
 These weapons are used as catalysts for channeling [Spells](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Spells) offer base magic/elemental attack with high scaling in stats of a particular [Element](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elements). Their light and heavy attacks consume both mana and stamina, but are very useful if you don't have enough time to fully cast a spell.
 
-If a Scepter or Spelltome uses a spell that shares its element, it gets a 50% increase in spell damage, a same type attack bonus. They can use types of spells other than their type as coverage, but they don't get that boost.
+If a Scepter or Spelltome uses a spell that shares its element, it gets a 50% increase in spell damage, and depending on the weapon additional effects or projectiles. They can use types of spells other than their type as coverage, but they don't get that boost. Scepters and Spelltomes also can only learn certain elements of spells depending on the weapon.
 
 | Model | Description | Source |
 | --- | --- | --- |
