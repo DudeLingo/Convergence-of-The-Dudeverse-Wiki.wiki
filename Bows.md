@@ -17,7 +17,7 @@ In cases of bows that convert ammo into unique projectiles, the base damage of a
 | Model | Description | Shot Type | Source |
 |---|---|---|---|
 | | Vagabond's Bow: The longbow of a true adventurer. You get 5% increased Ranged Damage and Critical Strike Chance for each debuff an enemy is inflicted with. | 0: Spread - 1: Rapid - 2: Rapid - 3: Power | Starting Equipment for Ranger Class |
-|  | Viperstring: A bow made of ancient serpentine bones. 1/3 arrows shot launch an additional Snake that latch onto the enemy and do small amounts of continuous damage (for 2.5 sec), as well as poison the foe. |
+| ![snap2024-12-06-16-45-41](https://github.com/user-attachments/assets/3d1a0d17-61e3-41ab-9dda-31c0d63f9229) | Viperstring: A bow made of ancient serpentine bones. 1/3 arrows shot launch an additional Snake that latch onto the enemy and do small amounts of continuous damage (for 2.5 sec), as well as poison the foe. |
 | | Zahqhag Tail: Standard wooden arrows fired are transformed into keratinous spines which can pierce up to three foes and have a chance to cause the prey condition for enemies upon hit. Whenever you hit prey with ranged damage, they create a large spurt of blood that deals damage to other enemies hit by the splash. |
 | | Leech Launcher: A small, dark and oily bow. Basic wooden arrows fired are transformed into leech arrows, which are wooden arrows with leeches tied to the tip that have a moderate chance to inflict bleeding, as well as a very small chance to inflict weakness. Additionally, they have lifesteal |
 | | Pest Flinger | | 1 Leech Launcher + 1 Viperstring + ___|
