@@ -5,9 +5,7 @@ mobs:
 | Model | Description |
 | --- | --- |
 |  | Giant Leech: |
-|  | Croc - Medium-sized crocodiles that try to bite you - Very aggressive, they try to attack you once you’re a certain distance away - Higher attack than gators |
-|  | Gator - Medium-sized alligators that try to bite you - Much less aggressive than crocs, they only attack you if you attack first - Higher health than crocs |
-|  | Saurian - Bipedal crocodilians that wield bone spears. They stab at close range and throw them at long range. Very dangerous to new players because of their high health and speed. They can also drop their spears |
+|  | Extermigator:  |
 |  | Scolopleura:  A giant, multi segmented, defensive centipede like creature.  It’s hard shell is almost impenetrable, but is vulnerable to hammers. |
 |  | Meganeura: |
 |  | Vertigo Newt: |
@@ -31,14 +29,7 @@ mobs:
 |  | Proterogyrinus: |
 |  | Flesh Eating Slug: |
 
-Mini bosses:
-
-| Model | Description |
-| --- | --- |
-
-
-World Bosses:
-
+Bosses:
 | Model | Description |
 | --- | --- |
 |  | Suchomimus: |
