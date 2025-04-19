@@ -30,11 +30,12 @@ Melee Skills:
 
 Shield Skills:
 
-| Requirements | Level 1 | Level 2 | Level 3 |
-| --- | --- | --- | --- |
-| Any Shield | Healing Powder I: Covers the shield in a healing powder that restores a small amount of health when blocking an attack. When Perfect Blocking, the restoration is stronger. | Healing Powder II: Upgraded version of Healing Powder I, blocking attacks heals a bit more, and regenerates health over time. | Healing Powder III: Upgraded version of Healing Powder II, effects are stronger and affect nearby players and summons |
-| Any Shield | Shield Bash I: | Shield Bash II: | Shield Bash III: |
-| Any Shield | Taunt I: | Taunt II: | Taunt III: |
+| Level 1 | Level 2 | Level 3 |
+| --- | --- | --- |
+| Healing Powder I: Covers the shield in a healing powder that restores a small amount of health when blocking an attack. When Perfect Blocking, the restoration is stronger. | Healing Powder II: Upgraded version of Healing Powder I, blocking attacks heals a bit more, and regenerates health over time. | Healing Powder III: Upgraded version of Healing Powder II, effects are stronger and affect nearby players and summons |
+| Shield Bash I: | Shield Bash II: | Shield Bash III: |
+| Taunt I: | Taunt II: | Taunt III: |
+| Shield Throw I: Dodge then throw your shield like a frisbee and hit enemies from a great distance, if hitting heads or other weakpoints you can accumulate stunning. The shield always returns to the thrower... somehow. |  |  |
 
 Ranged Skills
 
