@@ -20,9 +20,9 @@ There can be different gameplay styles with a lance, for example you could turtl
 | ![snap2024-12-06-16-44-49](https://github.com/user-attachments/assets/08a510b3-96d6-4edb-86a9-9efc5b748fc2) | Sea God’s Spear: Attacks cause sharknados to appear on critical hit to deal massive water damage |
 
 # Lance Skills
-| Level 1 | Level 2 | Level 3 |
-| --- | --- | --- |
-| Shield Piercer I: | Shield Piercer II: | Shield Piercer III: |
-| Helical Thrust I: The user builds their power and releasing a powerful multi-hitting thrust attack. You are left vulnerable when building the power, but reaping great reward for your effort. | Helical Thrust II: | Helical Thrust III: |
-| Piercing Dash I: | Piercing Dash II: | Piercing Dash III: |
-| Boast of Valor and Victory I: The user flexes and strikes a pose, healing themselves for 30% of their max hp, negating stamina for 20 seconds, and giving a taunting effect to the user. | Boast of Valor and Victory II: Nearby allies heal by 30% of their maximum hp, and stamina is negated for 30 seconds, taunt effect is on the user. |  |
+| Skill Name | Level I | Level II | Level III |
+| --- | --- | --- | --- |
+| Shield Peircer |  |  |  |
+| Helical Thrust | The user builds their power and releasing a powerful multi-hitting thrust attack. You are left vulnerable when building the power, but reaping great reward for your effort. |  |  |
+| Piercing Dash |  |  |  |
+| Boast of Valor and Victory | The user flexes and strikes a pose, healing themselves for 30% of their max hp, negating stamina for 20 seconds, and giving a taunting effect to the user. | Nearby allies heal by 30% of their maximum hp, and stamina is negated for 30 seconds, taunt effect is on the user. |  |
