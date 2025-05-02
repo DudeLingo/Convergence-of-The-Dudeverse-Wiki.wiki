@@ -15,6 +15,7 @@ Melee Skills:
 | Lances | Shield Piercer I: | Shield Piercer II: | Shield Piercer III: |
 | Lances | Helical Thrust I: The user builds their power and releasing a powerful multi-hitting thrust attack. You are left vulnerable when building the power, but reaping great reward for your effort. | Helical Thrust II: | Helical Thrust III: |
 | Lances | Piercing Dash I: | Piercing Dash II: | Piercing Dash III: |
+| Lances | Boast of Valor and Victory I: The user flexes and strikes a pose, healing themselves for 30% of their max hp, negating stamina for 20 seconds, and giving a taunting effect to the user. | Boast of Valor and Victory II: Nearby allies heal by 30% of their maximum hp, and stamina is negated for 30 seconds, taunt effect is on the user. |  |
 | Warhammers | Strike of Utter Annihilation I: The user charges power for 10 seconds for a devastating blow, movement is very slow. Strongest single hitting attack. Deals significantly less damage if swung uncharged.(deals 10x weapon's true base damage) | Strike of Utter Annihilation II: Upgrade of Strike of Utter Annihilation I, allows for slightly faster movement while charging and additional poise. The hit gains a huge vertical hitbox for hitting airborne targets dealing equal damage. | Strike of Utter Annihilation III: Strike of Utter Annihilation II, a massive shockwave is sent out from the weapon after striking, dealing equal damage. Shockwave and weapon can both hit at once. |
 | Warhammers | Savage Rush I: Roaring with anger you get a damage boost and charge your opponent, dealing multiple hits, is invincible to projectiles, and a high knockback finisher | Savage Rush II: Upgraded Savage Rush I, higher damage boost and covers more distance | Savage Rush III: Upgraded Savage Rush II, can continuously charge while holding down the button |
 | Warhammers | Flex I: |  |  |
@@ -33,8 +34,9 @@ Shield Skills:
 | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- |
 | Healing Powder I: Covers the shield in a healing powder that restores a small amount of health when blocking an attack. When Perfect Blocking, the restoration is stronger. | Healing Powder II: Upgraded version of Healing Powder I, blocking attacks heals a bit more, and regenerates health over time. | Healing Powder III: Upgraded version of Healing Powder II, effects are stronger and affect nearby players and summons |
-| Shield Bash I: | Shield Bash II: | Shield Bash III: |
-| Taunt I: | Taunt II: | Taunt III: |
+| Shield Dash I: Shield raised you dash into danger and block incoming attacks, blocking during this dash will not consume additional stamina or knock you back. Hitting an enemy with this can stun and you can cancel it into anything. | Shield Dash II: | Shield Dash III: |
+| Strong Guard I:  |  |  |
+| Taunt I: Hitting your shield repeatedly you draw the attention of nearby enemies for 30 seconds | Taunt II: | Taunt III: |
 | Shield Throw I: Dodge then throw your shield like a frisbee and hit enemies from a great distance, if hitting heads or other weakpoints you can accumulate stunning. The shield always returns to the thrower... somehow. |  |  |
 
 Ranged Skills
