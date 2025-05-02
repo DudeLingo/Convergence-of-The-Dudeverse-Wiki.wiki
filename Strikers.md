@@ -20,7 +20,7 @@ Strikers also possess a high jump that damages enemies on contact and has i-fram
 |  | Hands of Haemorrhaging: |  |
 |  |  |
 
-# Lance Skills
+# Striker Skills
 | Skill Name | Level I | Level II | Level III |
 | --- | --- | --- | --- |
 | Drain Punch | A powerful punch that grants 50% lifesteal | More powerful and grants 75% lifesteal | Even more powerful and grants 100% lifesteal |
