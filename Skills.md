@@ -7,4 +7,4 @@ For Magic based skills: see [Spells](https://github.com/DudeLingo/Convergence-of
 Melee Skills:
 
 # Ranged Skills
-[Gun Skills](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Guns#gun-skills)
+### [Gun Skills](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Guns#gun-skills)
