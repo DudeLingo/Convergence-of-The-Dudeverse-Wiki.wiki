@@ -22,7 +22,7 @@ There can be different gameplay styles with a lance, for example you could turtl
 # Lance Skills
 | Skill Name | Level I | Level II | Level III |
 | --- | --- | --- | --- |
-| Shield Peircer |  |  |  |
+| Shield Piercer |  |  |  |
 | Helical Thrust | The user builds their power and releasing a powerful multi-hitting thrust attack. You are left vulnerable when building the power, but reaping great reward for your effort. |  |  |
 | Piercing Dash |  |  |  |
 | Boast of Valor and Victory | The user flexes and strikes a pose, healing themselves for 30% of their max hp, negating stamina for 20 seconds, and giving a taunting effect to the user. | Nearby allies heal by 30% of their maximum hp, and stamina is negated for 30 seconds, taunt effect is on the user. |  |
