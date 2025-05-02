@@ -2,7 +2,7 @@ Throwers do pretty much exactly what you expect them to do, throw. The best exam
 
 They consume unusual items as ammunition. Typically they will utilize materials gathered from the environment such as insects, minerals, or plants, crafting those with some extra volatile material to create [Embers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Embers). Embers change/add to the properties of whatever's "thrown" you could say.
 
-Active reloads give flamethrowers and additional 5% damage boost and can stack twice, due to their extraordinary ammo magazine.
+Active reloads give Throwers and additional 5% damage boost and can stack twice, due to their extraordinary ammo magazine.
 
 | Model | Description | Source |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ Active reloads give flamethrowers and additional 5% damage boost and can stack t
 |  | Heatwave: |  |
 |  | Solar Flare Generator: |  |
 |  | Lava Thrower: |  |
-|  | Plasma Spreader: |  |
+|  | Plasma Coil: While shooting, the head of the thrower releases several tendrils of plasma what will attract to nearby Enemies and deal fire/electric damage. |  |
 |  | Blizzard Blaster: |  |
 |  |  |  |
 
