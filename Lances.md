@@ -1,4 +1,4 @@
-Lances are a very long melee weapon used for defensive and Perfect Guard oriented gameplay 
+Lances are a very long melee [Weapon](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) used for defensive and Perfect Guard oriented gameplay 
 
 There can be different gameplay styles with a lance, for example you could turtle behind a [Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) for maximum defense against oncoming hordes of mobs and being at close range with a scary boss and tanking everything, or have a bit of skill with Perfect Guarding for a more “in your face” aggressive lancing technique with lots of counterattacks!
 
