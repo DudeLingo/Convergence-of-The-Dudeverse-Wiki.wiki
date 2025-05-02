@@ -1,4 +1,4 @@
-Unique melee weapons that are usable by the Warrior Class, greatly improving the power of your fists. Suited for both grounded and aerial combat, Strikers are all about comboing and dodging your foes. Using this weapon type introduces a combo meter, a resource requirement for their powerful specials that fills up when properly dodging an attack, or hitting enough attacks of your own.
+Unique melee [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) that are usable by the Warrior Class, greatly improving the power of your fists. Suited for both grounded and aerial combat, Strikers are all about comboing and dodging your foes. Using this weapon type introduces a combo meter, a resource requirement for their powerful specials that fills up when properly dodging an attack, or hitting enough attacks of your own.
 
 Strikers also possess a high jump that damages enemies on contact and has i-frames, along with 2 air dodges (this can be increased with equipment). It is also recommended that you have double jump accessories for longer air combos.
 
