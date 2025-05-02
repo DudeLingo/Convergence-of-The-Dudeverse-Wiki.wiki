@@ -19,3 +19,13 @@ Strikers also possess a high jump that damages enemies on contact and has i-fram
 |  | Serrated Slappers: |  |
 |  | Hands of Haemorrhaging: |  |
 |  |  |
+
+# Lance Skills
+| Skill Name | Level I | Level II | Level III |
+| --- | --- | --- | --- |
+| Drain Punch | A powerful punch that grants 50% lifesteal | More powerful and grants 75% lifesteal | Even more powerful and grants 100% lifesteal |
+| Divekick | A midair kick that resets the amount of air dodges and double jumps, used as a combo extender. |  |  |
+| Power-up Punch |  |  |  |
+| Dragon Uppercut |  |  |  |
+| Energy Barrage |  |  |  |
+| Energy Beam |  |  |  |
