@@ -14,8 +14,8 @@ The perfect jack of all trades [Weapon](https://github.com/DudeLingo/Convergence
 | ![snap2024-12-06-16-44-40](https://github.com/user-attachments/assets/a87f1bea-3bda-4518-8886-eaa836d88c87) | Mortal’s Folly: A bronze dagger with a human skull carved into the hilt. Whenever you kill an enemy, there is a chance to summon a phantom spirit. The phantom will fight for you and behave like any other summon. Each spirit will persist for 2 minutes before disappearing. |
 
 # Sword Skills
-| Level 1 | Level 2 | Level 3 |
-| --- | --- | --- |
-| Whirlwind Slash I: | Whirlwind Slash II: | Whirlwind Slash III: |
-| Storm Blade I: Sends out a projectile made entirely made of air, disrupts flying creatures. |  |  |
-| Backhop Slash I: Swings the sword while hopping backwards with I-Frames, can quickly follow up with other moves. Heavy attack comes out instantly with fully charged motion value. |  |
+| Skill Name | Level I | Level II | Level III |
+| --- | --- | --- | --- |
+| Whirlwind Slash |  |  |  |
+| Storm Blade | Sends out a projectile made entirely made of air, disrupts flying creatures. |  |  |
+| Backhop Slash | Swings the sword while hopping backwards with I-Frames, can quickly follow up with other moves. Heavy attack comes out instantly with fully charged motion value. |  |
