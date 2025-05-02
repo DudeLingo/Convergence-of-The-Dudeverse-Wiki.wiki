@@ -2,7 +2,8 @@ Guns are ranged [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeve
 
 -
 
-Handguns: Versatile but low damage guns that are good sidearms, have fast reload speed, medium magazine sizes and can be shot as fast as you can click.
+### Handguns
+Versatile but low damage guns that are good sidearms, have fast reload speed, medium magazine sizes and can be shot as fast as you can click.
 
 | Model | Description | Source |
 |---|---|---|
@@ -12,7 +13,7 @@ Handguns: Versatile but low damage guns that are good sidearms, have fast reload
 | | Apache Revolver:  |  |
 
 -
-
+### Assault Rifles
 The classic Run and Gun weapon with automatic fire, medium reload, high magazine size, and serviceable damage capabilities. (maybe be able to zoom in and focus fire with a scope)
 
 | Model | Description | Source |
@@ -22,7 +23,8 @@ The classic Run and Gun weapon with automatic fire, medium reload, high magazine
 
 -
 
-Shotguns: Shoot a spread of bullets in a cone formation with low magazine sizes and a below average reload speed, better to be at close range for maximum efficacy.
+### Shotguns
+Shoot a spread of bullets in a cone formation with low magazine sizes and a below average reload speed, better to be at close range for maximum efficacy.
 
 | Model | Description | Source |
 | --- | --- | --- |
@@ -37,10 +39,17 @@ Shotguns: Shoot a spread of bullets in a cone formation with low magazine sizes 
 
 -
 
-Sniper Rifles: One shot, one kill. Perfect for a stealthy assassin type of build with high damage per single shot, but has poor reload speed and below average magazine size. The damage on sniper rifles increase depending on how far you are away from the enemy.
+### Sniper Rifles
+One shot, one kill. Perfect for a stealthy assassin type of build with high damage per single shot, but has poor reload speed and below average magazine size. The damage on sniper rifles increase depending on how far you are away from the enemy.
 
 | Model | Description | Source |
 |---|---|---|
 |  |  |  |
 |  | Plasma Railgun: Two prongs on the front of the gun come together and concentrate a blast of pure plasma like a tesla coil, the projectile pierces all targets dealing massive electric and fire damage and causes a massive explosion upon hitting a wall. |  |
 |  | The Red Pimp:  |  |
+
+# Gun Skills
+| Skill Name | Level I | Level II | Level III |
+| --- | --- | --- | --- |
+| Slide |  |  |  |
+| Gatling Attatchment |  |  |  |
