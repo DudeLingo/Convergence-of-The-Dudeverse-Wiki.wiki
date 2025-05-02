@@ -7,3 +7,8 @@ Chained [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki
 |  | Revenge of the Mariner: A white club carved in the shape of a great sperm whale, with swirling teal patterns along its surface. This weapon gets +20% critical hit chance against foes that are drenched, and you get +10% damage resistance while you are drenched. Whenever you kill an enemy that is doused or drenched, a circular wave of water rushes outward from you. The water deals a small amount of damage and has a chance to stun any foes it hits. | The diver will give it to you if you give him a cosmic pearl |
 |  | Bulbous Tentacle: More effective than you’d expect! It is able to extend before impact, making it able to hit mobs farther away than even most flails would allow. Does high initial water damage, and pulls mobs closer to you. |  |
 |  | Triffid Tentacle: |  |
+
+# Flail Skills
+| Skill Name | Level I | Level II | Level III |
+| --- | --- | --- | --- |
+|  |  |  |  |
