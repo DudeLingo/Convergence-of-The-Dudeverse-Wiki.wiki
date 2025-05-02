@@ -26,3 +26,15 @@ In cases of bows that convert ammo into unique projectiles, the base damage of a
 | | MachineBow: |
 | | Composite Bow: (but it's actually made out of Carbon Fiber) |
 | |  |
+
+# Bow Skills
+| Skill Name | Level I | Level II | Level III |
+| --- | --- | --- | --- |
+| Follow-Up Shot | Usable after a charged bow shot or other skill, fires an additional shot equivalent to the lowest charge level |  |  |
+| Evasion Shot | An evasive technique that shoots a single arrow and preserves charge level |  |  |
+| Sky Piercer | An extremely powerful piercing shot is loaded into the bow, letting loose and dealing massive damage! (the shot hits multiple times when going through an enemy) | Sky Piercer II: Upgrade of Sky Piercer I, shot hits more times when going through enemies | Sky Piercer III: Upgrade of Sky Piercer II, inherits effects of equipped bow's charge level 3 |
+| Skyward Vault | The user preforms an uppercut with an arrow, launching them high into the air, Shooting three arrows in rapid sucession. |  |  |
+| Wallbinder | Lets loose a powerful arrow that pins an enemy to a wall for 3 seconds | Forces flinches from large foes, smaller foes are pinned for 5 seconds | Forces knockdowns on giant foes, smaller foes get pinned for 10 seconds |
+| Volley | Volley I: Shoots a volley of arrows into the air that rain down on the cursor position | Volley II: | Volley III: |
+| Magic Bolt | Fires 4 magically imbued arrows that create a helix pattern and slightly home in on enemies | 8 | 12 |
+| Ricochet Shot |  |  |  |
