@@ -1,4 +1,4 @@
-Another variant of summoner gameplay that has to do with strategic positioning for the highest reward, Sentry Summons are summon weapons that can be placed on the ground and attack mobs while staying in place, similar to tower defense games or just automated turrets in general.
+Another variant of summoner gameplay that has to do with strategic positioning for the highest reward, Sentry Summons are summon [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) that can be placed on the ground and attack mobs while staying in place, similar to tower defense games or just automated turrets in general.
 
 Here’s what we’ve got so far:
 
