@@ -1,4 +1,4 @@
-A particularly important combat system within Convergence of The Dudeverse, which allows you to customize your weapons with powerful abilities. Each skill has its own use and you can only equip 2 on each weapon, so choose wisely! (ctrl/alt + L/R Click, ctrl by default be for Right Hand Weapon, vice versa for Alt)
+A particularly important combat system within Convergence of The Dudeverse, which allows you to customize your [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) with powerful abilities. Each skill has its own use and you can only equip 2 on each weapon, so choose wisely! (ctrl/alt + L/R Click, ctrl by default be for Right Hand Weapon, vice versa for Alt)
 
 Equipping skills on a weapon require certain NPCs to do so, and are able to be equipped if the weapon is of the required type. Weapons can also have multiple weapon typings.
 
