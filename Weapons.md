@@ -9,6 +9,10 @@ What [Class](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki
 The perfect jack of all trades weapon for an up and coming knight. Swords offer a nice balance of speed and damage, sweeping strikes for crowd control, multi-hitting heavy attacks for good elemental dps, along with skills that offer innate evasion for defensive purposes.
 | Model | Name |
 | --- | --- |
+## [Shields](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields)
+Shields are the ultimate defensive tool for any aspiring melee player! Press and hold down the attack button for them to block incoming damage, and if done with perfect timing you can unleash a Perfect Guard to turn the tide of your defensive gameplay into a counter attack!
+| Model | Name |
+| --- | --- |
 
 ## [Lances](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Lances)
 Lances are a very long melee weapon used for defensive and Perfect Guard oriented gameplay
@@ -34,10 +38,6 @@ Strikers also possess a high jump that damages enemies on contact and has i-fram
 | Model | Name |
 | --- | --- |
 
-## [Shields](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields)
-Shields are the ultimate defensive tool for any aspiring melee player! Press and hold down the attack button for them to block incoming damage, and if done with perfect timing you can unleash a Perfect Guard to turn the tide of your defensive gameplay into a counter attack!
-| Model | Name |
-| --- | --- |
 
 # Ranged Weapons
 
