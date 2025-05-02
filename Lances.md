@@ -18,3 +18,11 @@ There can be different gameplay styles with a lance, for example you could turtl
 | | Ancient Spear: |
 | | Nobushi's Glaive: An elegant glaive with a curved blade. Light attack is a thrust that has a high critical strike chance, while heavy attack is a sideways swipe with higher knockback. Inflicts bleeding upon hit. |
 | ![snap2024-12-06-16-44-49](https://github.com/user-attachments/assets/08a510b3-96d6-4edb-86a9-9efc5b748fc2) | Sea God’s Spear: Attacks cause sharknados to appear on critical hit to deal massive water damage |
+
+# Lance Skills
+| Level 1 | Level 2 | Level 3 |
+| --- | --- | --- |
+| Lances | Shield Piercer I: | Shield Piercer II: | Shield Piercer III: |
+| Lances | Helical Thrust I: The user builds their power and releasing a powerful multi-hitting thrust attack. You are left vulnerable when building the power, but reaping great reward for your effort. | Helical Thrust II: | Helical Thrust III: |
+| Lances | Piercing Dash I: | Piercing Dash II: | Piercing Dash III: |
+| Lances | Boast of Valor and Victory I: The user flexes and strikes a pose, healing themselves for 30% of their max hp, negating stamina for 20 seconds, and giving a taunting effect to the user. | Boast of Valor and Victory II: Nearby allies heal by 30% of their maximum hp, and stamina is negated for 30 seconds, taunt effect is on the user. |  |
