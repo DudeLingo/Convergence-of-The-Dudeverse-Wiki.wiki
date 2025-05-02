@@ -16,3 +16,9 @@ Active reloads give flamethrowers and additional 5% damage boost and can stack t
 |  | Plasma Spreader: |  |
 |  | Blizzard Blaster: |  |
 |  |  |  |
+
+# Thrower Skills
+| Skill Name | Level I | Level II | Level III |
+| --- | --- | --- | --- |
+| Slide |  |  |  |
+| Burst Emission | Charge up your thrower to deliver a powerful aoe blast of whatever combination of elements you have and render the battlefield desolate. | Has a higher charge level and can repeat it multiple times and aim it |  |
