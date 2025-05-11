@@ -17,7 +17,7 @@ Bosses:
 
 | Model | Description |
 | --- | --- |
-|  | Fire Dragon: Masters of Flight and Fire, creatures that are truly worthy of worship. Sometimes in tough competition with Griffins to devour large herbivores, but will scare one off a fresh kill if needed. They have a curious habit of cooking their meals before consumption. The fire of a dragon comes from the various gasses released from its digestive system being ignited by a chemical reaction using a special organ located in the throat. Essentially, a flaming belch. HP: 12,000? Not recommended to fight at low levels, but still possible for the most courageous of Heroes. |  |
+| ![Fire_Dragon](https://github.com/user-attachments/assets/e87f2b6a-887c-4550-a484-adbb7c4b553f) | Fire Dragon: Masters of Flight and Fire and the Apex Predator of the Royal Frontier, creatures that are truly worthy of worship. Sometimes in tough competition with Griffins to devour large herbivores, but will scare one off a fresh kill if needed. They have a curious habit of cooking their meals before consumption. The fire of a dragon comes from the various gasses released from its digestive system being ignited by a chemical reaction using a special organ located in the throat. Essentially, a flaming belch. HP: 12,000? Not recommended to fight at low levels, but still possible for the most courageous of Heroes. |  |
 |  | Griffin: A magical creature that looks to be a combination of an Eagle and Lion, usually strikes its foes from above, and possesses powerful Divine Electromancy |  |
 |  |  |  |
 
