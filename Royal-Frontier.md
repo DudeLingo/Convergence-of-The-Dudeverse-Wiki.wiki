@@ -1,6 +1,6 @@
 A classically generic fantasy plains biome to lead the player into a false sense of security in the first part of this game. It has your Slimes, Goblins, even the skeletal Bony Tony rise at night! Guaranteed to be surrounding the player's first spawning Town. Beware: It can be the hunting grounds for very powerful foes such as Fire Dragons so watch out!
 
-*Hostile mobs:*
+*Mobs:*
 | Model | Description |
 | --- | --- |
 | ![snap2024-12-06-16-59-43](https://github.com/user-attachments/assets/78279e98-ba9b-4a25-8f93-7f40e5f65bfb) | Green Slime: the basic enemy of them all, hops towards you if provoked. |  |
