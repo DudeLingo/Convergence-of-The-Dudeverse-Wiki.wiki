@@ -1,4 +1,4 @@
-A classically generic fantasy plains biome to lead the player into a false sense of security in the first part of this game. It has your Slimes, Goblins, and even some Banditos. Guaranteed to be surrounding the player's first spawning Town. Beware: It can be the hunting grounds for very powerful foes such as Griffins and Red Dragons so watch out!
+A classically generic fantasy plains biome to lead the player into a false sense of security in the first part of this game. It has your Slimes, Goblins, even the skeletal Bony Tony rise at night! Guaranteed to be surrounding the player's first spawning Town. Beware: It can be the hunting grounds for very powerful foes such as Fire Dragons so watch out!
 
 *Hostile mobs:*
 | Model | Description |
@@ -17,7 +17,6 @@ Bosses:
 | Model | Description |
 | --- | --- |
 | ![Fire_Dragon](https://github.com/user-attachments/assets/e87f2b6a-887c-4550-a484-adbb7c4b553f) | Fire Dragon: Masters of Flight and Fire and the Apex Predator of the Royal Frontier, creatures that are truly worthy of worship. Sometimes in tough competition with Griffins to devour large herbivores, but will scare one off a fresh kill if needed. They have a curious habit of cooking their meals before consumption. The fire of a dragon comes from the various gasses released from its digestive system being ignited by a chemical reaction using a special organ located in the throat. Essentially, a flaming belch. HP: 12,000? Not recommended to fight at low levels, but still possible for the most courageous of Heroes. |  |
-|  | Griffin: A magical creature that looks to be a combination of an Eagle and Lion, usually strikes its foes from above, and possesses powerful Divine Electromancy |  |
 |  |  |  |
 
 Major Bosses:
