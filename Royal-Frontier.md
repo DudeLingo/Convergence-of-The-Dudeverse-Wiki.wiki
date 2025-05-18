@@ -16,7 +16,7 @@ Bosses:
 
 | Model | Description |
 | --- | --- |
-| ![Fire_Dragon](https://github.com/user-attachments/assets/e87f2b6a-887c-4550-a484-adbb7c4b553f) | Fire Dragon: Masters of Flight and Fire and the Apex Predator of the Royal Frontier, creatures that are truly worthy of worship. Sometimes in tough competition with Griffins to devour large herbivores, but will scare one off a fresh kill if needed. They have a curious habit of cooking their meals before consumption. The fire of a dragon comes from the various gasses released from its digestive system being ignited by a chemical reaction using a special organ located in the throat. Essentially, a flaming belch. HP: 12,000? Not recommended to fight at low levels, but still possible for the most courageous of Heroes. |  |
+| ![Fire_Dragon](https://github.com/user-attachments/assets/e87f2b6a-887c-4550-a484-adbb7c4b553f) | Fire Dragon: Masters of Flight and Fire and the Apex Predator of the Royal Frontier, creatures that are truly worthy of worship. They have a curious habit of cooking their meals before consumption. The fire of a dragon comes from the various gasses released from its digestive system being ignited by a chemical reaction using a special organ located in the throat. Essentially, a flaming belch. HP: 12,000? Not recommended to fight at low levels, but still possible for the most courageous of Heroes. |  |
 |  |  |  |
 
 Major Bosses:
@@ -29,4 +29,4 @@ Peaceful Mobs:
 
 | Model | Description |
 | --- | --- |
-|  | Dinosaur Cow:  |
+|  | Dinosaur Cow: Quadrupedal Dinosaurs that somewhat resemblance to a cow, these creatures have a whopping 17 1/2 stomachs to digest whatever plant material they want! They make great livestock and even better burgers, just watch out of the inevitable dragons trying to eat them because they know they make good burgers. |
