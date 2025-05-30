@@ -3,6 +3,9 @@ Weapons are (probably) mandatory against all manners of foes and creatures alike
 What [Class](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes) you choose to play as defines what weapon types you are able to use, along with what base stat(s) to [Level Up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) in, to be able to use or make a weapon stronger.
 
 # Melee Weapons
+
+Melee weapons mostly deal in up close face-to-face combat, weapons to monster dome style, they succeed in having the most damage but you have to be in the face of grave danger.
+
 ## [Swords](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Swords)
 The perfect jack of all trades weapon for an up and coming knight. Swords offer a nice balance of speed and damage, sweeping strikes for crowd control, multi-hitting heavy attacks for good elemental dps, along with skills that offer innate evasion for defensive purposes.
 | Model | Name |
@@ -38,6 +41,8 @@ Strikers also possess a high jump that damages enemies on contact and has i-fram
 
 
 # Ranged Weapons
+
+
 
 ## [Bows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Bows)
 Bows are ranged weapons that require [Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Arrows) to be used and are mostly for mid-range combat, bows are very intensive on stamina due to the weapon being very oriented on movement and charging up attacks. They excel at inflicting debuffs and/or elemental damage because of their capacity to hit multiple times. 
