@@ -8,4 +8,12 @@ Most recipes will use, types of souls. These are found either from typical mobs 
 
 However, souls can also be used to create upgrades to spells you already have. This is done in much the same way as before, by combing souls with other types of materials including the original spell (has to be unequipped to be usable as a crafting material).
 
-(For different types of magic, see other pages)
+| Element | Page |
+|---|---|
+| Fire | [Pyromancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Pyromancy) |
+| Water | [Aquamancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Aquamancy) |
+| Electricity | [Electromancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Electromancy) |
+| Earth | [Geomancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Geomancy) |
+| Ice | [Cryomancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Cryomancy) |
+| Holy | [Hallowmancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Hallowmancy) |
+| Dark | [Shadowmancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shadowmancy) |
