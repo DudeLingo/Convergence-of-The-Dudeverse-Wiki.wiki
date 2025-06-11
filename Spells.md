@@ -10,6 +10,7 @@ However, souls can also be used to create upgrades to spells you already have. T
 
 | Element | Page |
 |---|---|
+| Non-Elemental | [Academy Magic](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Academy-Magic) |
 | Fire | [Pyromancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Pyromancy) |
 | Water | [Aquamancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Aquamancy) |
 | Electricity | [Electromancy](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Electromancy) |
