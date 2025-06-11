@@ -8,6 +8,7 @@ Active reloads give Throwers and additional 5% damage boost and can stack twice,
 | --- | --- | --- |
 |  | FlameThrower: |  |
 |  | Lao Gun Ma: The Chili Sauce! |
+|  | Lao Gun Chilling: Combines the flames of lao gun ma and the coldness of bing chilling. Once flames reach their max travel distance cold explosions will happen and cause freeze buildup. ___ | |
 |  | Nuclear Sprayer: |  |
 |  | Tsunami: |  |
 |  | Heatwave: |  |
