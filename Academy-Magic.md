@@ -2,4 +2,7 @@ A type of non-elemental magic exclusive to the Mage [Class](https://github.com/D
 
 | Skill Name | Level I | Level II | Level III |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| Arcane Bolt |  |
+| Fizzle | Cancels an opponent's casting animation and leaves them vulnerable to attack (immobilizes like a stun but nothing can be immune to it). |  |  |
+| Imitator Spell | Copies the spell last cast by an Ally or opponent |  |
+| Mirror Spell | Copies the spell last cast from your other hand (left copies right, vice versa) |  |
