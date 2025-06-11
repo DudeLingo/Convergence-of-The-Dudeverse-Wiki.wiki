@@ -1,1 +1,0 @@
-Spawns randomly anywhere in the world if enough Attack Squid are slain. The Kraken's mere presence causes oceanic storms and heaving waves. It’s natural habitat is the deepest reaches of The Abyss with presumably very few natural predators. Since The Kraken can fly in the air, and it appears the Attack Squid are its young because of its vehement defense of them.
