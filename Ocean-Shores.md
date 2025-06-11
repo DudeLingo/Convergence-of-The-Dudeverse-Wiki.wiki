@@ -35,9 +35,9 @@ Summoned Bosses:
 
 | Model | Description |
 | --- | --- |
+|  | Iron Crabulis: |
 |  |  |
-|  | The Kraken: Spawns randomly anywhere in the world if enough Attack Squid are slain. The Kraken's mere presence causes oceanic storms and heaving waves. It’s natural habitat is the deepest reaches of The Abyss with presumably very few natural predators. Since The Kraken can fly in the air, it appears the Attack Squid are its young because of its vehement defense of them. Has the ability to summon lightning from the sky, and a grab that pulls you into the depths of the ocean to crush you under the pressure or into the sky to drop you and kill with fall damage, and other abilities I haven’t come up with yet. |
-|  | Crabzilla |
+|  |  |
 
 Peaceful Mobs:
 
