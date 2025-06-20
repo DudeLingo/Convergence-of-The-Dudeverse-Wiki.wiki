@@ -2,4 +2,4 @@ Deep Underground near the core of Dudelandia lies a land of Extreme Heat and Mon
 
 | Model | Description |
 | --- | --- |
-|  | Magma Waim:  |
+|  | Magma Wayme:  |
