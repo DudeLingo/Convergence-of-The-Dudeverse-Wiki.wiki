@@ -2,6 +2,8 @@ Enchantments are a type of [Skill](https://github.com/DudeLingo/Convergence-of-T
 
 [Weapon](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) enchantments (but not for shields) add to a weapon's innate element if there is one, does not replace it. Both light and heavy attacks have unique effects, probably leaving elemental effects on the ground for fusion to occur. The heavy attack effect happens when Perfect Blocking as well.
 
+[Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments also have multiple components to them, an attack that takes place whenever the shield guards the hit of an attack, and when perfect guarding your shield will cast a spell after the hit attack takes place.
+
 | Weapon Type Requirement | Level 1 | Level 2 | Level 3 | Source |
 | --- | --- | --- | --- | --- |
 | Swords/Lances | Smoldering Blade I: Effect time is 100 seconds |  |  |
