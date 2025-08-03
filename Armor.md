@@ -4,8 +4,8 @@ Armor is the #1 best way to not die in this game. Armor gives you elemental resi
 
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
-| ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class | 2 piece: While at full health, you have 30% damage reduction  |
-|  | Mystic Hide Set: This is the first conjurer-focused armor that can be found in the game. It's made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | 2 Piece Bonus: +1 summons 3 Piece Bonus: +3% summon movement speed and damage for each summon you control |
+| ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class | Knight's Valor 2 Piece: While at full health, you have 30% damage reduction  |
+|  | Mystic Hide Set: This is the first conjurer-focused armor that can be found in the game. It's made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | 2 Piece Bonus: +3 summons 3 Piece Bonus: +3% summon movement speed and damage for each summon you control |
 |  | Cactus set - Pieces of armor that are derived from cactus, it feels wet on the inside... 1 defense for helmet and arms, 2 for waist, and 3 for chest and legs. | Any/Melee | Crafting with cactus | 3 Piece Bonus: When taking damage, the attacker takes half damage back (50% thorns) Each piece deals damage and knockback when making contact/rolling into mobs, effects are increased with each piece put on |
 |  | Pigeon set:  Armor made from countless pigeons (makes you very unpopular with townsfolk) | Any |  | 2 Piece Bonus: Increases the amount of items dropped 4 Piece Bonus:  Increases drop rates for rare items |
 |  | Bard Set |  |
@@ -35,9 +35,3 @@ Miscellaneous Armor: Individual pieces that aren't part of an armor set, sometim
 |  | Hieroglyphic Gauntlets:  Gives chance to have attacks hit twice |  |
 |  | Dreadwarg Hood:  After not attacking for 5 seconds, next attack gains 100% crit chance, Increases bow and skill charge rate by 15%(Counts as a piece of the Sinister Set) | Lupine Hood, Dreadwarg Materials |
 |  | Skull of the Horrid: When nearby sleeping foes wake up, they will be inflicted with paralysis for two seconds |  |
-
-**X-Series Armor:** Special upgrades of armor that look different, lend better stat boosts, and more points towards set bonuses per piece, primarily for mixed sets! These upgrades are attainable by large crafting recipes containing various materials such as souls, weapons, armor, and accessories. Points towards set bonuses vary depending on the piece (chest piece could give 3, and arms/helmet/waist give 2). **(This will probably be introduced to the player late into the game)**
-
-| Model | Model on Character | Description | Source | Set Bonuses |
-| --- | --- | --- | --- | --- |
-|  |  |  |  |  |
