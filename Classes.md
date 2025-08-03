@@ -4,9 +4,21 @@ Upon creating a character, you have 4 different starter classes to choose from, 
 
 Classes are equipable in your various menus and you can switch between them freely, but your base stats will remain the same so you’ll need to respec to utilize Classes to their highest potential.
 
-**Level Up Bonus:** Each class has two bonuses that are applied to the player either whenever they [Level Up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) a base stat, or switch classes, the strength of the bonus applied is dependent on how much it has been leveled.
+## Strengths and Weaknesses
+There are 4 distinct modes of combat in CoTD, sometimes you might have to fight crowds of dudes, fight in close quarters combat, dodge or guard through giant explosions or weave through a storm of projectiles flying your way. Each Class generally has it's strengths and weaknesses in dealing with these categories of attacks: 
 
-**Class Runes:** When obtaining a class, the player automatically gets a Class Rune, these Class Runes are how you equip classes in the first place. A maximum of 2 Class Runes can be equipped at a time, after consuming the Slimy Heart dropped by [Big Fatty](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Big-Fatty).
+| Combat | Melee | Ranged | Magic | Summoning |
+| --- | --- | --- | --- | --- |
+| Crowds | =/- | =/+ | + | + |
+| Close Quarters | + | =/- | - | =/+ |
+| Area of Effect | + | = | =/- | - |
+| Bullet Hell | - | + | + | - |
+
+## Level Up Bonus: 
+Each class has two bonuses that are applied to the player either whenever they [Level Up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) a base stat, or switch classes, the strength of the bonus applied is dependent on how much it has been leveled.
+
+## Class Runes:
+When obtaining a class, the player automatically gets a Class Rune, these Class Runes are how you equip classes in the first place. A maximum of 2 Class Runes can be equipped at a time, after consuming the Slimy Heart dropped by [Big Fatty](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Big-Fatty).
 
 | UI Sprite | Class | Starting Equipment (Starter Class Only) | Level-Up Bonus |
 | --- | --- | --- | --- |
