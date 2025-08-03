@@ -1,4 +1,4 @@
-Accessories are a very important part of the game and also give you stats, special effects and more!
+Accessories are a very important part of the game that give you passive stat boosts and other effects, even getting to keep the set bonuses of old armor sets you've grown too powerful for
 
 How do I find them you might ask? Well they can be pretty easy to get and some are very hard to get, it just depends what you want, generally speaking the harder the accessory is to get the more powerful it is.
 
