@@ -1,31 +1,23 @@
 | Model on Character | Description | Source |
 | --- | --- | --- |
-|  | Fireblood amulet: Increases melee damage by 12%. When you are hit, it also has a small chance to randomly send out fiery dragon apparitions that cause burning and damage mobs. | 
-|  | Leviathan’s Ring: Increases your max hp by 25% and increases the power of water spells by 15%. |
+|  | Leviathan’s Ring: Increases your max hp by 10% and increases the power of water spells by 15%. |
 |  | Dracula’s Signet: Increases magic damage by 10%, and gives a secondary effect where you heal for 12% of damage inflicted on mobs. Dracula will give up this ring, if you’re brave enough to take it. You monster. |
-|  | Venerable Quiver: Decreases the chance to consume arrows fired by 40%. +10% bow damage
-|  | Biowarden’s Ring: A ring inscribed with a leaf. The power of the ancient marsh hums within. Doubles the current number of summons you have out.
-|  | Somniferous Amulet: Gives your summons a 32% chance to inflict sleep on mobs.
-|  | Titan Beetle: Increases your summons’ attack by 15% and knockback by 30%. |
-|  | Carnivore’s Ring: Allows you to eat Peaceful critters to gain life! Catch them with a net first. Also gives +20% attack. Found rarely in chests.,,
-|  | Herbivore’s Ring: Allows you to eat small and medium patches of grass on the map to gain life! Edible patches are shown to wave in the wind. Cut the grass to collect it first. Also gives +8 defense. Found rarely in chests.
-|  | Omnivore’s Ring: Has the combined effects of the Herbivore’s and Carnivore’s rings. To make it you have to combine both rings along with a leviathan scale.
+|  | Venerable Quiver: Decreases the chance to consume arrows fired by 20%. +10% bow damage
+|  | Biowarden’s Ring: A ring inscribed with a leaf. The power of the ancient marsh hums within. Summons are doubled upon use of a stave (doesn't affect summon slots, basically makes rebuilding your army easier).
+|  | Somniferous Amulet: Gives your summons a 5% chance to inflict sleep on mobs.
+|  | Titan Beetle: Increases your summons’ attack by 7% and knockback by 30%. |
 |  | Scarabaeoidea Cultist’s Ring: A ring inscribed with the gleaming symbol of the Scarabaeoidea. When worn, it creates a swarm of beetles that acts as a shield. The shield has offensive and defensive capabilities. When mobs attack you, they deplete 1/5 of the shield, reflecting damage back times 1.3. They can do this five times, and once it’s fully depleted of charges, shown by the beetle symbols in the corner, you must get five kills to get the full shield back. (You get all of it at once after five kills, not part of it every kill). |
-|  | Caterkillah Jaw:  The jaws of a giant tree eating caterpillar, by having its jaws you can eat them too!  Eating trees heals you and grants health regeneration
 |  | Ordinary Bestiary: “The knowledge of nature will bring great strength indeed.” Gives +1 summons, and increases your maximum health by 15.
 |  | Faerie Scales: Grants +10% magic damage and +9% critical strike chance for your magic attacks
-|  | Enchanted Toad: Increases magic damage by 28%, grants +32% mana regeneration speed.
-|  | Roc Plume: A huge, colorful feather from a gigantic bird, said to dine on elephants. Provides +21% arrow velocity and +31% arrow damage. This damage bonus increases to 41% while you are flying with wings or a mount.
+|  | Enchanted Toad: Increases magic damage by 8%, grants +15% mana regeneration speed.
 |  | Ring of the Olm: mobs that are poisoned are also blinded and get -24% damage.
 |  | Ring of Ancient Seas:
 |  | Cyclops Eye: The crystallized eye of a mighty giant. Increases melee critical strike chance by 9%.,,
-|  | Berserker's Seal: A ring inscribed with the image of a ferocious winged beast. Reduces defense by 25%, rounded down. Also grants +20% damage reduction, +60% melee damage, and resistance to burned, frozen, shocked, prone, and stun while you are below 50% of your maximum health.
 |  | Lava Stone: Allows Aquamancy to affect lava
 |  | Mud Stone: Allows Aquamancy to affect mud
-|  | Electrum: A piece of ancient fossilized tree sap with an ancient electric batmoth trapped inside. Enemies that are shocked are also slowed, and have a higher chance to be stunned upon hit. Also increases stamina regeneration speed by 20%.
-|  | Rhyganagak Venom: Increases ranged critical hit chance by 3%, and your ranged attacks have a low chance to inflict venom upon hit.
+|  | Electrum: A piece of ancient fossilized tree sap with an ancient electric batmoth trapped inside. Enemies that are shocked are also slowed, and have a higher chance to be stunned upon hit.
+|  | Rhyganagak Venom: Increases ranged critical hit chance by 7%, and your ranged attacks have a low chance to inflict venom upon hit.
 |  | Fire-Rimmed Eye: A large, glassy eye, similar to a cat's but the colors of fire. Your magic attacks have a chance to cause burning for 5 seconds. When a foe dies, if it was burning, it creates a small explosion of flames that damages and burns enemies caught in the blast.
-|  | Flame Tear: A swirling fiery stone shaped like a teardrop. Your attacks ignore resistance and immunity to the burning condition.
 |  | Dwarf Unicorn Skull: The skull of a small unicorn species. Provides +10% magic damage resistance, and increases vessel damage by +12% for each free summon slot you have. The damage of non-vessel summons is reduced by 15%.
 |  | Ulfhethnar Pelt: A ferocious wolf hide, worn by mighty warriors of the frozen tundra. You get -50% defense, rounded down. Additionally, you get +50 maximum health, and your melee attacks get +35% damage and +40% knockback. When you are at 50% or less of your maximum health, you get +20% damage resistance, +30% resistance to all conditions, and immunity to condition damage. Finally, your melee damage can't be reduced by any effects or conditions. (Condition damage is damage sustained only from debuffs. Basically you can still be effected by debuffs, but you don't take damage with something like burning with this effect)
 |  | Divine Mirror: Perfect Guards can reflect projectiles | Crafting: 1 Mirror Shield, *other stuff* |
