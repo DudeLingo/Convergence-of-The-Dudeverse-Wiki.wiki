@@ -4,11 +4,11 @@ Armor is the #1 best way to not die in this game. Armor gives you elemental resi
 
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
-| ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class | Knight's Valor 2 Piece: While at full health, you have 30% damage reduction  |
-|  | Mystic Hide Set: This is the first conjurer-focused armor that can be found in the game. It's made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | 2 Piece Bonus: +3 summons 3 Piece Bonus: +3% summon movement speed and damage for each summon you control |
+| ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class | Knight's Valor 2 Piece: While at full health, you have 30% damage reduction |
+|  | Mystic Hide Set: This is the first conjurer-focused armor that can be found in the game. It's made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | 2 Piece Bonus: +3 summons |
 |  | Cactus set - Pieces of armor that are derived from cactus, it feels wet on the inside... 1 defense for helmet and arms, 2 for waist, and 3 for chest and legs. | Any/Melee | Crafting with cactus | 3 Piece Bonus: When taking damage, the attacker takes half damage back (50% thorns) Each piece deals damage and knockback when making contact/rolling into mobs, effects are increased with each piece put on |
 |  | Bard Set |  |
-|  | Tiki Set: |  |  |  |
+|  | Tiki Set: |  |  | 3 Piece Bonus: +3% summon movement speed and damage for each summon you control |
 |  | Jungle Thorn Set: | Melee | Crafting with Cactus Armor, and bee/hornet/wasp materials | 2 Piece Bonus: 75% Thorns 4 Piece Bonus: When taking damage, stingers burst out in all directions dealing damage and poisoning attackers Each piece deals damage and knockback when making contact/rolling into mobs, effects are increased with each piece put on (additionally this deals poison too) |
 |  | Duneraider Set: |  |  |  |
 |  | Turtle Set: |  |  |  |
