@@ -9,7 +9,7 @@ There are 4 distinct modes of combat in CoTD, sometimes you might have to fight 
 
 | Combat | Melee | Ranged | Magic | Summoning |
 | --- | --- | --- | --- | --- |
-| Crowds | =/- | =/+ | + | + |
+| Crowds | = | = | + | + |
 | Close Quarters | + | =/- | - | =/+ |
 | Area of Effect | + | =/+ | =/- | - |
 | Bullet Hell | - | + | + | - |
