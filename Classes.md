@@ -11,7 +11,7 @@ There are 4 distinct modes of combat in CoTD, sometimes you might have to fight 
 | --- | --- | --- | --- | --- |
 | Crowds | =/- | =/+ | + | + |
 | Close Quarters | + | =/- | - | =/+ |
-| Area of Effect | + | = | =/- | - |
+| Area of Effect | + | =/+ | =/- | - |
 | Bullet Hell | - | + | + | - |
 
 ## Level Up Bonus: 
