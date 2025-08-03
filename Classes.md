@@ -9,10 +9,10 @@ There are 4 distinct modes of combat in CoTD, sometimes you might have to fight 
 
 | Combat | Melee | Ranged | Magic | Summoning |
 | --- | --- | --- | --- | --- |
-| Crowds | = | = | + | + |
-| Close Quarters | + | =/- | - | =/+ |
-| Area of Effect | + | =/+ | =/- | - |
-| Bullet Hell | - | + | + | - |
+| Crowds | Usable/Good | Can be Good | Great | Ideal |
+| Close Quarters | Ideal | Usable/Bad | Nope | Usable/Good |
+| Area of Effect | Great | Usable/Good | Usually Bad | Bad |
+| Bullet Hell | Nope | Great | Ideal | Bad |
 
 ## Level Up Bonus: 
 Each class has two bonuses that are applied to the player either whenever they [Level Up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) a base stat, or switch classes, the strength of the bonus applied is dependent on how much it has been leveled.
