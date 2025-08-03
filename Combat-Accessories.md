@@ -6,7 +6,6 @@
 |  | Biowarden’s Ring: A ring inscribed with a leaf. The power of the ancient marsh hums within. Summons are doubled upon use of a stave (doesn't affect summon slots, basically makes rebuilding your army easier).
 |  | Somniferous Amulet: Gives your summons a 5% chance to inflict sleep on mobs.
 |  | Titan Beetle: Increases your summons’ attack by 7% and knockback by 30%. |
-|  | Scarabaeoidea Cultist’s Ring: A ring inscribed with the gleaming symbol of the Scarabaeoidea. When worn, it creates a swarm of beetles that acts as a shield. The shield has offensive and defensive capabilities. When mobs attack you, they deplete 1/5 of the shield, reflecting damage back times 1.3. They can do this five times, and once it’s fully depleted of charges, shown by the beetle symbols in the corner, you must get five kills to get the full shield back. (You get all of it at once after five kills, not part of it every kill). |
 |  | Ordinary Bestiary: “The knowledge of nature will bring great strength indeed.” Gives +1 summons, and increases your maximum health by 15.
 |  | Faerie Scales: Grants +10% magic damage and +9% critical strike chance for your magic attacks
 |  | Enchanted Toad: Increases magic damage by 8%, grants +15% mana regeneration speed.
