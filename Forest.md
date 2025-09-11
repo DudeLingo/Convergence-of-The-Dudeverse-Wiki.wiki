@@ -6,6 +6,7 @@ Cave (Dungeon):  Could potentially lead to the caverns, or into a bear den, or 
 
 | Model | Description | Day / Night |
 | --- | --- | --- |
+|  | Walking Bush: A leafy being with beady glowing white eyes and rockin' sick sneaker. Hit them hard enough, their shoes will fall off and they become enraged! |
 |  | Charging Badger: A hyper-aggressive badger that is otherwise pretty normal. It chases after foes and bites them. It’s bites have a chance to cause bleeding. |
 |  | Angry Boar: |
 |  | Stealth Ninja Deer - Acts as a normal deer at first but can sneak up behind and backstab you if uncareful, also cannot be seen from a certain distance if sneaking |
