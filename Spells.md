@@ -2,7 +2,7 @@ Spells are a special type of [Skill](https://github.com/DudeLingo/Convergence-of
 
 [Scepters / Spelltomes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Scepters-and-Spell-Tomes) are required to cast and will scale off of your Magic stat increasing the power of your spells. It is very important to match the elements of spells to the element of a stave/tome.
 
-These are different categories of Spells, accessible only by the Mage and Sorcerer [Classes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes) respectively. They are quite similar except Wizardries take less time to charge and cast and are always one-handed spells and are able to be dual-casted. Sorceries are two handed Spells that can be slower to cast but can be truly powerful in the right circumstances, beware they can be tricky to use and will have cooldown timers to compensate for their power.
+These are different categories of Spells, accessible only by the Mage and Sorcerer [Classes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes) respectively. They are quite similar except Wizardries take less time to charge and cast and are always one-handed spells and are able to be dual-casted. Sorceries are two handed Spells that can be slower to cast but can be truly powerful in the right circumstances, beware they can be tricky to use and will have longer cooldown timers to compensate for their power.
 
 They can be obtained in a few ways. Either as drops from mobs or bosses, as rewards from chests (dungeon-based or otherwise), or crafted with certain NPCs. Those that can be crafted have unique crafting recipes.
 
