@@ -8,7 +8,7 @@ Here is all of the Electromancy currently present:
 
 | Spell Name | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
-| Thunderdome |  |  |  |
+| Thunderdome | Casts a a rapidly growing AoE of lightning around the user and grants i-frames during the beginning of the cast animation |  |  |
 | Stave/Tome + Sorcerer Class | Maelstrom I: |  |  |
 |  | Magnetic Pull I: |  |  |
 |  | Rapid Bolt I: A singular bolt of lightning  rains from the sky upon cursor position, potentially causing paralysisBarrage: This spell is casted without a MP cost equal to the number of spells casted before running out of MP (The caster cannot move during casting like normal spell effects) |  |  |
