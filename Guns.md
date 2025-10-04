@@ -50,4 +50,5 @@ One shot, one kill. Perfect for a stealthy assassin type of build with high dama
 | Skill Name | Level I | Level II | Level III |
 | --- | --- | --- | --- |
 | Slide |  |  |  |
-| Gatling Attatchment |  |  |  |
+| Gatling Attachment |  |  |  |
+| Auto Attachment | Semi auto | Full Auto | |
