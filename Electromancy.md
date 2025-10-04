@@ -6,8 +6,9 @@ Electromancy is lightning magic, unlike other magic it scales off of Spirit and 
 
 Here is all of the Electromancy currently present:
 
-| Requirements | Tier 1 | Tier 2 | Tier 3 |
+| Spell Name | Tier 1 | Tier 2 | Tier 3 |
 | --- | --- | --- | --- |
+| Thunderdome |  |  |  |
 | Stave/Tome + Sorcerer Class | Maelstrom I: |  |  |
 |  | Magnetic Pull I: |  |  |
 |  | Rapid Bolt I: A singular bolt of lightning  rains from the sky upon cursor position, potentially causing paralysisBarrage: This spell is casted without a MP cost equal to the number of spells casted before running out of MP (The caster cannot move during casting like normal spell effects) |  |  |
