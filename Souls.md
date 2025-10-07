@@ -1,6 +1,6 @@
 *These are said to be some of the rarest and most powerful materials in existence. You can create some incredible gear learn deep knowledge if you are able to harness them.*
 
-Souls are a rare type of crafting/upgrading material mostly used for Skills and sometimes powerful equipment. They are dropped by mobs of a particular type, and depending on the difficulty of mob the droprates can be from 2%, to 5% and 7%.
+Souls are a rare type of crafting/upgrading material mostly used for Skills and sometimes powerful equipment. They are dropped by non-peaceful mobs of a particular type, and depending on the difficulty of mob the droprates can be from 2%, to 5% and 7%.
 
 
 | Sprite | Description | Source |
