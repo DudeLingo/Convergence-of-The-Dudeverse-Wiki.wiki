@@ -15,9 +15,10 @@ Each Element has a particular effect and or Debuff(s) that it inflicts, allowing
 | Element | Effect Name | Effect Description |
 |---|---|---|
 | Fire | Burning |  |
-| Water | Drenched | O |
-| Electric | Shocked | O |
-| Ice | Frozen | X |
-| Earth | Heavyweight | X |
-| Holy |  | X |
-| Dark | X | X |
+| Fire | Blast |  |
+| Water | Drenched |  |
+| Electric | Shocked | Attacks against the shocked target will deal 10% more damage |
+| Ice | Frozen |  |
+| Earth | Heavyweight |  |
+| Holy |  |  |
+| Dark |  |  |
