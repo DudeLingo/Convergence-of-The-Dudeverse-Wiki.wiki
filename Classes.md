@@ -18,7 +18,7 @@ There are 4 distinct modes of combat in CoTD, sometimes you might have to fight 
 Each class has two bonuses that are applied to the player either whenever they [Level Up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) a base stat, or switch classes, the strength of the bonus applied is dependent on how much it has been leveled.
 
 ## Class Runes:
-When obtaining a class, the player automatically gets a Class Rune, these Class Runes are how you equip classes in the first place. A maximum of 2 Class Runes can be equipped at a time, after consuming the Slimy Heart dropped by [Big Fatty](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Big-Fatty).
+When obtaining a class, the player automatically gets a Class Rune, these Class Runes are how you equip classes in the first place. A maximum of 2 Class Runes can be equipped at a time, after consuming the Heart of a Dingus dropped by the [Dingus Bird](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dingus-Bird).
 
 | UI Sprite | Class | Starting Equipment (Starter Class Only) | Level-Up Bonus |
 | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ When obtaining a class, the player automatically gets a Class Rune, these Class 
 
 | UI Sprite | Class | Level-Up Bonus |
 | --- | --- | --- |
-|  | Warrior: The Warrior excels in combat when straight up charging at the opponent and attacking head on, along with an arsenal of large weapons due to their high physical strength. Usable Skills/Spells:  Warhammers, Strikers | 'Weight Capacity: Increases Knockback by 1% per level' 'Strength: Increases Charging Speed by 0.5% per level' |
-|  | Sorcerer: Someone who is very keen in the arcane arts, went to Magic School and got themselves a PhD. A generally entitled magic user by nature, but when push comes to shove they’re a good teammate due to high magic damage output. Usable Skills/Spells: Sorceries, Scepters and Spelltomes | 'Magic: Decreases Mana cost by 1% per level' 'Mastery: Increases Maximum Mana by 1% per level' |
-|  | Gunslinger: What's better than blasting things with various guns? Technology that has recently come to Dudelandia and was quickly adopted by those who identify with the "Wild West". Usable Skills/Spells: Guns, Throwers | 'Dexterity: Increases maximum ammo capacity by 1% per level' 'Max Stamina: Decreases Stamina Cost by 1% per level '|
+|  | Warrior: The Warrior excels in combat when straight up charging at the opponent and attacking head on, along with an arsenal of large weapons due to their high physical strength. Usable Skills/Spells:  Warhammers, Strikers | `Weight Capacity: Increases Knockback by 1% per level` `Strength: Increases Charging Speed by 0.5% per level` |
+|  | Sorcerer: Someone who is very keen in the arcane arts, went to Magic School and got themselves a PhD. A generally entitled magic user by nature, but when push comes to shove they’re a good teammate due to high magic damage output. Usable Skills/Spells: Sorceries, Scepters and Spelltomes | `Magic: Reduces cooldown timers by 0.5% per level` `Mastery: Increases Maximum Mana by 1% per level` |
+|  | Gunslinger: What's better than blasting things with various guns? Technology that has recently come to Dudelandia and was quickly adopted by those who identify with the "Wild West". Usable Skills/Spells: Guns, Throwers | `Dexterity: Increases maximum ammo capacity by 1% per level` `Max Stamina: Decreases Stamina Cost by 1% per level` |
 |  | Shaman: A spiritual Conjurer that has learned the ways of nature. The Shaman is second to none in the ability to buff up fellow players and summons in battle! Usable Skills/Spells: Summoner Staves, Shamanic Rituals | `Spirit: Raises Buff Durations for Summons by 1% per level` `Mastery: Raises the buff cap for your summons by 1 every 10 levels` |
