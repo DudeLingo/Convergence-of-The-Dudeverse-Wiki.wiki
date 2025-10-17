@@ -1,22 +1,35 @@
 *Descriptiom*
 
-| Health |  |
+| Health | 3500 |
 | --- | --- |
-| Defense |  |
-| Poise |  |
-| Elemental Resistance | Fire: Weak |
-| Debuffs |  |
+| Defense | 25 |
+| Elemental Resistance | `Fire: Weak` `Water: Weak while on fire` |
+| Debuffs | Torpor, Poison |
 | Immunities | Petrification |
 | Drops | Heart of a Dingus: Consumable. Player gains an additional Class Rune Slot - Essence of Mastery I: Crafting material that when combined with certain items makes things a lot more powerful. |
 
 # Hitzones
-| Part | Melee | Ranged | Magic |
-| --- | --- | --- | --- |
-|  |  |  |  |
+| Part | Melee | Ranged | Magic | Poise Threshold |
+| --- | --- | --- | --- | --- |
+| Head |  |  |  |  |
+| Neck Sac |  |  |  |  |
+| Body |  |  |  |  |
+| Legs |  |  |  |  |
+| Wings |  |  |  |  |
+| Tail |  |  |  |  |
 
-| Clip | Attack |
-| --- | --- |
-|  |  |
-|  |  |
+# Moveset
 
-Notes:
+| Clip | Attack | Damage |
+| --- | --- | --- |
+|  | Goop Shot: Spits a vile mucus that sticks to the ground and inflicts torpor on anything unfortunate enough to step on it |  |
+|  | Dingus Run: While charging at the player it's head swings from side to side spreading Goop across the environment |  |
+|  | Dingusplosion: Dingus Bird charges up for a long time before releasing a big explosive Dingus Egg that blows up a large area around it, if you dodge the attack the bird will be shocked you survive and you get a damage opportunity. |  |
+|  |  |  |
+
+
+# Notes: 
+
+- The Goop that Dingus Bird leaves on the ground is highly flammable and will burst into poisonous gas, and will probably chain react to set Dingus Bird on fire
+
+- When Dingus Bird is on fire it'll become freakin angry, getting a damage boost and a x1.75 speed multiplier, but will also take high amounts of damage over time from burning to death
