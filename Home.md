@@ -110,9 +110,7 @@ Summoning: Commanding an army of subservient creatures to put a good wallop on y
 
 [Minor Bosses]()
 
-[Big Fatty](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Big-Fatty)
-
-Goblin Warmech
+[Dingus Bird](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dingus-Bird)
 
 Iron Crabulis
 
