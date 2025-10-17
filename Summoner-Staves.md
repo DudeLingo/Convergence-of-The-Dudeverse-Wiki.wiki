@@ -1,6 +1,6 @@
 *Description*
 
-Summoning damage will use the hitzones of other class types, but will be boosted by summon damage, and hopefully I can program the summons to target parts you wanna hit.
+Summoning damage will use the hitzones of other class types, but will be boosted by summon damage, locking onto a target enemy or hitzone on a large enemy or bosswill direct the aggro of your summons to whatever you're locked on to.
 
 Summons can be *Legendary*, meaning that only one can be out at a time, but it gets stronger with each additional use of the Stave
 
