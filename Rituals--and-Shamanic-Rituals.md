@@ -1,4 +1,4 @@
-Special [Skills](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Skills) for [Summoning Staves](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Summoning-Staves) and [Shamanic Instruments](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shamanic-Instruments), uses open summon slots and mana/casting time to use. Very temporary summon that can buff your summons and potentially other players or Debuff enemies.
+Special [Skills](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Skills) for [Summoning Staves](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Summoning-Staves) and [Shamanic Instruments](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shamanic-Instruments), uses open summon slots and mana/casting time to use. Very temporary summon that can buff your summons and potentially other players or Debuff enemies while also directing what to attack upon casting like aiming for certain hitzones or enemies.
 
 | Requirements | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- | --- |
