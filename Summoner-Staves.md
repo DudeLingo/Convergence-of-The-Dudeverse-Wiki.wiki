@@ -1,5 +1,7 @@
 *Description*
 
+Summoning damage will use the hitzones of other class types, but will be boosted by summon damage, and hopefully I can program the summons to target parts you wanna hit.
+
 Summons can be *Legendary*, meaning that only one can be out at a time, but it gets stronger with each additional use of the Stave
 
 | Weapon Model | Summon Model | Description | Source |
