@@ -112,7 +112,7 @@ Summoning: Commanding an army of subservient creatures to put a good wallop on y
 
 [Dingus Bird](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dingus-Bird)
 
-Iron Crabulis
+[Iron Crabulis](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Iron-Crabulis)
 
 [Bonelord Tony](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Bonelord-Tony)
 
