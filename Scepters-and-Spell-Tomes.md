@@ -2,14 +2,18 @@ These [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/w
 
 If a Scepter or Spelltome uses a spell that shares its element, it gets a 50% increase in spell damage, and depending on the weapon additional effects or projectiles. They can use types of spells other than their type as coverage, but they don't get that boost. Scepters and Spelltomes also can only learn certain elements of spells depending on the weapon.
 
-| Model | Description | Source |
-| --- | --- | --- |
-| ![snap2024-12-06-16-45-55](https://github.com/user-attachments/assets/cfe9bf2c-d501-4645-ad03-4c25a62f4911) | Wizard's Stick: A dusty old staff adorned with a powerful crystal capable of channeling the elements. Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds. | Starting weapon for the Mage |
-| ![snap2024-12-06-16-45-02](https://github.com/user-attachments/assets/e051e854-9991-4aed-af47-31d0fd3cee4d) | The Big Book of Elements: Knowledge is power! When you cast an Academy Spell two homing projectiles will appear to your sides, they will float for a while if no enemies are nearby. | Starting Weapon of the Mage |
-| |  |  |
-| |  |  |
-| |  |  |
-| |  |  |
-| |  |  |
+** = Same Type Attack Bonus
+
+| Model | Description | Source | Types that can be Cast |
+| --- | --- | --- | --- |
+| ![snap2024-12-06-16-45-55](https://github.com/user-attachments/assets/cfe9bf2c-d501-4645-ad03-4c25a62f4911) | Wizard's Stick: A dusty old staff adorned with a powerful crystal capable of channeling the elements. Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds. | Starting weapon for the Mage |  |
+| ![snap2024-12-06-16-45-02](https://github.com/user-attachments/assets/e051e854-9991-4aed-af47-31d0fd3cee4d) | The Big Book of Elements: Knowledge is power! When you cast an Academy Spell two homing projectiles will appear to your sides, they will float for a while if no enemies are nearby. | Starting Weapon of the Mage |  |
+| | Tome of Flames: Casting Pyromancies provide stacks of orbs that increase spell damage, but also increases mana cost. These orbs will last until after the first spell of a different type is cast, you will get 1 orb per level of wizardry you cast, and 2 orbs per level of a sorcery that is cast.  |  |  |
+| | Tome of Seas: Casting Aquamancies provide stacks of orbs that increase the Area of Effect on spells you cast. These orbs will last until after the first spell of a different type is cast, you will get 1 orb per level of wizardry you cast, and 2 orbs per level of a sorcery that is cast.  |  |  |
+| | Tome of Thunder: Casting Electromancies provide stacks of orbs that increase casting speeds. These orbs will last until after the first spell of a different type is cast, you will get 1 orb per level of wizardry you cast, and 2 orbs per level of a sorcery that is cast.  |  |  |
+| | Tome of Tectonics: Casting Geomancies provide stacks of orbs that increase the amount of knockback your spells inflict. These orbs will last until after the first spell of a different type is cast, you will get 1 orb per level of wizardry you cast, and 2 orbs per level of a sorcery that is cast.  |  |  |
+| | Tome of Frost: Casting Cryomancies provide stacks of orbs that increase critical hit rate for spells, but slows stamina regeneration. These orbs will last until after the first spell of a different type is cast, you will get 1 orb per level of wizardry you cast, and 2 orbs per level of a sorcery that is cast.  |  |  |
+| | Tome of the Cosmos |  |  |
+| | Tome of the Void |  |  |
 | | Soliloquy of Storms: Casting Spells build up a stacking Storm buff that resets to 0 after 15 seconds pass or when you next cast a Spell with Soliloquy of Storms. When a Wizardry is cast with Soliloquy of Storms it is copied as many times as there are stacks of Storm. *Spells will cost 50% more MP to cast*|
 | | VineBeam Staff: Harness the power of Crocobillion!  Shoots a giant piercing beam that inflicts vineblight upon your mobs. Heavy attack shoots a large spread of hyper toxic crocodile teeth. | [No Hit](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/No%E2%80%90Hit-Equipment) Crocobillion: The Bio Warden|
