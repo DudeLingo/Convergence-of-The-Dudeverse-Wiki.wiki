@@ -23,12 +23,18 @@
 | Clip | Attack | Damage |
 | --- | --- | --- |
 |  | Goop Shot: Spits a vile mucus that sticks to the ground and inflicts torpor on anything unfortunate enough to step on it |  |
+|  | Triple Goop Shot: Spits forward then left and right.
 |  | Dingus Run: While charging at the player it's head swings from side to side spreading Goop across the environment |  |
 |  | Dingusplosion: Dingus Bird charges up for a long time before releasing a big explosive Dingus Egg that blows up a large area around it, if you dodge the attack the bird will be shocked you survive and you get a damage opportunity. |  |
+|  | Forceful Pecks: The bird drives its beak into the ground in front and to the left and right. |  |
+|  | Big Peck: Forces beak into the ground creating a huge shockwave AoE, getting it stuck in the ground for a bit afterwards. |  |
+|  | Goop Shake: |  |
 |  |  |  |
 
 
 # Notes: 
+
+- As Dingus bird preforms peck moves the Goop gets thrown off him and makes puddles.
 
 - The Goop that Dingus Bird leaves on the ground is highly flammable and will burst into poisonous gas, and will probably chain react to set Dingus Bird on fire
 
