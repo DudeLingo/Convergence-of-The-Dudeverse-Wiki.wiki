@@ -7,7 +7,7 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
 | ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class | Knight's Valor 2 Piece: While at full health, you have 30% damage reduction |
-|  | Mystic Hide Set: This is the first conjurer-focused armor that can be found in the game. It's made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | 2 Piece Bonus: +3 summons |
+|  | Mystic Hide Set: Made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | 2 Piece Bonus: +3 summons |
 |  | Bard Set |  |  | 2 Piece Bonus: Buffs on Allies (other Players and Summons) last twice as long |
 |  | Tiki Set: |  |  | 3 Piece Bonus: +2% summon Speed (both movement and attack) and +3% summon damage for each summon you control |
 |  | Duneraider Set: |  |  |  |
