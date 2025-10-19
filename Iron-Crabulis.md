@@ -3,16 +3,22 @@
 | Health |  |
 | --- | --- |
 | Defense |  |
-| Poise |  |
-| Hitzones |  |
 | Elemental Resistance |  |
 | Debuffs |  |
 | Immunities |  |
 | Drops |  |
 
-| Clip | Moveset |
-| --- | --- |
-|  |  |
-|  |  |
+# Hitzones
+| Part | Melee | Ranged | Magic | Poise Threshold |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
 
-Notes:
+
+# Moveset
+
+| Clip | Attack | Damage |
+| --- | --- | --- |
+|  |  |  |
+
+
+# Notes: 
