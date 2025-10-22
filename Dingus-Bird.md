@@ -1,4 +1,4 @@
-*A dirty and greasy bird native to the swamps, it comes to visit the Royal Frontier for the Goblins and Dirt that its diet consists of. The grease it is covered in and spits is colloquially called "Goop", a highly flammable substance slows down unsuspecting prey and opponents. Needless to say it is deathly afraid of anything having to do with fire, what better answer to fear is there than anger?*
+*A dirty and greasy bird native to the swamps, it comes to visit the Royal Frontier for the Goblins and Dirt that its diet consists of. The grease it is covered in and spits is colloquially called "Goop", a highly flammable substance slows down unsuspecting prey and opponents. Needless to say it is deathly afraid of anything having to do with fire, what better answer is there to fear than anger?*
 
 | Health | 3500 |
 | --- | --- |
