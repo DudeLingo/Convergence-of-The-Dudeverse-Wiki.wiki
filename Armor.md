@@ -17,6 +17,7 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 ## Post-Dingus Bird Sets:
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
+|  | Magic Knight Armor:  | Magic/Melee |  | 3 Piece: Grants the player a magic shield aura that completely negates the damage and status effects a hit would deal. The shield will disappear for a set period of time that increases each time hit, resets timer on death.  |
 |  | Dragonscale Set: |  |  |  |
 |  | Dynastros Set: | Melee | Turtle Armor and Dynastros Materials | 3 Piece Bonus: A swarm of beetles surround you acting as a shield. There are 5 stacks (or beetles) to the shield and each Stack of the shield gives 6% melee damage and damage reduction. When mobs damage you, they deplete the whole shield and you gain Beetles from Dodging and Perfect Guarding attacks. | 
 |  | Serpentine Set: | Summon/Ranged | Crafting w/ Hydra, and Basilisk materials | 1: Attacks inflict Poison 3: Summon Damage has a chance to inflict poison, Arrows can inflict petrification |
