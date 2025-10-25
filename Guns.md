@@ -28,11 +28,8 @@ Shoot a spread of bullets in a cone formation with low magazine sizes and a belo
 
 | Model | Description | Source |
 | --- | --- | --- |
-|  | Sawed off Shotgun:  A Shotgun that has a very short barrel for MAXIMUM spread, good for crowd control and close range combat |  |
-|  | Boomstick:  Your classic shotgun, noting special about it, gets the job done |  |
+|  |  |  |
 |  | Assault Shotgun:  A shotgun that is particularly good in combat, due to its higher clip size, and bayonet attachment that deals extra damage at melee range |  |
-|  | Shield-On Shotgun: A sawn off shotgun that now primarily acts as a shield, only shoots when perfect blocking and the shotgun blast uses ammo and has to reload but it retains has ammo effects and gets perfect block bonuses! (Counts as both a gun and shield) |
-|  | Acid Shotgun: |  |
 | ![snap2024-12-09-20-24-06](https://github.com/user-attachments/assets/453f6bd3-b381-4551-bbb2-41f3b74c00c6) | Bing Chilling: Shoots slow moving ice projectiles that explode dealing aoe damage and leave puddles of ice cream on the floor that rapidly tick ice damage. Everything has a chance to freeze, so this gun has high buildup. |  |
 
 -
