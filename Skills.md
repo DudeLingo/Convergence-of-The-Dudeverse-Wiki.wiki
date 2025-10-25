@@ -4,6 +4,8 @@ Equipping skills on a weapon require certain NPCs to do so, and are able to be e
 
 Weapons can also have multiple weapon typings, meaning certain weapons can have both Sword and Lance skills equipped as an example.
 
+Certain Equipment can have skills of a certain type gain an additional level
+
 For Magic based skills: see [Spells](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Spells), and Melee + Magic Skills see [Enchantments](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Enchantments)
 
 # Melee Skills
