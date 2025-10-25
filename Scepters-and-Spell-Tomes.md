@@ -7,7 +7,7 @@ If a Scepter or Spelltome uses a spell that shares its element, it gets a 50% in
 | Model | Description | Source | Types that can be Cast |
 | --- | --- | --- | --- |
 | ![snap2024-12-06-16-45-55](https://github.com/user-attachments/assets/cfe9bf2c-d501-4645-ad03-4c25a62f4911) | Wizard's Stick: A dusty old staff adorned with a powerful crystal capable of channeling the elements. Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds. | Starting weapon for the Mage |  |
-|  | The Dingustaff:  |  |
+|  | The Dingustaff: Aquamancy inflicts torpor and Pyromancy inflicts poison. |  |
 | ![snap2024-12-06-16-45-02](https://github.com/user-attachments/assets/e051e854-9991-4aed-af47-31d0fd3cee4d) | The Big Book of Elements: Knowledge is power! When you cast an Academy Spell two homing projectiles will appear to your sides, they will float for a while if no enemies are nearby. | Starting Weapon of the Mage |  |
 | | Tome of Flames: Casting Pyromancies provide stacks of orbs that **increase spell damage, but also increases mana cost**. These orbs will last until after the first spell of a different type is cast, you will get 1 orb per level of wizardry you cast, and 2 orbs per level of a sorcery that is cast.  |  |  |
 | | Tome of Seas: Casting Aquamancies provide stacks of orbs that **increase the Area of Effect on spells you cast**. These orbs will last until after the first spell of a different type is cast, you will get 1 orb per level of wizardry you cast, and 2 orbs per level of a sorcery that is cast.  |  |  |
