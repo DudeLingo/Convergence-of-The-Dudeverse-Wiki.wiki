@@ -2,7 +2,7 @@ Armor is the #1 best way to not die in this game. Armor gives you elemental resi
 
 Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a multiplier that adds and rounds up to these snap points, with .05, .1, .2, .4, and .8 weakness per piece (multiply by 5 and you have your weaknesses). 
 
-## Pre-Boss Armor sets:
+## Pre-Major-Boss Armor sets:
 
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
