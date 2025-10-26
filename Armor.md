@@ -1,5 +1,7 @@
 Armor is the #1 best way to not die in this game. Armor gives you elemental resistances, defense for damage reduction, and poise to deflect oncoming attacks! It also gives you statistical increases for many different styles of class combinations and damage types. To top it all off, if you wear multiple pieces of the same armor set you get set bonuses that give unique effects, granting a great way to start building a playstyle.
 
+Additionally you can make accessories that have the same effects as set bonuses, requiring multiple pieces of armor and some other materials to create them.
+
 Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a multiplier that adds and rounds up to these snap points, with .05, .1, .2, .4, and .8 weakness per piece (multiply by 5 and you have your weaknesses). 
 
 ## Pre-Major-Boss Armor sets:
