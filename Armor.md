@@ -8,8 +8,7 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 | --- | --- | --- | --- | --- |
 | ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class | Knight's Valor 2 Piece: While at full health, you have 30% damage reduction |
 |  | Mystic Hide Set: Made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | 2 Piece Bonus: +2% summon Speed (both movement and attack) for each slot used |
-|  | Bard Set |  |  | 2 Piece Bonus: Buffs on Allies (other Players and Summons) last twice as long |
-|  | Duneraider Set: |  |  |  |
+|  | Mage Set:  | 2 Piece: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds. | 
 |  | Turtle Set: |  |  |  |
 
 
@@ -19,8 +18,10 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 |  | Magic Knight Armor:  | Magic/Melee |  | 3 Piece: Grants the player a magic shield aura that completely negates the damage and status effects a hit would deal. The shield will disappear for a set period of time that increases each time hit, resets timer on death.  |
 |  | Dragonscale Set: |  |  |  |
 |  | Dynastros Set: | Melee | Turtle Armor and Dynastros Materials | 3 Piece Bonus: A swarm of beetles surround you acting as a shield. There are 5 stacks (or beetles) to the shield and each Stack of the shield gives 6% melee damage and damage reduction. When mobs damage you, they deplete the whole shield and you gain Beetles from Dodging and Perfect Guarding attacks. | 
+|  | Forest Hydra Set:  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies for the first time, it splits into 2 smaller copies of itself with half the maximum health of the original summon` |
 |  | Tiki Set: |  |  | 3 Piece Bonus: +3% summon damage for each slot you use |
-|  | Serpentine Set: | Summon/Ranged | Crafting w/ Hydra, and Basilisk materials | 1: Attacks inflict Poison 3: Summon Damage has a chance to inflict poison, Arrows can inflict petrification |
+|  | Duneraider Set:  |  |
+|  |  |  |
 
 
 ## Post __ Sets:
