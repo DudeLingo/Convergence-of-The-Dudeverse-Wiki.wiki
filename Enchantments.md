@@ -1,8 +1,17 @@
-Enchantments are a type of [Skill](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Skills) that players using a combination of Mage and Melee [Classes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes) can use, they add special effects to weapons such as elemental damage, status effects, and even additional hits and projectiles! 
+Enchantments are a type of Wizardry [Spell](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Spells) that aren't used by Scepters, but rather by the weapons themselves, all that's required of you is to have a Mage Class Rune Equipped.
 
-[Weapon](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) enchantments (but not for shields) add to a weapon's innate element if there is one, does not replace it. Both light and heavy attacks have unique effects, probably leaving elemental effects on the ground for fusion to occur. The heavy attack effect happens when Perfect Blocking as well.
+[Weapon](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) enchantments (but not for shields) add to a weapon's innate element if there is one, does not replace it, for the case of Ranged weapons that let their elements be defined by ammo these are also not overwritten. 
+
+The table below explains the general effects of what gets applied when having your weapon enchanted by level:
+
+| Level 1 | Level 2 | Level 3 |
+| --- | --- | --- |
+| Adds another hit to melee attacks for a total of 2 hits per attack. It adds Elemental damage equal to half of the weapon's base damage before bonuses, weapons will also have the elemental effects if it innately had the element (fire burning, etc). Light Attacks, Shooting Guns, and Bow Shots have an effect, frequency of whatever effect will be different depending on gun type and increases in power/amount per level of bow charge. Duration is 100 seconds. |  |  |
+
 
 [Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments also have multiple components to them, an attack that takes place whenever the shield guards the hit of an attack, and when perfect guarding your shield will cast a spell after the hit attack takes place.
+
+
 
 | Weapon Type Requirement | Level 1 | Level 2 | Level 3 | Source |
 | --- | --- | --- | --- | --- |
