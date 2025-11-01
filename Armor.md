@@ -33,7 +33,7 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 ## Post Bonelord Tony Sets:
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
-|  | Magic Knight Armor:  | Magic/Melee |  | `2 Piece: Enchantment Skills gain an Additional Level` `3 Piece: Perfect Guards speed up Spell Charging by 33%, this effect stacks 3 times. On the third stack your next spell will be Flash casted.` |
+|  | Magic Knight Armor:  | Magic/Melee |  | `2 Piece: Enchantment Skills gain an Additional Level` `3 Piece: Perfect Guards speed up Spell Charging by 10%, this effect stacks 5 times.` |
 |  | Sinister Set: | Melee/Ranged | crafting w/ Dreadwarg materials | 3 Piece Bonus: +__% critical strike chance on weak parts2 Piece Bonus: |
 |  | Nightmare Set: Armor crafted from scales of the Nightmares, horrific denizens of The Void. Legends say that upon death, a Nightmare can fully regenerate from a single scale, continuing their never-ending assault and affliction on the creatures around them. | Melee | crafting w/ Nightmare materials Nightmare Scale, Eye of Calamity, etc. |  |
 
