@@ -5,7 +5,7 @@
 |  | Iron Pelt: The incredibly tough skin of the Nemean lion. Grants +12 defense, a 25% damage reduction, and a 50% chance to deflect nonmagic ranged attacks, such as arrows, back at mobs. Dropped by the Nemean lion miniboss in the caverns. |  |
 |  | Paladin’s Emblem:  When 1 or more people are around your overall damage is reduced by 25% and a very slight healing buff is active (this effect does not stack on other players) |  |
 |  | Fiery Aura: |  |
-|  | Caterkillah Cocoon:  On the use of a hotkey, wraps oneself in a giant cocoon making you invincible, but you can do nothing when inside of it. |  |
+|  | Emblem of Absolute Defense: Grants the player a magic shield aura that completely negates the damage and status effects a hit would deal. The shield will disappear for a set period of time that increases each time hit, resets timer on death. |  |
 |  | Porcupine Coat: A coat woven with the barbed spines of a monstrous porcupine. Gives you +4 defense and a thorns effect where mobs are dealt 30% of the damage they deal to you. |  |
 |  | Mythril Undermail: Grants +8 defense and 40% less damage taken from critical hits. |  |
 |  | Tropical Fruitbird: Grants +1 defense for each summon you have. |  |
