@@ -14,7 +14,6 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 |  | Mage Set:  |  |  | `2 Piece: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds.` | 
 |  | Turtle Set: |  |  |  |
 |  | Tiki Set: |  |  | `3 Piece Bonus: +3% summon damage for each slot you use` |
-|  | Emperor Scorpion Set: |  |  |  | 
 |  |  |  |  |  |
 |  |  |  |  |  |
 
@@ -22,9 +21,11 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 ## Post-Dingus Bird Sets:
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
+|  | Dingus Set: |  |  |  |
 |  | Dragonscale Set: |  |  | `Adrenaline, 3 Piece Bonus: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` |
-|  | Dynastros Set: | Melee | Turtle Armor and Dynastros Materials | `4 Piece Bonus: A swarm of beetles surround you acting as a shield. There are 5 stacks (or beetles) to the shield and each Stack of the shield gives 6% melee damage and damage reduction. When mobs damage you, they deplete the whole shield and you gain Beetles from Dodging and Attacking.` | 
-|  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies for the first time, it splits into 2 smaller copies of itself with half the maximum health of the original summon` |
+|  | Emperor Scorpion Set: |  |  |  | 
+|  | Dynastros Set: | Melee | Turtle Armor and Dynastros Materials |  |
+|  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health, You and your Summons gain +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates a pool that poisons equal to half the summon's health in damage` |
 |  | Duneraider Set:  |  |
 |  |  |  |
 
@@ -32,7 +33,7 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 ## Post Bonelord Tony Sets:
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
-|  | Magic Knight Armor:  | Magic/Melee |  | `2 Piece: Grants the player a magic shield aura that completely negates the damage and status effects a hit would deal. The shield will disappear for a set period of time that increases each time hit, resets timer on death.` `3 Piece: Enchantment Skills gain an Additional Level` |
+|  | Magic Knight Armor:  | Magic/Melee |  | `2 Piece: Enchantment Skills gain an Additional Level` `3 Piece: Perfect Guards speed up Spell Charging by 33%, this effect stacks 3 times. On the third stack your next spell will be Flash casted.` |
 |  | Sinister Set: | Melee/Ranged | crafting w/ Dreadwarg materials | 3 Piece Bonus: +__% critical strike chance on weak parts2 Piece Bonus: |
 |  | Nightmare Set: Armor crafted from scales of the Nightmares, horrific denizens of The Void. Legends say that upon death, a Nightmare can fully regenerate from a single scale, continuing their never-ending assault and affliction on the creatures around them. | Melee | crafting w/ Nightmare materials Nightmare Scale, Eye of Calamity, etc. |  |
 
