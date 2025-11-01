@@ -23,7 +23,7 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
 |  | Dragonscale Set: |  |  | `Adrenaline, 3 Piece Bonus: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` |
-|  | Dynastros Set: | Melee | Turtle Armor and Dynastros Materials | `3 Piece Bonus: A swarm of beetles surround you acting as a shield. There are 5 stacks (or beetles) to the shield and each Stack of the shield gives 6% melee damage and damage reduction. When mobs damage you, they deplete the whole shield and you gain Beetles from Dodging and Perfect Guarding attacks.` | 
+|  | Dynastros Set: | Melee | Turtle Armor and Dynastros Materials | `4 Piece Bonus: A swarm of beetles surround you acting as a shield. There are 5 stacks (or beetles) to the shield and each Stack of the shield gives 6% melee damage and damage reduction. When mobs damage you, they deplete the whole shield and you gain Beetles from Dodging and Attacking.` | 
 |  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies for the first time, it splits into 2 smaller copies of itself with half the maximum health of the original summon` |
 |  | Duneraider Set:  |  |
 |  |  |  |
