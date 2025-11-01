@@ -13,8 +13,7 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 |  | Mystic Hide Set: Made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | `2 Piece Bonus: +2% summon Speed (both movement and attack) for each slot used` |
 |  | Mage Set:  |  |  | `2 Piece: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds.` | 
 |  | Turtle Set: |  |  |  |
-|  | Tiki Set: |  |  | `3 Piece Bonus: +3% summon damage for each slot you use` |
-|  |  |  |  |  |
+|  | Necromancer Set: |  |  | `3 Piece: Whenever a Summon you control Dies a Bony Tony with the same stats but half the HP will fight for you` |
 |  |  |  |  |  |
 
 
@@ -29,11 +28,15 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 |  | Duneraider Set:  |  |
 |  |  |  |
 
+## Post-Iron Crabulis Sets:
+| Full Set | Description | Class Roles | Source | Set Bonuses |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
 
 ## Post Bonelord Tony Sets:
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
-|  | Magic Knight Armor:  | Magic/Melee |  | `2 Piece: Enchantment Skills gain an Additional Level` `3 Piece: Perfect Guards speed up Spell Charging by 10%, this effect stacks 5 times.` |
+|  | Magic Knight Armor:  | Magic/Melee |  | `2 Piece: Enchantment Skills gain an Additional Level` `3 Piece: Perfect Guards speed up Spell Charging by 10%, this effect stacks 3 times.` |
 |  | Sinister Set: | Melee/Ranged | crafting w/ Dreadwarg materials | 3 Piece Bonus: +__% critical strike chance on weak parts2 Piece Bonus: |
 |  | Nightmare Set: Armor crafted from scales of the Nightmares, horrific denizens of The Void. Legends say that upon death, a Nightmare can fully regenerate from a single scale, continuing their never-ending assault and affliction on the creatures around them. | Melee | crafting w/ Nightmare materials Nightmare Scale, Eye of Calamity, etc. |  |
 
