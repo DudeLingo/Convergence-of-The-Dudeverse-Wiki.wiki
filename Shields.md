@@ -11,7 +11,7 @@
 |  | Bloodletting Shield: Grants 10% lifesteal when on hand, but you are inflicted with Bleeding. Guard Pointing attacks have a chance to inflict hemmorage on enemies. |
 |  | Leaf Shield: A normal looking heater shield with leaf patterns strewn about it, but the shield itself has an aura on it that increases stamina regeneration. |
 |  | Tricerascutum: The skull of a large ceratopsian, decorated with prehistoric patterns. Shield Bashing deals more knockback than usual, with a chance of bleeding. |
-|  | Undead Discrimination: A magic shield that is imbued with holy powers, especially effective towards zombies and other undead creatures | Rare drop from Zombies |
+|  | Stros Bulwark: A legendary shield fashioned after the aegis-esque crest of a Dynastros, offering immunities to fire and lightning, along with good earth resistance. Has more damage than any shield in the tier of progression it's obtained. | No-Hit Drop from Dynastros |
 |  | Mirror Shield: A thick shield that is and functions the same as a giant mirror, reflecting projectiles for 50% of their damage upon blocking |
 |  | The Holy Cheese Shield:  |  |
 
