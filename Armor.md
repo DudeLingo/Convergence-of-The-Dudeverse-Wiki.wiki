@@ -21,11 +21,12 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
 |  | Dingus Set: |  |  |  |
-|  | Dragonscale Set: |  |  | `Adrenaline, 3 Piece Bonus: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` |
+|  | Dragonscale Set: |  |  | `Adrenaline, 2 Piece Bonus: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` |
 |  | Emperor Scorpion Set: |  |  |  | 
-|  | Dynastros Set: | Melee | Turtle Armor and Dynastros Materials |  |
+|  | Dynastros Set: | Melee | Turtle Armor and Dynastros Materials | `2 Piece Bonus: +15 Guard level` `3 Piece Bonus: Perfect Guards increase in power the stronger the incoming attack is.` |
 |  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health, You and your Summons gain +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates a pool that poisons equal to half the summon's health in damage` |
 |  | Duneraider Set:  |  |
+|  | Cactoid Commander Set: |  |
 |  |  |  |
 
 ## Post-Iron Crabulis Sets:
