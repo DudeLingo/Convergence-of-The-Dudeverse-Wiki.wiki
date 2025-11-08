@@ -20,6 +20,16 @@ The table below explains the general effects of what gets applied when having yo
 | Melee and Ranged Weapons | Celestial Weapon I:   |  |  |
 | Melee and Ranged Weapons | Void Weapon I:  |  |  |
 
+| Smoldering Weapon | Level 1 | Level 2 | Level 3 | Source |
+| --- | --- | --- | --- | --- |
+| Swords |  |  |  |  |
+| Lances |  |  |  |  |
+| Flails |  |  |  |  |
+| Warhammers |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
 ## Shield Enchantments
 [Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments also have multiple components to them, an attack that takes place whenever the shield guards the hit of an attack, and when perfect guarding your shield will cast a spell after the hit attack takes place.
 
