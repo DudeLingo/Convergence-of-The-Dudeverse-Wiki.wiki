@@ -22,7 +22,7 @@ The table below explains the general effects of what gets applied when having yo
 
 
 ## Shield Enchantments
-[Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments also have multiple components to them, an attack that takes place whenever the shield guards the hit of an attack, or while perfect guarding your shield will create a rune that shoots a spell.
+[Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments have multiple components to them, a generic and small reflection of elemental damage sent back at the enemy when blocking an attack, and a separate effect when perfect blocking a melee attack and a projectile attack.
 
 | Name | Level 1 | Level 2 | Level 3 | Source |
 | --- | --- | --- | --- | --- |
