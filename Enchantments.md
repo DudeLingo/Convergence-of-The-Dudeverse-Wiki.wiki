@@ -8,21 +8,21 @@ The table below explains the general effects of what gets applied when having yo
 
 | Level 1 | Level 2 | Level 3 |
 | --- | --- | --- |
-| Adds another hit to melee attacks for a total of 2 hits per attack, the second hit is 20% of the original hit's power. It adds Magic damage equal to 0.5x the weapon's base damage before bonuses, weapons will also gain an element and elemental effect and does not overwrite existing elements. Doing Light Attacks, Shooting Guns, and Bow Shots have their own effect that can be on use or on hit. Duration is 100 seconds. | Same effects as lvl 1, but the Magic damage increase is equal to 1.0x the weapon's base damage before bonuses, Heavy Attacks, Perfect Blocks, and using Skills will create a different more powerful projectile. Duration becomes 150 Seconds. | Same effects as lvl 2 but melee attacks gain another additional hit for a total of 3 hits per attack, Magic damage increase is equal to 1.5x the weapon's base damage before bonuses. Dodging an attack will now create its own effect. |
+| Adds another hit to melee attacks for a total of 2 hits per attack, the second hit is 20% of the original hit's power. It adds Magic damage equal to 0.5x the weapon's base damage before bonuses, weapons will also gain an element and elemental effect and does not overwrite existing elements. Doing Light Attacks, Skills, Shooting Guns, and Bow Shots have their own effect that can be on use or on hit. Duration is 100 seconds. | Same effects as lvl 1, but the Magic damage increase is equal to 1.0x the weapon's base damage before bonuses, Heavy Attacks, and Perfect Blocks will create a different more powerful projectile. Duration becomes 150 Seconds. | Same effects as lvl 2 but melee attacks gain another additional hit for a total of 3 hits per attack, Magic damage increase is equal to 1.5x the weapon's base damage before bonuses. Dodging an attack will now create its own effect. |
 
 | Name | Level 1 | Level 2 | Level 3 | Source |
 | --- | --- | --- | --- | --- |
-| Smoldering Weapon | Light attacks have a swathe of flame that extends from the weapon hitting after your attack finishes, sends out fireballs while shooting a gun or a fireball per charge level on a bow. |  |  |
-| Tidal Weapon | Light attacks release a trail of homing bubbles that deal 15 motion value and make puddles when they pop. | Heavy attacks and perfect blocks send out a whirlpool that sucks mobs into a vacuum that deals rapid water damage. |  |
-| Glacial Weapon | Light attacks send out a cone of 3 ice shards. |  |  |
-| Tectonic Weapon |  |  |  |
-| Thundercrack Weapon | Light attacks have crackling electricity extending from the blade that chains between enemies on weapon hits. |  |  |
+| Smoldering Weapon | Light Attacks and Skills have a swathe of flame that extends from the weapon hitting after your attack finishes, Bullets and Arrows create a small AoE explosion when hitting an enemy. | Heavy Attacks and Perfect Guards get an AoE explosion., Warhammers have a lava plume coming out of the ground at the end of their heavy attacks. |  |
+| Tidal Weapon | Light Attacks and Skills release a trail of homing bubbles that deal 15 motion value and make puddles when they pop, Bullets and Arrows __. | Heavy attacks and Perfect Guards while surrounded by water sends out a whirlpool that sucks mobs into a vacuum that deals rapid water damage.  |  |
+| Glacial Weapon |  |  |  |
+| Tectonic Weapon |  | Heavy Attacks and Perfect Guards  |  |
+| Thundercrack Weapon | Light Attacks and Skills have crackling electricity extending from melee weapons that chains between enemies on weapon hits, Bullets and Arrows will inflict magnetism on foes and will home towards the nearest magnetized foe. |  |  |
 | Celestial Weapon |  |  |  |
 | Void Weapon |  |  |  |
 
 
 ## Shield Enchantments
-[Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments have multiple components to them, a generic and small reflection of elemental damage sent back at the enemy when blocking an attack, and a separate effect when perfect blocking a melee attack and a projectile attack.
+[Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments have multiple components to them, a generic and small reflection of elemental damage sent back at the enemy when blocking an attack, and a separate effect when perfect blocking.
 
 | Name | Level 1 | Level 2 | Level 3 | Source |
 | --- | --- | --- | --- | --- |
