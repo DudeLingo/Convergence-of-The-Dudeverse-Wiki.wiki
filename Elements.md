@@ -4,6 +4,8 @@ Elemental Attack is occasionally inherit to [Weapons](https://github.com/DudeLin
 
 Every mob or player has its own elemental strengths and weaknesses, when something is weak to an element the elemental damage is multiplied by 2, and when they're strong against the element the damage is reduced to x0.5. A weapon's damage is entirely composed of an element(s) so damage multipliers from elemental interactions will affect the whole weapon (being hitzones and elemental resist).
 
+**Instead of weapons having a separate elemental damage number on them it's more like a tag where all of the damage is contributed as elemental, all of the damage is multiplied at the end depending on the enemy's elemental weakness modifier.**
+
 Elements can be combined on the field to have special effects: see [Elemental Clashes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elemental-Clashes)
 
 In the case of [Scepters and Spelltomes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Scepters-and-Spell-Tomes) the elemental spells cast by these weapons will receive a 50% damage boost if they share element with that spell.
