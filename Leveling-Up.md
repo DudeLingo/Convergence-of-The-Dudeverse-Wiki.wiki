@@ -27,7 +27,7 @@ The base stats are as follows:
 | UI Sprite | Description | Additional details |
 | --- | --- | --- |
 |  | Stamina: Gives a higher amount of stamina than leveling any other stat. | Starting max stamina: 100 |
-|  | Weight Capacity: Be able to carry heavier equipment without being hindered, depending on weight % you have more roll invincibility | Starting Weight Capacity: 50 units |
+|  | Weight Capacity: Be able to carry heavier equipment without being hindered, depending on weight % you have more roll invincibility. 0-50% you have the best roll, 50-99% your roll is less good but still usable. Exceeding 100% makes you fat roll. | Starting Weight Capacity: 50 units |
 |  | Mastery: Increases the amount of MP more than any stat | Starting MP: 100 |
 |  | Strength: Increases damage of big strong weapons (along with aiding Ice, and Earth damage) | Standard damage stat for Melee Classes (Fighter, Warrior) |
 |  | Dexterity: Increases damage for quicker, less damaging weapons (along with aiding Water, and Electric damage) | Standard damage stat for Ranged Classes (Ranger, Gunslinger) |
