@@ -1,14 +1,10 @@
 *Dungeons are a product of The Convergence, as shards of separate realms*
 
-A very important part of this game, Dungeons are randomly generated throughout the world and can be found anywhere on the ground, that would be called the “Dungeon Entrance”. They have different themes to them based on which biome they’re located in.
+A very important part of this game, Dungeon Entrances are randomly generated throughout the world and can be found anywhere on the ground. They have different themes to them based on which biome they’re located in. Entering a dungeon would put you into a separate level instance than the open world consisting of multiple randomly generated floors, your inventory is stored in an inaccessible pouch for the duration of a dungeon crawl, but afterwards at any time you can right click and gain all of your items back.
 
-Basically these dungeons consist of multiple randomly generated floors that have different rooms in them, sometimes you may even find secret rooms that hold high quality loot! There’s a lot of loot that is exclusive to dungeons, therefore making them highly recommended to do.
+Each dungeon has a random amount of rooms, rare secret rooms, exclusive mobs, and a boss for each floor. Defeating the bosses on each floor is the only way to further progress in the dungeon, thus making the dungeons harder as you go on in your journey.
 
-Each dungeon has a random amount of rooms, rare secret rooms, exclusive mobs and sometimes music, and a boss for each floor. Defeating the bosses on each floor is the only way to further progress in the dungeon, thus making the dungeons harder as you go on in your journey.
-
-Special dungeons can be encountered in certain spots too which will feature unique mobs seen nowhere else, and also unique gimmicks. (you’ll find them on the pages of biomes).
-
-Additionally if you die in a dungeon, you lose all of the items you gained from it and get kicked out into the overworld.
+You can die up to 3 times in a dungeon and when you do you lose all items that aren't in your generated pouch and are kicked into the open world.
 
 Types of rooms:
 
@@ -34,7 +30,7 @@ Floor Bosses:
 | --- | --- | --- |
 |  |  |  |
 
-Invaders: But that’s not all! Nono, among everything else there are special monsters that invade dungeons, these beasts are significantly powerful and can appear anywhere in your dungeon if you’re unlucky enough, or if you’re REALLY unlucky then multiple can spawn at once! With the more mobs you defeat in a dungeon the higher chance it is to attract one of them, because who doesn’t need to eat right?  You can also summon a random one by setting down some *Gross Meat*. They’re most likely stronger than the boss of your current floor so proceed with caution.  They’re also hyper aggressive and will attack any unsuspecting player or enemy, and can follow the player anywhere but boss rooms.  (A special screen effect, sound effect, with a portal to spawn the Invader, and music too)
+Invaders: But that’s not all! Nono, among everything else there are special monsters that rarely invade dungeons, or even in the open world after unlocking Dungeons. With the more mobs you defeat in a dungeon the higher chance it is to attract one of them, because who doesn’t need to eat right? You can also summon a random one by setting down some *Gross Meat*. They’re also hyper aggressive and will attack any unsuspecting player or enemy, and can follow the player anywhere but boss rooms.
 
 | Model | Description | Drops |
 | --- | --- | --- |
