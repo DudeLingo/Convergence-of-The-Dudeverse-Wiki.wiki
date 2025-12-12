@@ -1,11 +1,13 @@
-After *a certain point of progression* the Blacksmith will off the ability to reforge your Accessories, and *maybe weapons/armor* with additional stats, modifiers, *maybe* elements on them. There are rarity Tiers and levels to their effects, however you can narrow your reforge down to what kind of boost you're going for (There will also probably be a limit to how many reforges of a single kind you can have equipped).
+After *a certain point of progression* the Blacksmith will off the ability to modify your Accessories, and *maybe weapons/armor* with additional stats, modifiers, elements on them. 
 
+For Accessories specifically are tiers to their effects that increase their rarity. The price increases as the tiers go up but as you keep rerolling your accessories can't go down a tier.
+
+## Accessories:
 
 Defensive
 | Tier | Effect |
 | --- | --- |
-|  | Defense |
-|  | Damage Reduction % |
+|  | Defense + Damage Reduction % |
 |  | Elemental Resistance |
 |  | Invincibility Frames |
 |  | Guard Level |
@@ -18,6 +20,5 @@ Support
 |  | Stamina Regen |
 |  | Mana Regen |
 |  | Lifesteal |
-|  | Vampirism |
 |  | Mana Drain |
-|  | 
+|  | Maximum Mana |
