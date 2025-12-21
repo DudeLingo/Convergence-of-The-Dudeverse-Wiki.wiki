@@ -9,7 +9,7 @@ Players can take 4x, 2x, 1x, .5x or .25x elemental damage. Armor sets have a mul
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
 | ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class | `Knight's Valor 2 Piece: While at full health, you have 30% damage reduction` |
-|  | Ranger Set:  |  |  |  |
+|  | Ranger Set:  |  | Starter set for the Ranger Class | 2 Piece: The first ranged attack on a target with full hp is a guaranteed critical hit. |
 |  | Mystic Hide Set: Made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | `2 Piece Bonus: +2% summon Speed (both movement and attack) for each slot used` |
 |  | Mage Set:  |  |  | `2 Piece: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds.` | 
 |  | Juggernaut Set |  | `3 Piece Bonus: Elemental Damage you're weak to is reduced by 25%.` |  |
