@@ -24,7 +24,7 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 |  | Dragonscale Set: |  |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` |
 |  | Emperor Scorpion Set: |  |  |  | 
 |  | Dynastros Set: | Melee | Dynastros Materials | `2 Piece Bonus: +6 Perfect Guard frames` `3 Piece Bonus: Shield Resistances are increased during the frames of Perfect Guarding, your damage is increased in stacks of 15% after landing perfect guards for your next counterattack (Effects that happen when Perfect Guarding also get boosted).` |
-|  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health, You and your Summons gain +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates a pool that poisons equal to half the summon's health in damage` |
+|  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates a pool that poisons equal to half the summon's health in damage` |
 |  | Duneraider Set:  |  |
 |  | Cactoid Commander Set: |  |
 |  |  |  |
