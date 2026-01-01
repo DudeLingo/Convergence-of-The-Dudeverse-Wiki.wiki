@@ -30,8 +30,7 @@ Ores/Bars:
 |  |  |  | Oceanic: |
 |  |  |  | Onyx: |
 |  |  |  | Obsidian: |
-|  |  |  | Brimstone: |
-|  |  |  | Heavenstone: |
+|  |  |  | Flarestone: |
 |  |  |  | Abyssium: |
 |  |  |  | Thorium: |
 |  |  |  | Frostone: |
