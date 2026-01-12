@@ -27,7 +27,7 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 |  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates a pool that poisons equal to half the summon's health in damage` |
 |  | Duneraider Set:  |  |
 |  | Cactoid Commander Set: |  |
-|  |  |  |
+| | Paladin Set: Layers of holy shroud and metal plates give a sound feeling of divine protection and plot armor. | Tank Armor | Crafting Knight Armor, with Souls of Vanquished Evil |  |
 
 ## Post-Iron Crabulis Sets:
 | Full Set | Description | Class Roles | Source | Set Bonuses |
