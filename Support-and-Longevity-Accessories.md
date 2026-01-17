@@ -9,8 +9,7 @@
 |  |   Manawell Lily: Increases maximum mana by 30. |  |
 |  |   Chaergrun Feather: Grants +3 maximum health for each summon you have, as well as +2 evasion. |  |
 |  |   Leech Maw: If you would heal as a result of dealing non-condition (debuff-caused) damage to a foe, you heal double that amount. |  |
-|  |   Blood Sigil: Health Regeneration and Lifesteal keep their effects beyond recoverable hp thresholds |  |
-|  |   Healthy  Scarf: 100% of taken damage is recoverable hp |  |
+|  | Blood Sigil: You cannot Regenerate Health. You gain Lifesteal % equal to a quarter of your health regeneration. |  |
 |  |   Enchanted Lamprey: Each of your summons heal +17% of the damage they deal and can't be afflicted by bleeding as long as they have 50% or more of their maximum health. |  |
 |  |   Bone Polyp: Whenever a summon you control dies, you gain +30% damage for 16 seconds. This can stack up to 4 times, for a total +120% damage during the duration. |  |
 |  |   Honeycomb: You heal for 10% of damage dealt by your summons. |  |
