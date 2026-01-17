@@ -100,6 +100,8 @@ Summoning: Commanding an army of subservient creatures to put a good wallop on y
 
 [The Rupture](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/The-Rupture)
 
+The Ravage
+
 [Crashed Ship](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Crashed-Ship)
 
 ## Bestiary
