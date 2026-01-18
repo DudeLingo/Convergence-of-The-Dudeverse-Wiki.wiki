@@ -1,6 +1,6 @@
 *edit the page, make an alloys page*
 
-You wouldn’t expect all of the equipment to be dropped by mobs, bosses, and dungeons would you? Well if you did prepare to be disappointed because that isn’t the case. Underground and around the world you will have to find ores to be able to make your equipment and other items, you get to start off with some more basic ore, but as the game progresses the ore gets more and more powerful and hard to get. “How do I get ores” you might ask, well it’s pretty simple to be honest, with a [Pickaxe](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Pickaxes) you can mine ore that appear in walls or mounds underground.
+You wouldn’t expect all of the equipment to be dropped by mobs, bosses, and dungeons would you? Well if you did prepare to be disappointed because that isn’t the case. Underground and around the world you will have to find ores to be able to make your equipment and other items, you get to start off with some more basic ore, but as the game progresses the ore gets more and more powerful and hard to get. “How do I get ores” you might ask, with a [Pickaxe](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Pickaxes) of course!
 
 You would need to melt ores down to make bars to make equipment at the Blacksmith.
 
