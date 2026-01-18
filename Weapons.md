@@ -16,8 +16,7 @@ Shields are the ultimate defensive tool for any aspiring melee player! Press and
 | --- | --- |
 
 ## [Lances](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Lances)
-Lances are a very long melee weapon used for defensive and Perfect Guard oriented gameplay. The distance you can attack from is great, but if you miss a poke you will stumble and be left very open for retaliation, otherwise Lances have high dps and quick jabs that perfectly compliment Perfect Guarding for massive counter damage.
-
+Lances are very long and highly damaging melee weapons, but if you miss an attack you will stumble and be left very open for retaliation, otherwise they have quick jabs that perfectly compliment Perfect Guarding for massive counter damage.
 | Model | Name |
 | --- | --- |
 
