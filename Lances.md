@@ -7,7 +7,7 @@ Lances are very long and highly damaging melee [Weapons](https://github.com/Dude
 | | Dragonlance: |
 | | Bananalance: |
 | | Drill Lance:  |
-|  | Black scorpion stinger:  The pitch black stinger of an Emperor Scorpion, the tip oozes with toxins... | Tail cut from Emperor Scorpion |
+|  | Emperor Scorpion Lance: The pitch black stinger of an Emperor Scorpion, the tip oozes with toxins... builds up poison on hit and critical hits massively build up poison. | Emperor Scorpion Carapace, Scorpion Stingers, Lance of Justice |
 | | Tyrannosaurus Spear: |
 | | Mammoth Halberd: |
 | | Tove Spear: A long spear with a twisting point, something like a corkscrew. Each third consecutive attack with the spear will send out a colourful bubble that will pop on contact, dealing damage to any nearby mobs. The weapon also has a chance to inflict __ |
