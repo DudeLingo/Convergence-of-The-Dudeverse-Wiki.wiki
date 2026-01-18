@@ -14,6 +14,7 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 |  | Mage Set:  |  |  | `Volatility 2: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds.` | 
 |  | Juggernaut Set |  | `Filter 3: Elemental Damage you're weak to is reduced by 25%.` |  |
 |  | Necromancer Set: |  |  | `3 Piece: Whenever a Summon you control Dies a Bony Tony with the same stats but half the HP will fight for you` |
+|  | Emperor Scorpion Set: |  |  | `2 Piece Bonus: Hitting enemies with the tip of a melee attack will result in a critical hit.` | 
 |  |  |  |  |  |
 
 
@@ -22,7 +23,6 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 | --- | --- | --- | --- | --- |
 |  | Dingus Set: |  |  |  |
 |  | Dragonscale Set: |  |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` |
-|  | Emperor Scorpion Set: |  |  |  | 
 |  | Dynastros Set: | Melee | Dynastros Materials | `2 Piece Bonus: +6 Perfect Guard frames` `3 Piece Bonus: Shield Resistances are increased during the frames of Perfect Guarding, your damage is increased in stacks of 15% after landing perfect guards for your next counterattack (Effects that happen when Perfect Guarding also get boosted).` |
 |  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates a pool that poisons equal to half the summon's health in damage` |
 |  | Duneraider Set:  |  |
