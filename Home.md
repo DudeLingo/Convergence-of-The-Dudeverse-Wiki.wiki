@@ -114,6 +114,8 @@ The Ravage
 
 [Dingus Bird](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dingus-Bird)
 
+GigaBat
+
 [Iron Crabulis](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Iron-Crabulis)
 
 [Bonelord Tony](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Bonelord-Tony)
