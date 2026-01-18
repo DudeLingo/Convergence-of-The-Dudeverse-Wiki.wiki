@@ -4,8 +4,6 @@ You wouldn’t expect all of the equipment to be dropped by mobs, bosses, and du
 
 You would need to melt ores down to make bars to make equipment at the Blacksmith.
 
-Certain combinations of Ores and [Souls](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Souls) can yield powerful Alloys you can make equipment out of
-
 **Note:  These ores are slightly sorted to game progression, changes are to be made**
 
 Ores/Bars:
@@ -19,33 +17,26 @@ Ores/Bars:
 |  |  |  | Tungsten: |
 |  |  |  | Gold: |
 |  |  |  | Platinum: |
-|  |  | Anywhere in the Cavern Layer | Electrum:  A naturally occurring alloy of gold and silver, pretty rarely found but easy to make!  It’s even imbued with Thunder powers! |
 |  |  |  | Fossil Stone: |
 |  |  |  | Emerald: |
 |  |  |  | Amethyst: |
 |  |  |  | Ruby: |
 |  |  |  | Sapphire: |
 |  |  |  | Diamond: |
-|  |  |  | Arginite: |
 |  |  |  | Oceanic: |
 |  |  |  | Onyx: |
 |  |  |  | Obsidian: |
 |  |  |  | Flarestone: |
 |  |  |  | Abyssium: |
-|  |  |  | Thorium: |
 |  |  |  | Frostone: |
-|  |  | Appears in meteorites in the Twilight Forest, or underground | Prismatium:  Ore from the Twilight Forest, reacts interestingly to the light.  Comes only in meteors suggesting that it originated in asteroid clusters. Magnifies sunlight into dangerous rainbow beams, handle carefully! |
-|  |  |  | Adamant: |
 |  |  |  | Drakonite: Also known as Wyrmstone |
 |  |  |  | Cosmium: |
 |  |  |  | Void Bar: |
 - 
 
-**Alloys:**
+**Alloys: Once you give the Blacksmith a Fire Dragon Igniter from the quest __, certain combinations of Ores and [Souls](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Souls) can yield powerful Alloys you can make equipment out of**
 
 | Ore/Bar Sprite | Compounds | Description |
 | --- | --- | --- |
-|  | Gold, Silver | Electrum:  A naturally occurring alloy of gold and silver, pretty rarely found but easy to make! Sometimes it’s even imbued with Thunder powers! |
 |  | Tungsten, Iron | Knight's Alloy: |
-|  | Knight's Alloy, Heavenstone | Palidite: |
-|  | Adamant, Electrum | Adamantite: |
+|  | Knight's Alloy, Soul of Dispensed Justice | Palidite: |
