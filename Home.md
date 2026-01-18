@@ -6,9 +6,9 @@ A multiverse-wide event only known in name as *The Convergence* is making realit
 
 ---
 
-**Explore** a large, vibrant, randomly generated map with different biomes scattered about with their own special gimmicks, bumpin’ themed soundtracks, unique wildlife, items, materials, etc. Vertical layers that go into sprawling cave systems all the way down to the very depths of The Heck Realm.
+**Explore** a large, vibrant, randomly generated map with different biomes scattered about with their own special gimmicks, bumpin’ themed soundtracks, unique wildlife, items, materials, etc. Vertical layers that go into sprawling cave systems all the way down to the very depths of The Everdark.
 
-**Fight** Slimes, Dragons, Dinosaurs, Cactus People, Giant Crabs, Armies of Monkeys, and many more! Slay beasties that will reasonably test your skills to the very limit with your crafted weapons, armor, and ingenuity. Use abilities like an invincible dodge roll to precisely not get hit, Parrying to perfectly block and counterattack foes, and Skills that accentuate on a weapon's abilities giving more options in combat.
+**Fight** Slimes, Dragons, Dinosaurs, Cactus People, Giant Crabs, and many more! Slay beasties that will reasonably test your skills to the very limit with your crafted weapons, armor, and ingenuity. Use abilities like an invincible dodge roll to precisely not get hit, Perfect Guards to negate damage and counterattack foes, and Skills that accentuate on a weapon's abilities giving more options in combat.
 
 **[Classes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Classes)** that consist of 4 different playstyles that influence the stats you level up, and what weapons are usable. You can mix and match two playstyles, or go all in on:
 
