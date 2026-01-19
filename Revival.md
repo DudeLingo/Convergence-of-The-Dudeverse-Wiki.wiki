@@ -1,0 +1,3 @@
+Dying isn't great in Dudelandia, so thankfully you and other players can revive each other to keep from dying during a boss fight or the dangers of exploration. Alternatively a more solo friendly way to engage with revival is through certain effects that prevent death, automatically reviving you and probably granting other effects upon Revival.
+
+However there is a downside to Revival the traditional way, as you keep defying death you get less health upon revival and the length of time to be revived gets longer until it's almost infeasible to be revived in a hardcore combat scenario (which will be a lot). Upon dying during bossfights and you can't be revived, you'll stay there until the boss or everyone has been defeated.
