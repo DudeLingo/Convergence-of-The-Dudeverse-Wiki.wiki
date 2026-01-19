@@ -16,6 +16,8 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 |  | Mage Set:  |  |  | `Volatility 2: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds.` | 
 |  | Necromancer Set: |  |  | `3 Piece: Whenever a Summon you control Dies a Bony Tony with the same stats but half the HP will fight for you` |
 |  | Emperor Scorpion Set: |  |  | `2 Piece Bonus: Hitting enemies with the tip of a melee attack will result in a critical hit.` | 
+|  | Basilisk Set: |  |  |  |
+|  |  |  |  |  |
 |  |  |  |  |  |
 
 
@@ -25,12 +27,12 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 |  | Dingus Set: |  |  |  |
 |  | Dragonscale Set: |  |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` |
 |  | Dynastros Set: | Melee | Dynastros Materials | `2 Piece Bonus: +6 Perfect Guard frames` `3 Piece Bonus: Shield Resistances are increased during the frames of Perfect Guarding, your damage is increased in stacks of 15% after landing perfect guards for your next counterattack (Effects that happen when Perfect Guarding also get boosted).` |
-|  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates a pool that poisons equal to half the summon's health in damage` |
+|  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates an explosion that poisons and deals damage equal to half the summon's health` |
 |  | Duneraider Set:  |  |
 |  | Cactoid Commander Set: |  |
 | | Paladin Set: Layers of holy shroud and metal plates give a sound feeling of divine protection and plot armor. | Tank Armor | Crafting: Palidite, Shrouds | `2 Piece Bonus: Buff Durations on you and your Allies are doubled` `3 Piece Bonus: Grants a Divine Protection Aura that negates damage and status buildup for a single hit, upon each breaking of the Aura there is a cooldown timer that increases in length. Damaging enemies lowers the cooldown by 1 sec (1 second per attack hitting, not per enemy hit).` |
 |  | Polar Knight Set: |  |  |  |
-|  |  |  |  | `Attacks inflict malice, directing the aggro of enemies and bosses to you, gain __ damage for each enemy targeting you, and __ damage for each boss targeting you.` `Your stamina regeneration is increased with each enemy targeting you' |
+|  |  |  |  | `Attacks inflict malice, directing the aggro of enemies and bosses to you, gain __ damage for each enemy targeting you, and __ damage for each boss targeting you.` `Your stamina regeneration is increased with each enemy targeting you` |
 
 ## Post-Iron Crabulis Sets:
 | Full Set | Description | Class Roles | Source | Set Bonuses |
@@ -50,6 +52,7 @@ Miscellaneous Armor: Individual pieces that aren't part of an armor set, sometim
 
 | Model on Character | Description | Source |
 | --- | --- | --- |
+|  | Pumpkin Mask:  | Pumpkinhead Skeleton |
 |  | T-Rex Toenail Hat: |  |
 |  | Coelacanth Head:  |  |
 |  | Lupine Hood:  Increases weapon charge rate by 15% | Dropped by wolves? |
