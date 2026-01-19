@@ -2,6 +2,8 @@ Armor is the #1 best way to not die in this game. Armor gives you elemental resi
 
 Additionally you can make accessories that have the same effects as set bonuses, requiring multiple pieces of armor and some other materials to create them.
 
+Set Bonuses that require activation will be a part of your item hotbar to be used
+
 The Elemental Resistance of armors are in increments of 10% or -10%, different from the elemental resistance of enemies and the like.
 
 ## Pre-Major-Boss Armor sets:
@@ -12,7 +14,6 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 |  | Ranger Set:  |  | Starter set for the Ranger Class | `Keen Eye 2: The first ranged attack on a target with full hp is 75% stronger.` |
 |  | Mystic Hide Set: Made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | `Pack Hunting 2: +2% summon Speed (both movement and attack) for each slot used` |
 |  | Mage Set:  |  |  | `Volatility 2: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds.` | 
-|  | Juggernaut Set |  | `Filter 3: Elemental Damage you're weak to is reduced by 25%.` |  |
 |  | Necromancer Set: |  |  | `3 Piece: Whenever a Summon you control Dies a Bony Tony with the same stats but half the HP will fight for you` |
 |  | Emperor Scorpion Set: |  |  | `2 Piece Bonus: Hitting enemies with the tip of a melee attack will result in a critical hit.` | 
 |  |  |  |  |  |
@@ -28,6 +29,8 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 |  | Duneraider Set:  |  |
 |  | Cactoid Commander Set: |  |
 | | Paladin Set: Layers of holy shroud and metal plates give a sound feeling of divine protection and plot armor. | Tank Armor | Crafting: Palidite, Shrouds | `2 Piece Bonus: Buff Durations on you and your Allies are doubled` `3 Piece Bonus: Grants a Divine Protection Aura that negates damage and status buildup for a single hit, upon each breaking of the Aura there is a cooldown timer that increases in length. Damaging enemies lowers the cooldown by 1 sec (1 second per attack hitting, not per enemy hit).` |
+|  | Polar Knight Set: |  |  |  |
+|  |  |  |  | `Attacks inflict malice, directing the aggro of enemies and bosses to you, gain __ damage for each enemy targeting you, and __ damage for each boss targeting you.` `Your stamina regeneration is increased with each enemy targeting you' |
 
 ## Post-Iron Crabulis Sets:
 | Full Set | Description | Class Roles | Source | Set Bonuses |
