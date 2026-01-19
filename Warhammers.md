@@ -1,4 +1,4 @@
-The epitome of "BIG BONK GO BOOM!". [Warhammers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons#warhammers) take advantage of their powerful overhead swings for high knockback, single hit damage, and the inherit ability to stun enemies when hit on their head primarily (can be other parts too idk).
+The epitome of "BIG BONK GO BOOM!". [Warhammers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons#warhammers) take advantage of their powerful overhead swings for high knockback, single hit damage, and the inherit ability to stun enemies when hit on their head primarily (can be other parts too idk). Warhammers also have the ability to move while charging heavy attacks.
 
 | Sprite | Description | Source |
 | --- | --- | --- |
