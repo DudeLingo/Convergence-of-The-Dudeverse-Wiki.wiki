@@ -3,6 +3,7 @@ Add the formulas as pages and link them here with the Attack, Defense/Damage Red
 Player Character Gameplay Attributes
 | Stat | Description |
 | --- | --- |
+| Base Stats | Max Stamina, Max Mana, Weight Capacity, Strength, Skill, Magic, Spirit (8 stats) |
 | Health |  |
 | MaxHealth |  |
 | Stamina |  |
