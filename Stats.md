@@ -37,6 +37,7 @@ NPC/Summon Gameplay Attributes
 | Health |
 | Max Health |
 | Health Regeneration |  |
+| Team |  |
 
 Weapon Gameplay Attributes
 | Stat | Description |
