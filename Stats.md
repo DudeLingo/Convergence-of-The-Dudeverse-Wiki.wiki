@@ -1,12 +1,14 @@
 Add the formulas as pages and link them here with the Attack, Defense/Damage Reduction
 
-Character Gameplay Attributes
+Player Character Gameplay Attributes
 | Stat | Description |
 | --- | --- |
 | Health |  |
 | MaxHealth |  |
 | Stamina |  |
 | MaxStamina |  |
+| Stamina Cost | Increased/Reduced fixed stamina costs of actions |
+| Mana Cost | Increased/Reduced mana costs |
 | Mana |  |
 | MaxMana |  |
 | SummonSlots | Determines how many summons can be had out at a time |
@@ -16,6 +18,7 @@ Character Gameplay Attributes
 | HealthRegeneration | The % of max health you regenerate in a second |
 | StaminaRegeneration | However many points of stamina is recovered after use per second |
 | ManaRegeneration | However many points of mana is regenerated after use per second |
+| Weight Capacity |  |
 | Aggro | Visibility and priority to being attacked by an enemy or boss (1 point is easier to see than 0 or -1 etc.) |
 | Poise | Reduces the amount of knockback and hitstun you take when getting hit (more poise is on heavy armor) |
 | PressureRessistance |  |
@@ -23,7 +26,11 @@ Character Gameplay Attributes
 | Max Elemental Resistance |  |
 | Weapon Charge | How many seconds less it takes to charge a bow, and special attacks |
 | Casting Speed | How many seconds less it takes to cast a spell |
+| Cooldown Reduction |  |
 | Perfect Guard Frames |  |
+| Ammo Conumption | % chance to not consume ammo |
+| Potency | Multiplicatively increases the effects of debuffs inflicted on enemies (ex: PoE Magnitude) |
+| Debuff Stacks | Allowed number of stacks of debuffs can be applied to an enemy |
 |  |  |
 
 NPC/Summon Gameplay Attributes
@@ -38,6 +45,8 @@ NPC/Summon Gameplay Attributes
 | Max Health |
 | Health Regeneration |  |
 | Team |  |
+| Buff Cap |  |
+|  |  |
 
 Weapon Gameplay Attributes
 | Stat | Description |
@@ -52,4 +61,7 @@ Weapon Gameplay Attributes
 | GuardElementalResistance | The percentage of damage absorbed by each element (each element has its own resistance percentage on the shields stats), the rest of the percentage will be chip damage |
 | MaxGuardElementalResistance |  |
 | Vampirism | Heals you by a percentage of the damage dealt upon weapon hit. |
+| Velocity | Speed at which projectiles fly out of the weapon |
+| Pierce | # of enemies a projectile will go through before dissipating |
+| Max Ammo Capacity |  |
 |  |  |
