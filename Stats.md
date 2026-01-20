@@ -22,7 +22,7 @@ Player Character Gameplay Attributes
 | Aggro | Visibility and priority to being attacked by an enemy or boss (1 point is easier to see than 0 or -1 etc.) |
 | Poise | Reduces the amount of knockback and hitstun you take when getting hit (more poise is on heavy armor) |
 | PressureRessistance |  |
-| Elemental Resistance (1 for each element so like 7 of them) |  |
+| Elemental Resistance (1 for each element so like 7 of them) | This might be an infinite gameplay effect, reducing or increasing the amount of damage you take if it has the right gameplay tags or something |
 | Max Elemental Resistance |  |
 | Weapon Charge | How many seconds less it takes to charge a bow, and special attacks |
 | Casting Speed | How many seconds less it takes to cast a spell |
