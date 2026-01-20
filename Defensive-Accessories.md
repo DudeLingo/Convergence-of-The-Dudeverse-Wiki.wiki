@@ -13,8 +13,6 @@
 |  | Ring of Poison Frogs: A marbled yellow and black ring that glistens as though it were wet. Whenever you are hit by a melee attack, there is a chance that the attacker will be poisoned. |  |
 |  | Ring of the Birds: Whenever you are hit by an attack, there is a chance that a blue jay will dive bomb that enemy from the sky. They have a chance to inflict bleeding. |  |
 |  | Baby Dragon: Whenever you are hit by a magic or ranged attack, the baby dragon has a chance to spit a small fireball at that enemy that deals damage and can burn. Also grants -28% mana consumption. |  |
-|  | Satyr Legs: Increases movement speed by 30%, reduces knockback of incoming attacks by 40%, and makes you immune to prone. |  |
-|  | Defender's Crest: Lethal hits leave you with exactly 1 hp. |  |
 |  | Panacea: Gives Immunity to *a lot of status effects* |  |
 |  | Snail Shell: Grants +18 defense, -30% movement speed, and +38% poise. You leave behind a short trail of slime when you walk. Enemies that walk in this slime are temporarily slowed by 50% and get -10% defense, rounded down. |  |
 |  | Snake Eyes: Reduces the critical hit chance of attacks that hit you by 2%. Foes that hit you have a small chance of being frightened for 4 seconds. |  |
