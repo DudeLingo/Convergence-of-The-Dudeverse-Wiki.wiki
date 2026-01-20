@@ -51,7 +51,7 @@ NPC/Summon Gameplay Attributes
 Weapon Gameplay Attributes
 | Stat | Description |
 | --- | --- |
-| Base Damage |  |
+| Base Damage | (Armor/Accessory boosts will probably be gameplay effects that are conditionally or infinitely modifying this value) |
 | Critical Hit Rate |  |
 | Scaling (1 for each of the 4 base stats) |  |
 | Requirements (1 for each of the 4 base stats) |  |
