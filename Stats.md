@@ -25,8 +25,7 @@ Player Character Gameplay Attributes
 | PressureRessistance |  |
 | Elemental Resistance (1 for each element so like 7 of them) | This might be an infinite gameplay effect, reducing or increasing the amount of damage you take if it has the right gameplay tags or something |
 | Max Elemental Resistance |  |
-| Weapon Charge | How many seconds less it takes to charge a bow, and special attacks |
-| Casting Speed | How many seconds less it takes to cast a spell |
+| Charge Speed | How much faster it is to charge bows, skills, and spells |
 | Cooldown Reduction |  |
 | Perfect Guard Frames |  |
 | Ammo Conumption | % chance to not consume ammo |
