@@ -32,6 +32,8 @@ Player Character Gameplay Attributes
 | Ammo Conumption | % chance to not consume ammo |
 | Potency | Multiplicatively increases the effects of debuffs inflicted on enemies (ex: PoE Magnitude) |
 | Debuff Stacks | Allowed number of stacks of debuffs can be applied to an enemy |
+| Area of Effect |  |
+| Additional Projectiles |  |
 |  |  |
 
 NPC/Summon Gameplay Attributes
@@ -65,4 +67,8 @@ Weapon Gameplay Attributes
 | Velocity | Speed at which projectiles fly out of the weapon |
 | Pierce | # of enemies a projectile will go through before dissipating |
 | Max Ammo Capacity |  |
+| Reload Speed |  |
+| Deviation | How far projectiles spread |
+| Recoil |  |
+| Scope Zoom |  |
 |  |  |
