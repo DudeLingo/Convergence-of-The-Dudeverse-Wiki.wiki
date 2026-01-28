@@ -16,7 +16,7 @@ The table below explains the general effects of what gets applied when having yo
 | Tidal Weapon | Light Attacks and Skills release a trail of homing bubbles that deal 15 motion value and make puddles when they pop, Bullets and Arrows __. | Heavy attacks and Perfect Guards while surrounded by water sends out a whirlpool that sucks mobs into a vacuum that deals rapid water damage.  |  |
 | Glacial Weapon |  |  |  |
 | Tectonic Weapon |  |  |  |
-| Thundercrack Weapon | Light Attacks and Skills have crackling electricity extending from melee weapons that chains between enemies on weapon hits, Bullets and Arrows will inflict magnetism on foes and will home towards the nearest magnetized foe. |  |  |
+| Thundercrack Weapon | Light Attacks and Skills have crackling electricity extending from melee weapons that chains between enemies on weapon hits, Bullets and Arrows will also chain lightning between foes. |  |  |
 | Celestial Weapon |  |  |  |
 | Void Weapon |  |  |  |
 
