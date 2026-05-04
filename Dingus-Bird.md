@@ -1,4 +1,4 @@
-*A dirty and greasy bird native to the swamps, it comes to visit the Royal Frontier for the Goblins and Dirt that its diet consists of. The grease it is covered in and spits is colloquially called "Goop", a highly flammable substance slows down unsuspecting prey and opponents. Needless to say it is deathly afraid of anything having to do with fire, what better answer is there to fear than anger?*
+*A dirty and greasy bird native to the swamps, it comes to visit the Royal Frontier for the Goblins and Dirt that its diet consists of. The grease it is covered in and spits is colloquially known as  "Goop", a highly flammable substance slows down unsuspecting prey and opponents. Needless to say it is deathly afraid of anything having to do with fire, what better answer is there to fear than anger?*
 
 | Health | 3500 |
 | --- | --- |
@@ -6,7 +6,7 @@
 | Elemental Resistance | `Fire: Weak` `Water: Weak while on fire` |
 | Debuffs | Torpor, Poison |
 | Immunities | Petrification |
-| Drops | `Heart of a Dingus: Consumable. Player gains an additional Class Rune Slot` `Essence of Mastery I: Crafting material that when combined with certain items makes things a lot more powerful.` |
+| Drops | `Chicken Tender: Consumable. Player gains an additional Accessory Slot` `Essence of Mastery I: Crafting material that when combined with certain items makes things a lot more powerful.` Drumstick, The Wishbone|
 
 # Hitzones
 | Part | Melee | Ranged | Magic | Poise Threshold |
