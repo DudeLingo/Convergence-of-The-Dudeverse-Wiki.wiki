@@ -27,7 +27,7 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 |  | Dingus Set: |  |  |  |
 |  | Dragonscale Set: | Glass Cannon Class Damage |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` `3 Piece Bonus: Pressing the jump button in the air will have you sprout wings and double jump (this animation will replace the visual effects of other double jumps).` |
 |  | Dynastros Set: | Shield-Oriented Melee | Dynastros Materials | `2 Piece Bonus: +4 Perfect Guard frames, increased Guard Level.` `3 Piece Bonus: Perfect Guard attack hitbox size is increased and damage is also increased depending on the strength of the attack guarded.` |
-|  | Forest Hydra Set:  | Summoner | Saccing Tanky Summons | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates an explosion that poisons and deals damage equal to half the summon's health` |
+|  | Forest Hydra Set:  | Saccing Tanky Summons |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates an explosion that poisons and deals damage equal to half the summon's health` |
 |  | Duneraider Set:  |  |
 |  | Cactoid Commander Set: |  |
 | | Paladin Set: Layers of holy shroud and metal plates give a sound feeling of divine protection and plot armor. | Tank Armor | Crafting: Palidite, Shrouds | `2 Piece Bonus: Buff Durations on you and your Allies are doubled` `3 Piece Bonus: Grants a Divine Protection Aura that negates damage and status buildup for a single hit, upon each breaking of the Aura there is a cooldown timer that increases in length. Damaging enemies lowers the cooldown by 1 sec (1 second per attack hitting, not per enemy hit).` |
@@ -48,7 +48,7 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 
 ---
 
-Miscellaneous Armor: Individual pieces that aren't part of an armor set, sometimes can count towards set bonuses sometimes. Generally have unique effects that pieces in a set don't have.
+Miscellaneous Armor: Individual pieces that aren't part of an armor set, can count towards set bonuses sometimes. Generally have unique effects that pieces in a set don't have.
 
 | Model on Character | Description | Source |
 | --- | --- | --- |
