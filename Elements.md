@@ -16,11 +16,16 @@ Each Element has a particular effect and or Debuff(s) that it inflicts, allowing
 
 | Element | Effect Name | Effect Description |
 |---|---|---|
-| Fire | Burning |  |
-| Fire | Blast |  |
-| Water | Drenched |  |
+| Fire | Burning | Whenever a Fire damage is applied the target is burned for a small % of hp |
+| Fire | Blast | Deals differing percents of damage on enemies and bosses |
+| Water | Drenched | Increases hitzone values of the target |
+| Water | Riptide | (maybe blast but you gain stamina back in a burst?) |
 | Electric | Shocked | Attacks against the shocked target will deal 10% more damage |
-| Ice | Frozen |  |
-| Earth | Heavyweight |  |
-| Holy |  |  |
-| Dark |  |  |
+| Electric | Paralysis | The target is unable to move, drenched targets make paralysis much easier to apply |
+| Ice | Chilled | Deals a smaller amount of damage than blast but also slightly slows a target down | 
+| Ice | Frozen | The target is frozen in place and unable to move |
+| Earth | Stun | Target is unable to move |
+| Holy | Blessing | Heals the instigator by a % when built up |
+| Holy | Bravery | Focuses the target's aggression solely on the instigator for a period of time |
+| Dark | Blindness | Affected targets will not focus on the instigator |
+| Dark | Curse | Temporarily cuts the target's max hp to a lower % |
