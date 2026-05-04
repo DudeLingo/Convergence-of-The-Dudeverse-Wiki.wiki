@@ -22,7 +22,7 @@ The table below explains the general effects of what gets applied when having yo
 
 
 ## Shield Enchantments
-[Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments have multiple components to them, a generic and small reflection of elemental damage sent back at the enemy when blocking an attack, and a separate effect when perfect blocking.
+[Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments have multiple components to them, a generic reflection of elemental damage sent back at the enemy when blocking an attack, one that's bigger and stronger for perfect blocking, and then a spell the shield casts afterward that costs mana.
 
 | Name | Level 1 | Level 2 | Level 3 | Source |
 | --- | --- | --- | --- | --- |
