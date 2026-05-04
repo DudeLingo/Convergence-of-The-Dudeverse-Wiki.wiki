@@ -15,7 +15,7 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 |  | Mystic Hide Set: Made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Fast Summons | Starter set for the Conjurer Class | `Pack Hunting 2: +2% summon Speed (both movement and attack) for each slot used` |
 |  | Mage Set:  | Glass Cannon Magic |  | `Volatility 2: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds.` | 
 |  | Necromancer Set: | Sacrifice Summons |  | `3 Piece: Whenever a Summon you control Dies a Bony Tony with the same stats but half the HP will fight for you` |
-|  | Emperor Scorpion Set: | Precise Melee Status |  | `2 Piece Bonus: Hitting enemies with the tip of a melee attack will result in a critical hit.` `3 Piece Bonus: Counter Damage has increased debuff buildup on enemies.` | 
+|  | Emperor Scorpion Set: `Has small bonuses towards counter damage` | Precise Melee Status |  | `2 Piece Bonus: Hitting enemies with the tip of a melee attack will result in a critical hit.` `3 Piece Bonus: Counter Damage has increased debuff buildup on enemies.` | 
 |  | Basilisk Set: |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
