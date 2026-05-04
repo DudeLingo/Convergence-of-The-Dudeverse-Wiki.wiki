@@ -10,12 +10,12 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
-| ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Melee | Starter set for the Knight Class | `Knight's Valor 2: While at full health, you have 30% damage reduction` |
-|  | Ranger Set:  |  | Starter set for the Ranger Class | `Keen Eye 2: The first ranged attack on a target with full hp is 75% stronger.` |
-|  | Mystic Hide Set: Made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Summoner | Starter set for the Conjurer Class | `Pack Hunting 2: +2% summon Speed (both movement and attack) for each slot used` |
-|  | Mage Set:  |  |  | `Volatility 2: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds.` | 
-|  | Necromancer Set: |  |  | `3 Piece: Whenever a Summon you control Dies a Bony Tony with the same stats but half the HP will fight for you` |
-|  | Emperor Scorpion Set: |  |  | `2 Piece Bonus: Hitting enemies with the tip of a melee attack will result in a critical hit.` | 
+| ![snap2024-12-07-16-14-34](https://github.com/user-attachments/assets/da8025e1-c380-45d1-bf64-fb1ea54a3381) | Knight Set: | Tanky Melee | Starter set for the Knight Class | `Knight's Valor 2: While at full health, you have 30% damage reduction` |
+|  | Ranger Set: | Big Hit Ranged | Starter set for the Ranger Class | `Keen Eye 2: The first ranged attack on a target with full hp is 75% stronger.` |
+|  | Mystic Hide Set: Made from the various pelts, furs, and feathers of many creatures, and magical colored stones are placed in certain parts of the armor. Primordial nature magic grants you a strange affinity with the wild beasts of the world. | Fast Summons | Starter set for the Conjurer Class | `Pack Hunting 2: +2% summon Speed (both movement and attack) for each slot used` |
+|  | Mage Set:  | Glass Cannon Magic |  | `Volatility 2: Dealing damage with magic and spells will increase your magic critical hit rate in stacks up to 100%. Getting hit resets your stacks, drains all of your stamina, and stuns you for 5 seconds.` | 
+|  | Necromancer Set: | Sacrifice Summons |  | `3 Piece: Whenever a Summon you control Dies a Bony Tony with the same stats but half the HP will fight for you` |
+|  | Emperor Scorpion Set: | Precise Melee Status |  | `2 Piece Bonus: Hitting enemies with the tip of a melee attack will result in a critical hit.` `3 Piece Bonus: Counter Damage has increased debuff buildup on enemies.` | 
 |  | Basilisk Set: |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
@@ -25,14 +25,14 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
 |  | Dingus Set: |  |  |  |
-|  | Dragonscale Set: |  |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%`|
-|  | Dynastros Set: | Melee | Dynastros Materials | `2 Piece Bonus: +6 Perfect Guard frames` `3 Piece Bonus: Shield Resistances are increased during the frames of Perfect Guarding, your damage is increased in stacks of 15% after landing perfect guards for your next counterattack (Effects that happen when Perfect Guarding also get boosted).` |
-|  | Forest Hydra Set:  | Summoner |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates an explosion that poisons and deals damage equal to half the summon's health` |
+|  | Dragonscale Set: | Glass Cannon Class Damage |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` `3 Piece Bonus: Pressing the jump button in the air will have you sprout wings and double jump (this animation will replace the visual effects of other double jumps).` |
+|  | Dynastros Set: | Shield-Oriented Melee | Dynastros Materials | `2 Piece Bonus: +4 Perfect Guard frames, increased Guard Level.` `3 Piece Bonus: Perfect Guard attack hitbox size is increased and damage is also increased depending on the strength of the attack guarded.` |
+|  | Forest Hydra Set:  | Summoner | Saccing Tanky Summons | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates an explosion that poisons and deals damage equal to half the summon's health` |
 |  | Duneraider Set:  |  |
 |  | Cactoid Commander Set: |  |
 | | Paladin Set: Layers of holy shroud and metal plates give a sound feeling of divine protection and plot armor. | Tank Armor | Crafting: Palidite, Shrouds | `2 Piece Bonus: Buff Durations on you and your Allies are doubled` `3 Piece Bonus: Grants a Divine Protection Aura that negates damage and status buildup for a single hit, upon each breaking of the Aura there is a cooldown timer that increases in length. Damaging enemies lowers the cooldown by 1 sec (1 second per attack hitting, not per enemy hit).` |
 |  | Polar Knight Set: |  |  |  |
-|  |  |  |  | `Attacks inflict malice, directing the aggro of enemies and bosses to you, gain __ damage for each enemy targeting you, and __ damage for each boss targeting you.` `Your stamina regeneration is increased with each enemy targeting you` |
+|  |  |  |  |  |
 
 ## Post-Iron Crabulis Sets:
 | Full Set | Description | Class Roles | Source | Set Bonuses |
@@ -43,7 +43,7 @@ The Elemental Resistance of armors are in increments of 10% or -10%, different f
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
 |  | Magic Knight Armor:  | Magic/Melee |  | `2 Piece: Enchantment Skills gain an Additional Level` `3 Piece: Perfect Guards speed up Spell Charging by 10%, this effect stacks 3 times.` |
-|  | Sinister Set: | Melee/Ranged | crafting w/ Dreadwarg materials | 3 Piece Bonus: +__% critical strike chance on weak parts2 Piece Bonus: |
+|  | Sinister Set: | Melee/Ranged | crafting w/ Dreadwarg materials | `3 Piece Bonus: +__% critical strike chance on weak parts` `2 Piece Bonus:` |
 |  | Nightmare Set: Armor crafted from scales of the Nightmares, horrific denizens of The Void. Legends say that upon death, a Nightmare can fully regenerate from a single scale, continuing their never-ending assault and affliction on the creatures around them. | Melee | crafting w/ Nightmare materials Nightmare Scale, Eye of Calamity, etc. |  |
 
 ---
