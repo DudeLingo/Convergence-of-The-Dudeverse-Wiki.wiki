@@ -4,7 +4,7 @@ Additionally you can make accessories that have the same effects as set bonuses,
 
 Set Bonuses that require activation will be a part of your item hotbar to be used
 
-The Elemental Resistance of armors are in increments of 10% or -10%, different from the elemental resistance of enemies and the like.
+The Elemental Resistance of armors are in increments of 10% or -10%, like the elemental resistance of enemies.
 
 ## Pre-Major-Boss Armor sets:
 
