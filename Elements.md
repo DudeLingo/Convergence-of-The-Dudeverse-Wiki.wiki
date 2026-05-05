@@ -2,9 +2,9 @@
 
 Elemental Attack is occasionally inherit to [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons), come from certain types of [Ammo](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Ammo), [Enchanted](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Enchantments) onto weapons, used in [Spells](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Spells), or used by summons.
 
-Every mob or player has its own elemental strengths and weaknesses, when something is weak to an element the elemental damage is multiplied by 2, and when they're strong against the element the damage is reduced to x0.5. A weapon's damage is entirely composed of an element(s) so damage multipliers from elemental interactions will affect the whole weapon (being hitzones and elemental resist).
+Every mob or player has its own elemental strengths and weaknesses, enemies will be weak to or resistant to elements, taking a set percent of elemental damage no matter what hitzone is being smacked.
 
-**Instead of weapons having a separate elemental damage number on them it's more like a tag where all of the damage is contributed as elemental, all of the damage is multiplied at the end depending on the enemy's elemental weakness modifier.**
+**I can't decide whether class and elemental damage types should be separate numbers for bonuses to be applied to, or be defined as tags to apply bonuses to a single damage number like dauntless or something.**
 
 Elements can be combined on the field to have special effects: see [Elemental Clashes](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elemental-Clashes)
 
