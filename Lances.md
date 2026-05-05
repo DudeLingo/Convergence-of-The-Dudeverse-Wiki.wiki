@@ -4,7 +4,7 @@ Lances are very long and highly damaging melee [Weapons](https://github.com/Dude
 |---|---|---|
 |  | Halibut Spear: A large flat fish with a strange protrusion coming out of it, maybe its gluttony had gone too far... Deals water damage with a chance to cause crush depth. |
 | ![snap2024-12-06-16-44-33](https://github.com/user-attachments/assets/5543a171-963d-4547-a82a-0e62146a366e) | Lance of Justice:  | Underground chests |
-| | Dragonlance: |
+| | Burning Blastlance: |
 | | Bananalance: |
 | | Drill Lance:  |
 |  | Emperor Scorpion Lance: The pitch black stinger of an Emperor Scorpion, the tip oozes with toxins... builds up poison on hit and critical hits massively build up poison. | Emperor Scorpion Carapace, Scorpion Stingers, Lance of Justice |
