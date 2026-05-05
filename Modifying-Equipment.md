@@ -1,6 +1,8 @@
-After *a certain point of progression* the Blacksmith will off the ability to modify your Accessories, and *maybe weapons/armor* with additional stats, modifiers, elements on them. 
+After *a certain point of progression* the Blacksmith will off the ability to modify your Accessories, and Armor with additional stats, and modifiers on them. 
 
-For Accessories specifically are tiers to their effects that increase their rarity. You can modify for a specific boost fortunately to narrow down luck. The price increases as the tiers go up but as you keep rerolling your accessories can't go down a tier.
+There are tiers to their effects that increase their rarity. You can modify for a specific boost fortunately to narrow down luck. The price increases as the tiers go up but as you keep rerolling your accessories can't go down a tier.
+
+Through Dungeons and beating certain bosses you also unlock modifications for your equipment.
 
 ## Accessories:
 
