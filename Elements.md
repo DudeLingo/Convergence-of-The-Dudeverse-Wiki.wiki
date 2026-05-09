@@ -10,7 +10,7 @@ In the case of [Scepters and Spelltomes](https://github.com/DudeLingo/Convergenc
 
 -
 
-Each Element has a particular effect and or Debuff(s) that it inflicts, allowing your targets to act as conduits for elemental clashes in addition to their useful effects. Each element has 2 debuffs each, and the second one can only build up while the first is active, encouraging the use of a single element or lots of debuff buildup.
+Each Element has a particular effect and or Debuff(s) that it inflicts, allowing your targets to act as conduits for elemental clashes in addition to their useful effects. Each element has 2 debuffs each, acting as a primer and a detonator that resets the debuff buildup, encouraging the use of a single element or lots of debuff buildup.
 
 | Element | Effect Name | Effect Description |
 |---|---|---|
