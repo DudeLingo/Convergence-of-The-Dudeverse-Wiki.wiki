@@ -14,12 +14,12 @@ Each Element has a particular effect and or Debuff(s) that it inflicts, allowing
 
 | Element | Effect Name | Effect Description |
 |---|---|---|
-| Fire | Burning | Whenever a Fire damage is applied the target is burned for a small % of hp |
+| Fire | Burning | Whenever Fire damage is applied the target is burned for a small % of hp |
 | Fire | Blast | Deals differing percents of damage on enemies and bosses |
-| Water | Drenched | Decreases target's elemental resistances and stamina regenerates slower |
+| Water | Drenched | Decreases target's non-Fire resistances (increases fire resistance) and stamina regenerates slower |
 | Water | Riptide | Takes a chunk of the target's Stamina |
+| Lightning | Shock | Whenever Lightning damage is applied lightning will chain through targets |
 | Lightning | Magnetized | Electrically charged attacks will home in on the target |
-| Lightning | Paralysis | The target is unable to move, drenched targets make paralysis much easier to apply |
 | Ice | Chilled | Actions will use more stamina | 
 | Ice | Frozen | The target is frozen in place and unable to move |
 | Earth | Bruised | Makes an affected hitzone weaker and take more knockback |
