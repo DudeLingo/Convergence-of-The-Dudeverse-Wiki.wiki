@@ -16,14 +16,15 @@ Each Element has a particular effect and or Debuff(s) that it inflicts, allowing
 |---|---|---|
 | Fire | Burning | Whenever a Fire damage is applied the target is burned for a small % of hp |
 | Fire | Blast | Deals differing percents of damage on enemies and bosses |
-| Water | Drenched | Increases hitzone values of the target |
-| Water | Riptide | (maybe blast but you gain stamina back in a burst?) |
-| Electric | Shocked | Attacks against the shocked target will deal 10% more damage |
-| Electric | Paralysis | The target is unable to move, drenched targets make paralysis much easier to apply |
-| Ice | Chilled | Deals a smaller amount of damage than blast but also slightly slows a target down | 
+| Water | Drenched | Decreases target's elemental resistances and stamina regenerates slower |
+| Water | Riptide | Takes a chunk of the target's Stamina |
+| Lightning | Magnetized | Electrically charged attacks will home in on the target |
+| Lightning | Paralysis | The target is unable to move, drenched targets make paralysis much easier to apply |
+| Ice | Chilled | Actions will use more stamina | 
 | Ice | Frozen | The target is frozen in place and unable to move |
-| Earth | Stun | Target is unable to move |
+| Earth | Bruised | Makes an affected hitzone weaker and take more knockback |
+| Earth | Stoned | Deals a large amount of knockback with a higher % damage than blast |
 | Holy | Blessing | Heals the instigator by a % when built up |
-| Holy | Bravery | Focuses the target's aggression solely on the instigator for a period of time |
-| Dark | Blindness | Affected targets will not focus on the instigator |
+x | Holy | Bravery | Focuses the target's aggression solely on the instigator for a period of time |
+x | Dark | Blindness | Affected targets will not focus on the instigator |
 | Dark | Curse | Temporarily cuts the target's max hp to a lower % |
