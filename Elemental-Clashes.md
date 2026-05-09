@@ -1,11 +1,36 @@
-When any two [Elements](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elements) come in contact with one another there is always a either a reaction or cancelling of elements. Elemental Clashes can occur in the environment, attacking a mob that has elemental aspect on it, dual-casting, and elemental/enchanted weaponry. Clashes can differ depending on how much of each is present, the bigger damage number wins.
+Elemental Clashes: When any two [Elements](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Elements) come in contact with one another there a reaction occurs causing projectiles of varying types to happen. Elemental Clashes can occur in the environment with blocks covered in a particular element being attacked with another, and attacking a mob that has elemental aspect on it (debuffs). Clashes can differ depending on the order of elements present, for example Ice and Lightning will have Lightning reflecting off Ice, whereas Ice will split into piercing shards when hitting Lightning.
 
-| + | Fire | Water | Lightning | Earth | Ice | Holy | Dark |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Fire | X | Creates a Steam Explosion | Flashbang-type effect? | Lava pools | Ice bursts into 4 separate projectiles that fall on the ground | Creates an undulating wave of solar energy | Flames on the ground can lash out at enemies, inflicting dark/fire damage |
-| Water | Creates a Steam Explosion | X | Water on the ground is removed, dealing damage equal to the electricity and a multiplier for how many tiles of water was removed | More Earth: creates Geysers of water that shoot up from the ground / More Water: Earth attacks and tremors create tsunamis that scale in size depending on how much water there is and spread more on the ground | Water puddles freeze over, adding sliding to movement | Creates a long-lasting damaging rainbow over water |  |
-| Lightning | Flashbang-type effect? Something with Plasma... | Water on the ground is removed, dealing damage equal to the electricity and a multiplier for how many tiles of water was removed | X | The earth absorbs lightning | Ice reflects the lightning to another ice structure, ends when there’s no ice left | Three thin beams that randomly scorch the ground, dealing holy/lighting damage | Electromagnetic dark portal that pulls enemies in and damages them |
-| Earth | Lava pools that inflict burning | More Earth: creates Geysers of water that shoot up from the ground / More Water: Earth attacks and tremors create tsunamis that scale in size depending on how much water there is and spread more on the ground | The earth absorbs lightning | X | Icy, earthen spikes erupt from the ground, dealing earth/ice damage | Creates a wall of earth that glows a little bit, and deflects projectiles | Raise a fossil skeleton from the ground that deals summon damage, crumbling upon hitting a foe |
-| Ice | Ice bursts into 4 separate projectiles that fall on the ground | Water puddles freeze over, adding sliding to movement | Ice reflects the lightning to another ice structure, ends when there’s no ice left | Icy, earthen spikes erupt from the ground, dealing earth/ice damage | Ice Freezes enemies | Aurora Borealis? |  |
-| Holy | Creates an undulating wave of solar energy | Creates a long-lasting damaging rainbow over water | Three thin beams that randomly scorch the ground, dealing holy/lighting damage | Creates a wall of earth that glows a little bit, and deflects projectiles |  | X | Cancel each other out |
-| Dark | Flames on the ground can lash out at enemies, inflicting dark/fire damage |  | Electromagnetic dark portal that pulls enemies in and damages them | Raise a fossil skeleton from the ground that deals summon damage, crumbling upon hitting a foe | Temporarily freezes foes, spikes come out and deal contact damage | Cancel each other out | X |
+The element hitting a target and causing the reaction will inflict their associated status effect when clashing. For example fire and lightning visually have the same effect but inflict different effects.
+
+Holy and Dark is hard to think of so I'll leave those out until later
+
+Listed Element will be is the element already present and being interacted with
+
+## Fire
+| Water | Lightning | Earth | Ice |
+| --- | --- | --- | --- |
+|  | Plasma tendrils reach out from the point of contact toward targets (Magnetism) | Earth turns into magma that then explodes | Ice bursts on contact with a small area of effect |
+
+
+## Water
+| Fire | Lightning | Earth | Ice |
+| --- | --- | --- | --- |
+| Water boils dealing fast damage over time | Water on the ground is removed with a medium sized lightning AoE coming from the point of contact| Water freezes, with frost/freeze buildup scaling with how many blocks were covered in water |
+
+
+## Lightning
+| Fire | Water | Earth | Ice |
+| --- | --- | --- | --- |
+| Plasma tendrils reach out from the point of contact toward targets (Burn) |  |  | Ice splits off in 5 piercing shards |
+
+
+## Earth
+| Fire | Water | Lightning | Ice |
+| --- | --- | --- | --- |
+| Lava Plume erupts from the point of contact | Geyser shoots up from the point of contact |  | Ice forms spikes on the ground hitting whatever steps on it |
+
+
+## Ice
+| Fire | Water | Lightning | Earth |
+| --- | --- | --- | --- |
+| Bursts into 4 ice projectiles that fall on the ground |  | Lightning chains through the Ice until pointing at a magnetized target | Ice breaks, sending a shotgun of projectiles out in the direction of attack, the number of projectiles depend on knockback |
