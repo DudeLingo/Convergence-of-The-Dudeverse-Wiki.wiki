@@ -13,6 +13,9 @@ Lances are very long and highly damaging melee [Weapons](https://github.com/Dude
 | | Tove Spear: A long spear with a twisting point, something like a corkscrew. Each third consecutive attack with the spear will send out a colourful bubble that will pop on contact, dealing damage to any nearby mobs. The weapon also has a chance to inflict __ |
 | | Gungnir: |
 | | Turtle Partizan: |
+| | Coblance |
+| | Poplance |
+| | Buttered Poplance |
 | | Ancient Spear: |
 | | Nobushi's Glaive: An elegant glaive with a curved blade. Light attack is a thrust that has a high critical strike chance, while heavy attack is a sideways swipe with higher knockback. Inflicts bleeding upon hit. |
 | ![snap2024-12-06-16-44-49](https://github.com/user-attachments/assets/08a510b3-96d6-4edb-86a9-9efc5b748fc2) | Sea God’s Spear: Attacks cause sharknados to appear on critical hit to deal massive water damage |
