@@ -1,5 +1,3 @@
-*make edits*
-
 Elemental Attack is occasionally inherit to [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons), come from certain types of [Ammo](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Ammo), [Enchanted](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Enchantments) onto weapons, used in [Spells](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Spells), or used by summons. And act essentially as a tag for associated bonuses to apply all in one damage number along with class damage.
 
 Every mob or player has its own elemental strengths and weaknesses, enemies will be weak to or resistant to elements, taking a set percent of elemental damage no matter what hitzone is being smacked.
