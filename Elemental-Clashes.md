@@ -21,7 +21,7 @@ Listed Element will be is the element already present and being interacted with
 ## Lightning
 | Fire | Water | Earth | Ice |
 | --- | --- | --- | --- |
-| Plasma tendrils reach out from the point of contact toward targets (Burn) |  |  | Ice splits off in 5 piercing shards |
+| Plasma tendrils reach out from the point of contact toward targets (Burn) |  | Lightning gets absorbed into the ground | Ice splits off in 5 piercing shards |
 
 
 ## Earth
