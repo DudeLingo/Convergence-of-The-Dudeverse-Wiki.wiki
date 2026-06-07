@@ -22,15 +22,15 @@ The table below explains the general effects of what gets applied when having yo
 
 
 ## Shield Enchantments
-[Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments have multiple components to them, a generic reflection of elemental damage sent back at the enemy when blocking an attack, one that's bigger and stronger for perfect blocking, and then a spell the shield casts afterward that costs mana.
+[Shield](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shields) enchantments have multiple components to them, a generic reflection of elemental damage sent back at the enemy when blocking an attack, and then a spell the shield casts soon afterward that costs mana.
 
 | Name | Level 1 | Level 2 | Level 3 | Source |
 | --- | --- | --- | --- | --- |
-| Smoldering Counter |  | 
+| Smoldering Counter | Shoots a Fireball | 
 | Tidal Counter |   |  
-| Glacial Counter | Sends out a wave of frost in a circle around you, dispersing chunks of ice at the edges that can be interacted with additional elements. |   |  
-| Tectonic Counter |   |  
-| Thundercrack Counter |   |  
+| Glacial Counter | Sends out a wave of frost in a cone from you that burst after a small period of time. | At the end of the frost cone a small pillar of ice is formed that can be clashed with. |  
+| Tectonic Counter | Slam your shield down and create a tremor that deals high knockback |  
+| Thundercrack Counter |  |  
 | Celestial Counter |  |  |  |  |
 | Void Counter |  |  |  |  |
 
