@@ -15,7 +15,7 @@ Listed Element will be is the element already present and being interacted with
 ## Water
 | Fire | Lightning | Earth | Ice |
 | --- | --- | --- | --- |
-| Water boils dealing fast damage over time | Water on the ground is removed with a medium sized lightning AoE coming from the point of contact| Water freezes, with frost/freeze buildup scaling with how many blocks were covered in water |
+| Water boils dealing fast damage over time | Water on the ground is removed with a medium sized lightning AoE coming from the point of contact |  | Water freezes, with frost/freeze buildup scaling with how many blocks were covered in water |
 
 
 ## Lightning
