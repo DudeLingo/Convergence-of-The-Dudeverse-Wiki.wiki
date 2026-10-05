@@ -25,7 +25,7 @@ The Elemental Resistance of armors are in increments of 10% or -10%, like the el
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
 |  | Dingus Set: |  |  |  |
-|  | Dragonscale Set: | Glass Cannon Class Damage |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` `3 Piece Bonus: Pressing the jump button in the air will have you sprout wings and double jump (this animation will replace the visual effects of other double jumps).` |
+|  | Dragonscale Set: | Glass Cannon Class Damage |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` `3 Piece Bonus: ` |
 |  | Dynastros Set: | Melee | Dynastros Materials | `2 Piece Bonus: +4 Perfect Guard frames, increased Guard Level.` `4 Piece Bonus: Successful attacks and guard actions build up a meter that when maxed out negates the stamina cost of actions for 30 seconds.` |
 |  | Forest Hydra Set:  | Saccing Tanky Summons |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates an explosion that poisons and deals damage equal to half the summon's health` |
 |  | Duneraider Set:  |  |
