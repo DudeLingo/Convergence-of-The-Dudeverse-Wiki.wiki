@@ -34,6 +34,8 @@
 
 # Notes: 
 
+- When inflicted with any kind of fire damage, Dingus Bird will go into second phase early.
+
 - As Dingus bird preforms peck moves the Goop gets thrown off him and makes puddles.
 
 - The Goop that Dingus Bird leaves on the ground is highly flammable and will burst into poisonous gas, and will probably chain react to set Dingus Bird on fire
