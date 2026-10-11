@@ -1,7 +1,8 @@
 The epitome of "BIG BONK GO BOOM!". [Warhammers](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons#warhammers) take advantage of their powerful overhead swings for high knockback, single hit damage, and the inherit ability to stun enemies when hit on their head primarily (can be other parts too idk). Warhammers also have the ability to move while charging heavy attacks.
 
-| Sprite | Description | Source |
+| Model | Description | Source |
 | --- | --- | --- |
+|  | Lolipop |  |
 |  | Femur Breaker: | |
 | ![snap2024-12-06-16-42-59](https://github.com/user-attachments/assets/1cb03b17-ac37-45a0-8732-ae3f1784ff63) | Drumstick: A leg like appendage of some type of humongous poultry, it’s searing juices scorch your enemies! Upon getting hit in the middle of an attack, you gain a large health regeneration boost. | |
 |  | CrabBane: |
