@@ -13,6 +13,6 @@ The epitome of "BIG BONK GO BOOM!". Warhammers take advantage of their powerful 
 # Warhammer Skills
 | Skill Name | Level I | Level II | Level III |
 | --- | --- | --- | --- |
-| Strike of Utter Annihilation | The user charges power for 10 seconds for a devastating blow, movement is very slow. Strongest single hitting attack. Deals significantly less damage if swung uncharged.(deals 10x weapon's true base damage) | Allows for slightly faster movement while charging and additional poise. The hit gains a huge vertical hitbox for hitting airborne targets dealing equal damage. | A massive shockwave is sent out from the weapon after striking, dealing equal damage. Shockwave and weapon can both hit at once. |
+| Strike of Utter Annihilation | The user charges power for 10 seconds for a devastating blow, movement is very slow. Strongest single hitting attack. Deals significantly less damage if swung uncharged. (has 1000 motion value, will be the hardest hitting attack in the game) | Allows for slightly faster movement while charging and additional poise. The hit gains a huge vertical hitbox for hitting airborne targets dealing equal damage. | A massive shockwave is sent out from the weapon after striking, dealing equal damage. Shockwave and weapon can both hit at once. |
 | Savage Rush | Roaring with anger you get a damage boost and charge your opponent, dealing multiple hits, is invincible to projectiles, and a high knockback finisher | Higher damage boost and covers more distance | Can continuously charge while holding down the button |
 |  |  |  |  |
