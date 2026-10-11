@@ -3,7 +3,7 @@ Guns are ranged [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeve
 -
 
 ### Handguns
-Versatile but low damage guns that are good sidearms, have fast reload speed, medium magazine sizes and can be shot as fast as you can click.
+Versatile but low damage guns that are good sidearms, have fast reload speed, medium magazine sizes and when shooting an enemy in the middle of an attack you can deal a lot of knockback and stagger them.
 
 | Model | Description | Source |
 |---|---|---|
