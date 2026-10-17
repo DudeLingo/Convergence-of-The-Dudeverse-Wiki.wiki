@@ -2,6 +2,7 @@ Legendary equipment that is rewarded to the player once they have defeated a bos
 
 | Model | Equipment Type | Description | Source |
 | --- | --- | --- | --- |
+| ![snap2024-12-06-16-43-03](https://github.com/user-attachments/assets/9b0ec911-8349-4acd-93eb-64f97c52fdc0) | Summoning Stave | Forest Hydra Stave: Summon a large hydra to fight on your behalf! When you first summon it, the hydra has two heads. Each head can expel a bubble of venomous mist, inflicting venom, or perform a quick bite attack that may cause bleeding. Each summon adds an extra head and increases the attack speed (+6%), the critical hit chance (+1%), and the damage (+10%) of each head. Each summon also increases the body's movement speed by 3%.*Each head shares the same values, such as damage, critical strike chance, etc. Each head behaves like it's own summon, although they are all attached, naturally, to the body. | Forest Hydra |
 |  | Shield | Stros Bulwark: A legendary shield fashioned after the aegis-esque crest of a Dynastros, offering high physical, earth and fire resistances. When perfect guarding with no stamina left, you instead recover 50% of your stamina on perfect guard. | Dynastros |
 |  | [Scepter](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Scepters-and-Spell-Tomes) | VineBeam Staff: Harness the power of Crocobillion!  Shoots a giant piercing beam that inflicts vineblight upon your mobs. Heavy attack shoots a large spread of hyper toxic crocodile teeth. | Crocobillion: The Biowarden |
 |  |  |  |  |
