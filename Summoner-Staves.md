@@ -28,3 +28,9 @@ Summons can be *Legendary*, meaning that only one can be out at a time, but it g
 |  |  | Skeletal Collossus: |
 |  |  | Lindw'og Stave: Summons a pinkish-skinned creature with two clawed forelimbs, like a reptilian mole, and a segmented, worm-like body. Each consecutive summon makes the lindw'og's body longer and increases the damage it deals. It attacks by slashing with claws, biting, and spitting rocks at enemies that are farther away. The rocks have a chance to bruise foes, and It can move by crawling and burrowing. The bite attack gets +20 motion value, has a small chance to stun, and gets +6% critical hit chance if used while it is coming up out of the ground. |
 |  |  | Archmage's Apparition: *Legendary Summon* Conjures a ghostly clone of you that follows close by, whenever you cast a spell, the clone copies that spell for no additional MP |
+
+Stationary Summons
+
+| Weapon Model | Summon Model | Description | Source |
+|---|---|---|---|
+
