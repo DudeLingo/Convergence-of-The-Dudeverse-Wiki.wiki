@@ -11,7 +11,7 @@
 |  | Bloodletting Shield: Grants 10% lifesteal when on hand, but you are inflicted with Bleeding. Guard Pointing attacks have a chance to inflict hemmorage on enemies. |
 |  | Leaf Shield: A normal looking heater shield with leaf patterns strewn about it, but the shield itself has an aura on it that increases stamina regeneration. |
 |  | Tricerascutum: The skull of a large ceratopsian, decorated with prehistoric patterns. Shield Bashing deals more knockback than usual, with a chance of bleeding. |
-|  | Stros Bulwark: A legendary shield fashioned after the aegis-esque crest of a Dynastros, offering high physical, earth and fire resistances. When perfect guarding with no stamina left, you instead recover 50% of your stamina on perfect guard. | No-Hit Drop from Dynastros |
+|  | Stros Bulwark: A legendary shield fashioned after the aegis-esque crest of a Dynastros, offering high physical, earth and fire resistances. When perfect guarding with no stamina left, you instead recover 50% of your stamina on perfect guard. | [Peerless](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Peerless-Equipment) Drop from Dynastros |
 |  | Mirror Shield: A thick shield that is and functions the same as a giant mirror, reflecting projectiles for 50% of their damage upon blocking |
 |  | The Holy Cheese Shield:  |  |
 
