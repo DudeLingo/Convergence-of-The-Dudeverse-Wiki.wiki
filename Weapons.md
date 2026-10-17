@@ -78,11 +78,6 @@ They consume unusual items as ammunition. Typically they will utilize materials 
 | Model | Name |
 | --- | --- |
 
-## [Sentry Summons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Sentry-Summons)
-*Description*
-| Model | Name |
-| --- | --- |
-
 ## [Shamanic Instruments](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Shamanic-Instruments)
 *Description*
 | Model | Name |
