@@ -6,7 +6,7 @@ A multiverse-wide event only known in name as *The Convergence* is making realit
 
 ---
 
-**Explore** a large, vibrant, randomly generated map with different biomes scattered about with their own special gimmicks, bumpin’ themed soundtracks, unique wildlife, items, materials, etc. Vertical layers that go into sprawling cave systems all the way down to the very depths of The Everdark.
+**Explore** a large, vibrant, randomly generated map with different biomes scattered about with their own themed soundtracks, wildlife, items, materials, etc. Or venture into [Dungeons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dungeons) that truly test your endurance, emerge victorious and gain access to mysterious and powerful loot!
 
 **Fight** Slimes, Dragons, Dinosaurs, Cactus People, Giant Crabs, and many more! Slay beasties that will reasonably test your skills to the very limit with your crafted weapons, armor, and ingenuity. Use abilities like an invincible dodge roll to precisely not get hit, Perfect Guards to negate damage and counterattack foes, and Skills that accentuate on a weapon's abilities giving more options in combat.
 
@@ -20,7 +20,7 @@ Magic: Weaving and combining the elements to destroy all opposition.
 
 Summoning: Commanding an army of subservient creatures to put a good wallop on your adversaries.
 
-**Equipment** to build your ideal character under the influences of your chosen playstyle. Including Weapons to deal damage, Armor to reduce incoming damage and multiple pieces of armor give set bonuses, and Accessories to give unique and game-changing effects.
+**Equipment** to build your ideal character under the influences of your chosen playstyle. Including Weapons to deal damage, Armor to reduce incoming damage and give set bonuses, and Accessories to give unique and game-changing effects.
 
 ---
 
