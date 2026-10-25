@@ -27,7 +27,7 @@ Ores/Bars:
 |  |  |  | Onyx: |
 |  |  |  | Obsidian: |
 |  |  |  | Flarestone: |
-|  |  |  | Abyssium: A combination of the deep Abyss pressure, pure water element, and the souls of ocean creatures create this beautiful crafting material. |
+|  | <img width="110" height="110" alt="Abyssium Bar" src="https://github.com/user-attachments/assets/e55828e1-7c7b-4668-9750-785d3dfc6d8a" /> |  | Abyssium: A combination of the deep abyssal pressure, pure water element, and the souls of ocean creatures create this beautiful crafting material. |
 |  |  |  | Frostone: |
 |  |  |  | Drakonite: Also known as Wyrmstone |
 |  |  |  | Cosmium: |
