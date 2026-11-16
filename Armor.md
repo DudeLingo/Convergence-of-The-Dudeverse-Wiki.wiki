@@ -1,6 +1,6 @@
 Armor is the #1 best way to not die in this game. Armor gives you elemental resistances, defense for damage reduction, and poise to deflect oncoming attacks! It also gives you statistical increases for many different styles of class combinations and damage types. To top it all off, if you wear multiple pieces of the same armor set you get set bonuses that give unique effects, granting a great way to start building a playstyle.
 
-Additionally you can make accessories that have the same effects as set bonuses, requiring multiple pieces of armor and some other materials to create them.
+Additionally you can make accessories that contribute to set bonuses and upgrade into having the same effects as set bonuses, requiring multiple pieces of armor and some other materials like souls to create them. The base material for these accesories is the Soul Catcher, an item that is exclusive to Dungeons.
 
 Set Bonuses that require activation will be a part of your item hotbar to be used
 
@@ -26,7 +26,7 @@ The Elemental Resistance of armors are in increments of 10% or -10%, like the el
 | --- | --- | --- | --- | --- |
 |  | Dingus Set: |  |  |  |
 |  | Dragonscale Set: | Glass Cannon Class Damage |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` `3 Piece Bonus: ` |
-|  | Dynastros Set: | Melee | Dynastros Materials | `2 Piece Bonus: +4 Perfect Guard frames, increased Guard Level.` `4 Piece Bonus: Successful attacks and guard actions build up a meter that when maxed out negates the stamina cost of actions for 30 seconds.` |
+|  | Dynastros Set: | Melee | Dynastros Materials | `2 Piece Bonus: +4 Perfect Guard frames, increased Guard Level. Whenever you execute a Perfect Guard a shockwave will radiate from the player, extending the hitbox of your guard and hitting the enemies around you (this shockwave can increase in diameter with AoE modifiers)` `4 Piece Bonus: Successful attacks and guard actions build up a meter that when maxed out negates the stamina cost of actions for 30 seconds.` |
 |  | Forest Hydra Set:  | Saccing Tanky Summons |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates an explosion that poisons and deals damage equal to half the summon's health` |
 |  | Duneraider Set:  |  |
 |  | Cactoid Commander Set: |  |
