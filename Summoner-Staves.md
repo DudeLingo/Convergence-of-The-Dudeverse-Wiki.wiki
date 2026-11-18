@@ -2,6 +2,9 @@
 
 Summoning damage will use the hitzones of other class types, but will be boosted by summon damage, locking onto a target enemy or hitzone on a large enemy or boss will direct the aggro of your summons to whatever you're locked on to.
 
+they also have health
+
+
 
 | Weapon Model | Summon Model | Description | Source |
 |---|---|---|---|
