@@ -18,7 +18,7 @@ There are 4 distinct modes of combat in CoTD, sometimes you might have to fight 
 Each class has two bonuses that are applied to the player either whenever they [Level Up](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Leveling-Up) a base stat, or switch classes, the strength of the bonus applied is dependent on how much it has been leveled.
 
 ## Class Runes:
-When obtaining a class, the player automatically gets a Class Rune, these Class Runes are how you equip classes in the first place. A maximum of 2 Class Runes can be equipped at a time, after consuming the Heart of a Dingus dropped by the [Dingus Bird](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dingus-Bird).
+When obtaining a class, the player automatically gets a Class Rune, these Class Runes are how you equip classes in the first place. A maximum of 2 Class Runes can be equipped at a time, after consuming the Chicken Nugget dropped by the [Dingus Bird](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Dingus-Bird).
 
 | UI Sprite | Class | Starting Equipment (Starter Class Only) | Level-Up Bonus |
 | --- | --- | --- | --- |
