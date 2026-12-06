@@ -1,4 +1,4 @@
-Potions are a craftable, equipable and customizable healing item that will heal you by a % depending on what kind of potion you equip, a maximum of 2 additional effects upon using a potion are activated through [Insignias](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Insignias). The Player gains more potion uses as they level up.
+Potions are a craftable, equipable and customizable healing item that will heal you by a % depending on what kind of potion you equip, a maximum of 2 additional effects upon using a potion are activated through [Emblems](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Insignias). The Player gains more potion uses as they level up.
 
 Upon death, the amount of potions you have at your disposal reset
 
