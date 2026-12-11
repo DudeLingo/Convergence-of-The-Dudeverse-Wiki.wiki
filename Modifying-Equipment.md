@@ -4,6 +4,8 @@ There are tiers to their effects that increase their rarity. You can modify for 
 
 Through Dungeons and beating certain bosses you also unlock modifications for your equipment.
 
+(Reforges that give you a point towards activating Set Bonuses)
+
 ## Accessories:
 
 Defensive
