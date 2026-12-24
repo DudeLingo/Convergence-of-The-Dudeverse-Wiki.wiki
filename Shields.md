@@ -1,5 +1,7 @@
 [Shields](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons#shields) are the ultimate defensive tool for any aspiring melee player! Press and hold down the attack button for them to block incoming damage, and if done with perfect timing you can unleash a Perfect Guard to turn the tide of your defensive gameplay into a counter attack!
 
+Shields do not naturally grant 100% resistance for damage types on guarding normally, but perfect guards innately give your shield the extra damage resistance needed to achieve this, all it takes is a bit of skill.
+
 | Model | Description | Source |
 | --- | --- | --- |
 | ![snap2024-12-06-16-44-14](https://github.com/user-attachments/assets/5282fc9f-cffc-48e9-a211-63a140e5f862) | Hero's Shield: The trusty bulwark of early knighthood baring the multi-headed crest of a hydra, a good start but could do better... block with perfect timing to unleash a bash from your shield and follow up with a counterattack! | Starting equipment of the Knight Class |
