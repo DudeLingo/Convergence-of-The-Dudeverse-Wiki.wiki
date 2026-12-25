@@ -1,16 +1,16 @@
-Bows are ranged [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) that require [Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-wiki/wiki/Arrows) to be used and are mostly for mid-range combat, bows are very intensive on stamina due to the weapon being very oriented on movement and charging up attacks. They excel at inflicting debuffs and/or elemental damage because of their capacity to hit multiple times. 
+Bows are ranged [Weapons](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-Wiki/wiki/Weapons) that require [Arrows](https://github.com/DudeLingo/Convergence-of-The-Dudeverse-wiki/wiki/Arrows) to be used and are mostly for mid-range combat, bows are very intensive on stamina due to the weapon being very oriented on movement and charging up attacks. They excel at consistent projectile damage and inflicting debuffs.
 
 There are a few different types of charged attacks on bows which include:
 
-*Power: The bow shoots a high damage (usually) single target shot*
+*Power: The bow shoots a high damage single target shot*
 
-*Rapid: The bow let’s loose a volley of arrows forward, hitting the target multiple times*
+*Rapid: The bow lets loose a volley of arrows forward increasing by 1 per level, after the initial shot you can tap the attack button again to shoot the same volley of arrows until you move again*
 
-*Spread: The bow let’s loose multiple arrows in a cone spread*
+*Spread: The bow lets loose multiple arrows in a cone spread, arrows shot increase by 2 per level*
 
 The higher charge level a shot type is on a bow, the stronger it is. A level 3 spread shot is stronger than a level 2, 1, or 0 (Uncharged) because it takes longer to charge.
 
-**The player can run while charging their bow.**
+**The player can run while charging their bow. Bows also have a unique dodge that deals damage and preserves charge level while charging.**
 
 In cases of bows that convert ammo into unique projectiles, the base damage of another arrow type and status can be applied.
 
@@ -31,7 +31,6 @@ In cases of bows that convert ammo into unique projectiles, the base damage of a
 | Skill Name | Level I | Level II | Level III |
 | --- | --- | --- | --- |
 | Follow-Up Shot | Usable after a charged bow shot or other skill, fires an additional shot equivalent to the lowest charge level |  |  |
-| Evasion Shot | An evasive technique that shoots a single arrow and preserves charge level |  |  |
 | Sky Piercer | An extremely powerful piercing shot is loaded into the bow, letting loose and dealing massive damage! (the shot hits multiple times when going through an enemy) | Sky Piercer II: Upgrade of Sky Piercer I, shot hits more times when going through enemies | Sky Piercer III: Upgrade of Sky Piercer II, inherits effects of equipped bow's charge level 3 |
 | Skyward Vault | The user preforms an uppercut with an arrow, launching them high into the air, Shooting three arrows in rapid sucession. |  |  |
 | Wallbinder | Lets loose a powerful arrow that pins an enemy to a wall for 3 seconds | Forces flinches from large foes, smaller foes are pinned for 5 seconds | Forces knockdowns on giant foes, smaller foes get pinned for 10 seconds |
