@@ -25,12 +25,12 @@ The Elemental Resistance of armors are in increments of 10% or -10%, like the el
 | Full Set | Description | Class Roles | Source | Set Bonuses |
 | --- | --- | --- | --- | --- |
 |  | Dingus Set: |  |  |  |
-|  | Dragonscale Set: | Glass Cannon Class Damage |  | `Adrenaline 2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` `3 Piece Bonus: ` |
+|  | Dragonscale Set: | Glass Cannon Class Damage |  | `2: Your Maximum Health is reduced by 50%, but your melee damage is increased by 50%, and all other forms of damage is increased by 30%` `4 Piece Bonus: Dodging attacks release a small 20 motion value wave AoE, using the highest damage of your active weapons` |
 |  | Dynastros Set: | Melee | Dynastros Materials | `2 Piece Bonus: +4 Perfect Guard frames, increased Guard Level. Whenever you execute a Perfect Guard a shockwave will radiate from the player, extending the hitbox of your guard and hitting the enemies around you (this shockwave can increase in diameter with AoE modifiers)` `4 Piece Bonus: Successful attacks and guard actions build up a meter that when maxed out negates the stamina cost of actions for 30 seconds.` |
 |  | Forest Hydra Set:  | Saccing Tanky Summons |  | `2 Piece Bonus: Summons you control get +5% Maximum Health and +2% Health Regeneration for each slot used` `3 Piece Bonus: Whenever a summon you control Dies it creates an explosion that poisons and deals damage equal to half the summon's health` |
 |  | Duneraider Set:  |  |
 |  | Cactoid Commander Set: |  |
-| | Paladin Set: Layers of holy shroud and metal plates give a sound feeling of divine protection and plot armor. | Tank Armor | Crafting: Palidite, Shrouds | `2 Piece Bonus: Buff Durations on you and your Allies are doubled` `3 Piece Bonus: Grants a Divine Protection Aura that negates damage and status buildup for a single hit, upon each breaking of the Aura there is a cooldown timer that increases in length. Damaging enemies lowers the cooldown by 1 sec (1 second per attack hitting, not per enemy hit).` |
+| | Paladin Set: Layers of holy shroud and metal plates give a sound feeling of divine protection and plot armor. | Tank Armor | Crafting: Palidite, Shrouds | `2 Piece Bonus: Landing attacks on enemies extend the duration of active buffs you and your allies have` `3 Piece Bonus: Grants a Divine Protection Aura that negates damage and status buildup (not knockback) for a single hit, upon each breaking of the Aura there is a cooldown timer that increases in length. Damaging enemies lowers the cooldown by 1 sec (1 second per attack hitting, not per enemy hit).` |
 |  | Polar Knight Set: |  |  |  |
 |  |  |  |  |  |
 
